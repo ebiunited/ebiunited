@@ -7,8 +7,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/base.css';
 
-interface Props { locale: Locale; page: Page; bare?: boolean; }
-const { locale, page, bare = false } = Astro.props;
+interface Props { locale: Locale; page: Page; bare?: boolean; themed?: boolean; }
+const { locale, page, bare = false, themed = false } = Astro.props;
 const t = ui[locale];
 const alt = alternates(page);
 const ogImage = absoluteAsset(`og/${locale}-${page.slug || 'home'}.png`);
@@ -54,7 +54,7 @@ if (page.slug) jsonLd.push(breadcrumbSchema(page, locale));
     <link rel="preload" href={asset('fonts/space-grotesk-500-latin.woff2')} as="font" type="font/woff2" crossorigin />
     {locale === 'ar' && <link rel="preload" href={asset('fonts/ibm-plex-sans-arabic-400-arabic.woff2')} as="font" type="font/woff2" crossorigin />}
 
-    {bare && (
+    {(bare || themed) && (
       <script is:inline>
         (function () {
           try {
@@ -80,7 +80,7 @@ if (page.slug) jsonLd.push(breadcrumbSchema(page, locale));
     ))}
   </head>
   <body>
-    {!bare && <Header locale={locale} slug={page.slug} />}
+    {!bare && <Header locale={locale} slug={page.slug} themed={themed} />}
     <main id="main">
       <slot />
     </main>

@@ -4,8 +4,9 @@ import { nav, primaryNav, site, ui, legalName } from '../data/site';
 import { href } from '../lib/url';
 import Mark from './Mark.astro';
 
-interface Props { locale: Locale; slug: string; }
-const { locale, slug } = Astro.props;
+interface Props { locale: Locale; slug: string; themed?: boolean; }
+const { locale, slug, themed = false } = Astro.props;
+const themeLabel = locale === 'ar' ? 'تبديل الوضع' : 'Switch theme';
 const t = ui[locale];
 const links = primaryNav(locale);
 const other: Locale = locale === 'ar' ? 'en' : 'ar';
@@ -32,6 +33,11 @@ const isCurrent = (h: string) => h === here;
     </nav>
 
     <div class="header-tools">
+      {themed && (
+        <button class="theme-toggle" type="button" aria-label={themeLabel} title={themeLabel} aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      )}
       <a class="lang" href={href(slug, other)} hreflang={other} lang={other} aria-label={t.switchTo}>
         {other === 'ar' ? 'العربية' : 'English'}
       </a>
@@ -67,9 +73,9 @@ const isCurrent = (h: string) => h === here;
     position: sticky;
     inset-block-start: 0;
     z-index: 50;
-    background: color-mix(in srgb, var(--white) 92%, transparent);
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
     backdrop-filter: saturate(140%) blur(10px);
-    border-block-end: 1px solid var(--hairline);
+    border-block-end: 1px solid var(--line);
   }
   .header-inner {
     display: flex;
@@ -82,10 +88,10 @@ const isCurrent = (h: string) => h === here;
     align-items: center;
     gap: 0.75rem;
     text-decoration: none;
-    color: var(--navy);
+    color: var(--ink);
     flex: none;
   }
-  :global(.brand-mark) { inline-size: clamp(84px, 9vw, 104px); block-size: auto; color: var(--navy); }
+  :global(.brand-mark) { inline-size: clamp(84px, 9vw, 104px); block-size: auto; color: var(--ink); }
   .brand-name {
     font-family: var(--font-display);
     font-size: 0.8125rem;
@@ -111,7 +117,7 @@ const isCurrent = (h: string) => h === here;
     font-size: 0.9375rem;
     font-weight: 500;
     text-decoration: none;
-    color: var(--navy);
+    color: var(--ink);
     padding-block: 0.35rem;
     position: relative;
   }
@@ -121,7 +127,7 @@ const isCurrent = (h: string) => h === here;
     inset-inline: 0;
     inset-block-end: 0;
     block-size: 1px;
-    background: var(--navy);
+    background: var(--ink);
     transform: scaleX(0);
     transform-origin: inline-start;
     transition: transform 220ms var(--ease);
@@ -134,12 +140,12 @@ const isCurrent = (h: string) => h === here;
     font-size: 0.875rem;
     font-weight: 600;
     text-decoration: none;
-    color: var(--navy);
-    border: 1px solid var(--hairline);
+    color: var(--ink);
+    border: 1px solid var(--line);
     padding: 0.4rem 0.7rem;
     transition: border-color 180ms var(--ease), background 180ms var(--ease);
   }
-  .lang:hover { border-color: var(--navy); }
+  .lang:hover { border-color: var(--ink); }
   html[lang='ar'] .lang { font-family: var(--font-sans); }
 
   .menu-toggle {
@@ -147,17 +153,22 @@ const isCurrent = (h: string) => h === here;
     align-items: center;
     gap: 0.5rem;
     background: none;
-    border: 1px solid var(--hairline);
-    color: var(--navy);
+    border: 1px solid var(--line);
+    color: var(--ink);
     font: inherit;
     font-size: 0.875rem;
     padding: 0.45rem 0.7rem;
     cursor: pointer;
   }
   .menu-bars { display: grid; gap: 3px; }
-  .menu-bars i { display: block; inline-size: 14px; block-size: 1px; background: var(--navy); }
+  .menu-bars i { display: block; inline-size: 14px; block-size: 1px; background: var(--ink); }
 
-  .mobile-menu { border-block-start: 1px solid var(--hairline); background: var(--white); }
+  .theme-toggle { inline-size: 2rem; block-size: 2rem; display: grid; place-items: center; background: none; border: 1px solid var(--line); color: var(--ink); cursor: pointer; }
+  .theme-toggle:hover { border-color: var(--accent-text); }
+  .theme-icon { inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; border: 1px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+  :global(html[data-theme='dark']) .theme-icon { background: currentColor; }
+
+  .mobile-menu { border-block-start: 1px solid var(--line); background: var(--surface); }
   .mobile-menu ul { list-style: none; display: grid; gap: 0.25rem; padding: 1rem var(--gutter) 0; }
   .mobile-menu a { text-decoration: none; font-size: 1.05rem; display: block; padding-block: 0.4rem; }
   .mobile-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1rem var(--gutter); }

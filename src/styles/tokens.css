@@ -59,3 +59,33 @@ html[lang='ar'] {
   --step-5: clamp(2.375rem, 1.65rem + 3.4vw, 4rem);
   --measure: 58ch;
 }
+
+/* Semantic surface tokens — the home page and the site chrome follow the theme.
+   Light is the default; dark applies only when <html data-theme="dark">. */
+:root {
+  --surface: #ffffff;
+  --surface-alt: #f5f3ee;
+  --surface-inverse: #101c30;
+  --ink: #101c30;
+  --ink-muted: #4c5567;
+  --ink-inverse: #ffffff;
+  --ink-inverse-muted: rgba(255, 255, 255, 0.78);
+  --line: #e2dccf;
+  --line-inverse: rgba(255, 255, 255, 0.16);
+  --accent: #d5b575;
+  --accent-text: #8a6d34;
+}
+
+html[data-theme='dark'] {
+  --surface: #101c30;
+  --surface-alt: #16233b;
+  --surface-inverse: #0b1424;
+  --ink: #ffffff;
+  --ink-muted: rgba(255, 255, 255, 0.7);
+  --ink-inverse: #ffffff;
+  --ink-inverse-muted: rgba(255, 255, 255, 0.72);
+  --line: rgba(255, 255, 255, 0.14);
+  --line-inverse: rgba(255, 255, 255, 0.16);
+  --accent: #d5b575;
+  --accent-text: #d5b575;
+}

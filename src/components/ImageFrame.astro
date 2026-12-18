@@ -1,0 +1,98 @@
+---
+import Mark from './Mark.astro';
+
+interface Props {
+  ratio: string;
+  note: string;
+  alt: string;
+  cut?: 'start' | 'end' | 'both' | 'none';
+  label?: string;
+}
+const { ratio, note, alt, cut = 'end', label = 'Reserved' } = Astro.props;
+const [w, h] = ratio.split('/').map(Number);
+---
+
+<figure class:list={['frame', `frame--${cut}`]} style={`--ar:${w} / ${h}`}>
+  <div class="frame-plate" role="img" aria-label={alt}>
+    <span class="frame-diagonal" aria-hidden="true"></span>
+    <span class="frame-watermark" aria-hidden="true"><Mark title="" /></span>
+    <span class="frame-label">{label}</span>
+    <p class="frame-note">{note}</p>
+  </div>
+</figure>
+
+<style>
+  .frame { margin: 0; }
+  .frame-plate {
+    position: relative;
+    max-block-size: 30rem;
+    aspect-ratio: var(--ar);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding: clamp(1rem, 2.4vw, 1.75rem);
+    background:
+      repeating-linear-gradient(135deg, color-mix(in srgb, var(--ink) 6%, transparent) 0 1px, transparent 1px 14px),
+      var(--surface-alt);
+    border: 1px solid var(--line);
+    color: var(--ink-muted);
+    overflow: hidden;
+    clip-path: polygon(
+      0 var(--cut-lg), calc(var(--cut-lg) * 1.06) 0, 100% 0, 100% 100%, 0 100%
+    );
+  }
+  .frame--end .frame-plate {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-lg)), calc(100% - var(--cut-lg) * 1.06) 100%, 0 100%);
+  }
+  .frame--none .frame-plate { clip-path: none; }
+  .frame--both .frame-plate {
+    clip-path: polygon(
+      var(--cut-lg) 0, 100% 0, 100% calc(100% - var(--cut-lg)),
+      calc(100% - var(--cut-lg) * 1.06) 100%, 0 100%, 0 calc(var(--cut-lg) * 1.06)
+    );
+  }
+  [dir='rtl'] .frame--start .frame-plate { clip-path: polygon(0 0, 100% var(--cut-lg), 100% 100%, 0 100%); }
+  [dir='rtl'] .frame--end .frame-plate { clip-path: polygon(0 0, 100% 0, 100% 100%, calc(var(--cut-lg) * 1.06) 100%, 0 calc(100% - var(--cut-lg))); }
+
+  .frame-watermark {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    translate: -50% -50%;
+    inline-size: min(46%, 22rem);
+    color: var(--ink);
+    opacity: 0.07;
+    pointer-events: none;
+  }
+  .frame-watermark :global(svg) { inline-size: 100%; }
+
+  .frame-diagonal {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: 0;
+    inline-size: 46.7%;
+    block-size: 1px;
+    background: var(--accent);
+    opacity: 0.55;
+    transform-origin: right;
+  }
+  [dir='rtl'] .frame-diagonal { inset-inline-end: auto; inset-inline-start: 0; transform-origin: left; }
+
+  .frame-label {
+    position: absolute;
+    inset-block-start: clamp(1rem, 2.4vw, 1.75rem);
+    inset-inline-start: clamp(1rem, 2.4vw, 1.75rem);
+    font-size: 0.6875rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+  }
+  html[lang='ar'] .frame-label { letter-spacing: 0; font-size: 0.8125rem; }
+  .frame-note {
+    margin: 0;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    max-inline-size: 52ch;
+  }
+</style>

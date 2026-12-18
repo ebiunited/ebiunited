@@ -4,8 +4,8 @@ import PageView from '../../components/PageView.astro';
 import { getPage, slugs } from '../../data/index';
 
 export const getStaticPaths = (() =>
-  slugs.map((slug) => ({
-    params: { slug: slug === '' ? undefined : slug },
+  slugs.filter((slug) => slug !== '').map((slug) => ({
+    params: { slug },
     props: { page: getPage('ar', slug)! },
   }))) satisfies GetStaticPaths;
 

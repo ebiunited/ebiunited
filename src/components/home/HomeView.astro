@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import Home from './Home.astro';
+import type { Locale, Page } from '../../data/types';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const page: Page = {
+  slug: '',
+  title:
+    locale === 'ar'
+      ? 'إي بي آي يونايتد — نقل وطاقة واستثمار في مصر والإمارات'
+      : 'EBI UNITED — transport, energy and investment in Egypt and the UAE',
+  description:
+    locale === 'ar'
+      ? 'إي بي آي يونايتد هي العلامة الجامعة لشركة إي بي آي للنقل والخدمات اللوجستية في مصر، وشركة إي بي آي سمارت للاستثمار في الإمارات: شحن ولوجستيات ونقل وطاقة وتقنية وخدمات مالية.'
+      : 'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE: shipping, logistics, transport, energy, technology and financial services.',
+  h1: '',
+  blocks: [],
+};
+---
+
+<Base locale={locale} page={page} themed>
+  <Home locale={locale} />
+</Base>

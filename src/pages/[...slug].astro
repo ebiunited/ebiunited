@@ -6,8 +6,8 @@ import { assertParity, getPage, slugs } from '../data/index';
 assertParity();
 
 export const getStaticPaths = (() =>
-  slugs.map((slug) => ({
-    params: { slug: slug === '' ? undefined : slug },
+  slugs.filter((slug) => slug !== '').map((slug) => ({
+    params: { slug },
     props: { page: getPage('en', slug)! },
   }))) satisfies GetStaticPaths;
 

@@ -85,6 +85,8 @@ export const nav = (locale: Locale): Nav => {
     company: [
       { label: t ? 'الأدلة' : 'Evidence', href: p('/evidence') },
       { label: t ? 'علاقات المستثمرين' : 'Investors', href: p('/investors') },
+      { label: t ? 'ملاحظات' : 'Insights', href: p('/insights') },
+      { label: t ? 'الوظائف' : 'Careers', href: p('/careers') },
       { label: t ? 'تواصل معنا' : 'Contact', href: p('/contact') },
     ],
     legal: [

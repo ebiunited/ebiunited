@@ -2,6 +2,7 @@
 import type { Block, Locale } from '../data/types';
 import { ui } from '../data/site';
 import { href } from '../lib/url';
+import ContactForm from './ContactForm.astro';
 
 interface Props { block: Block; locale: Locale; index: number; }
 const { block, locale, index } = Astro.props;
@@ -60,7 +61,7 @@ const delay = (i: number) => `${Math.min(i * 70, 280)}ms`;
           <article class="card chamfer" data-reveal style={`--delay:${delay(i)}`}>
             {item.tag && <p class="card-tag">{item.tag}</p>}
             <h3>{item.title}</h3>
-            {item.text.split('\n').map((line) => <p>{line}</p>)}
+            {item.text.split('\n').map((line) => <p dir="auto">{line}</p>)}
             {item.pending && <p class="card-pending">{t.pending}</p>}
             {item.href && <a class="card-link" href={href(item.href, locale)}>{t.readMore}<span aria-hidden="true">→</span></a>}
           </article>
@@ -169,6 +170,10 @@ const delay = (i: number) => `${Math.min(i * 70, 280)}ms`;
       </p>
     </div>
   </section>
+)}
+
+{block.type === 'form' && (
+  <ContactForm locale={locale} heading={block.heading} intro={block.intro} note={block.note} />
 )}
 
 {block.type === 'cta' && (

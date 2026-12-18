@@ -103,6 +103,13 @@ export interface CtaBlock {
   secondary?: Link;
 }
 
+export interface FormBlock {
+  type: 'form';
+  heading?: string;
+  intro?: string;
+  note?: string;
+}
+
 export type Block =
   | ProseBlock
   | FactsBlock
@@ -113,7 +120,8 @@ export type Block =
   | MediaBlock
   | QuoteBlock
   | NoticeBlock
-  | CtaBlock;
+  | CtaBlock
+  | FormBlock;
 
 export interface Page {
   /** '' for the home page, otherwise the path without a leading slash. */

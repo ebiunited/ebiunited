@@ -1,14 +1,16 @@
 import type { Locale, Page } from './types';
 import { core as enCore } from './en/core';
 import { sectors as enSectors } from './en/sectors';
+import { more as enMore } from './en/more';
 import { core as arCore } from './ar/core';
 import { sectors as arSectors } from './ar/sectors';
+import { more as arMore } from './ar/more';
 
 const build = (pages: Page[]) => new Map(pages.map((p) => [p.slug, p]));
 
 export const pages: Record<Locale, Map<string, Page>> = {
-  en: build([...enCore, ...enSectors]),
-  ar: build([...arCore, ...arSectors]),
+  en: build([...enCore, ...enSectors, ...enMore]),
+  ar: build([...arCore, ...arSectors, ...arMore]),
 };
 
 export const slugs = [...pages.en.keys()];

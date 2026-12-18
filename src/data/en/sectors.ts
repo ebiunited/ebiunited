@@ -395,9 +395,12 @@ export const sectors: Page[] = [
         ],
       },
       {
-        type: 'notice',
-        tone: 'pending',
-        text: 'An enquiry form that routes to the right company is being built. Until it is live, email reaches the same people — and a named contact for each company will be added here.',
+        type: 'form',
+        heading: 'Send an enquiry',
+        intro:
+          'Pick the topic and the message is addressed to the company that handles it — Cairo for shipping, transport and energy; Dubai for investment, technology and group enquiries.',
+        note:
+          'This form composes the message in your own email app and sends it from your address. Nothing is stored on this site, which is why it works without a server or a third-party form service. A form that posts directly to the group can replace it later without changing this page.',
       },
     ],
   },

@@ -1,0 +1,208 @@
+---
+import type { Locale } from '../data/types';
+import { contact, ui } from '../data/site';
+
+interface Props { locale: Locale; heading?: string; intro?: string; note?: string; }
+const { locale, heading, intro, note } = Astro.props;
+const t = ui[locale];
+const ar = locale === 'ar';
+
+const labels = ar
+  ? {
+      name: 'الاسم', company: 'الشركة', email: 'البريد الإلكتروني', topic: 'الموضوع', message: 'الرسالة',
+      required: 'مطلوب', send: 'افتح الرسالة في بريدك', routing: 'تصل هذه الرسالة إلى',
+      topics: {
+        shipping: 'الشحن واستئجار السفن',
+        transport: 'النقل والخدمات اللوجستية',
+        energy: 'الطاقة',
+        technology: 'التقنية والاتصالات',
+        investment: 'الاستثمار والمشروعات',
+        careers: 'الوظائف',
+        other: 'موضوع آخر',
+      },
+      placeholderName: 'اسمك الكامل',
+      placeholderCompany: 'اسم الشركة (اختياري)',
+      placeholderEmail: 'name@company.com',
+      placeholderMessage: 'اكتب ما تحتاجه: الحمولة أو المشروع أو المستندات، والمواعيد.',
+    }
+  : {
+      name: 'Name', company: 'Company', email: 'Email', topic: 'Topic', message: 'Message',
+      required: 'required', send: 'Open the message in your email', routing: 'This goes to',
+      topics: {
+        shipping: 'Shipping and chartering',
+        transport: 'Transport and logistics',
+        energy: 'Energy',
+        technology: 'Technology and communications',
+        investment: 'Investment and projects',
+        careers: 'Careers',
+        other: 'Something else',
+      },
+      placeholderName: 'Your full name',
+      placeholderCompany: 'Company (optional)',
+      placeholderEmail: 'name@company.com',
+      placeholderMessage: 'What you need: the cargo or project, the dates, the documents.',
+    };
+
+const dubai = contact.dubai;
+const cairo = contact.egypt;
+---
+
+<section class="section form-section">
+  <div class="wrap">
+    <div class="form-grid">
+      <div>
+        {heading && <h2 class="h2">{heading}</h2>}
+        {intro && <p class="lede">{intro}</p>}
+        <p class="form-note">{note}</p>
+      </div>
+
+      <form
+        class="contact-form"
+        method="post"
+        action={`mailto:${dubai.email}`}
+        enctype="text/plain"
+        data-email={dubai.email}
+      >
+        <div class="field">
+          <label for="cf-name">{labels.name} <span aria-hidden="true">*</span></label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required placeholder={labels.placeholderName} />
+        </div>
+
+        <div class="field">
+          <label for="cf-company">{labels.company}</label>
+          <input id="cf-company" name="company" type="text" autocomplete="organization" placeholder={labels.placeholderCompany} />
+        </div>
+
+        <div class="field">
+          <label for="cf-email">{labels.email} <span aria-hidden="true">*</span></label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required placeholder={labels.placeholderEmail} dir="ltr" />
+        </div>
+
+        <div class="field">
+          <label for="cf-topic">{labels.topic}</label>
+          <select id="cf-topic" name="topic">
+            <option value="shipping">{labels.topics.shipping}</option>
+            <option value="transport">{labels.topics.transport}</option>
+            <option value="energy">{labels.topics.energy}</option>
+            <option value="technology">{labels.topics.technology}</option>
+            <option value="investment">{labels.topics.investment}</option>
+            <option value="careers">{labels.topics.careers}</option>
+            <option value="other">{labels.topics.other}</option>
+          </select>
+        </div>
+
+        <div class="field field--full">
+          <label for="cf-message">{labels.message} <span aria-hidden="true">*</span></label>
+          <textarea id="cf-message" name="message" rows="5" required placeholder={labels.placeholderMessage}></textarea>
+        </div>
+
+        <p class="routing" id="cf-routing" aria-live="polite">
+          {labels.routing}: <strong data-office>{ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo'}</strong>
+        </p>
+
+        <div class="form-actions">
+          <button class="button button--navy" type="submit">{labels.send}</button>
+          <a class="button button--outline" href={`mailto:${dubai.email}`} dir="ltr">{dubai.email}</a>
+        </div>
+
+        <p class="fallback">
+          {ar
+            ? `لا يفتح النموذج؟ اكتب مباشرة إلى ${dubai.email} أو اتصل بمكتب دبي على ${dubai.phone}، أو بمكتب القاهرة على ${cairo.phone}.`
+            : `Form not opening? Write to ${dubai.email} directly, or call Dubai on ${dubai.phone} or Cairo on ${cairo.phone}.`}
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.contact-form');
+  if (form) {
+    const topics = document.getElementById('cf-topic') as HTMLSelectElement | null;
+    const office = form.querySelector('[data-office]');
+    const ar = document.documentElement.lang === 'ar';
+
+    const routes: Record<string, { office: string; company: string }> = {
+      shipping: { office: ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo', company: ar ? 'النقل والخدمات اللوجستية' : 'Transport & Logistics' },
+      transport: { office: ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo', company: ar ? 'النقل والخدمات اللوجستية' : 'Transport & Logistics' },
+      energy: { office: ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo', company: ar ? 'الطاقة' : 'Energy' },
+      technology: { office: ar ? 'إي بي آي سمارت للاستثمار، دبي' : 'EBI Smart Investments, Dubai', company: ar ? 'التقنية' : 'Technology' },
+      investment: { office: ar ? 'إي بي آي سمارت للاستثمار، دبي' : 'EBI Smart Investments, Dubai', company: ar ? 'الاستثمار' : 'Investment' },
+      careers: { office: ar ? 'حسب الشركة التي تناسب التخصص' : 'the company that fits the discipline', company: ar ? 'الوظائف' : 'Careers' },
+      other: { office: ar ? 'المجموعة، دبي' : 'the group, Dubai', company: ar ? 'استفسار' : 'Enquiry' },
+    };
+
+    const update = () => {
+      const key = topics?.value || 'shipping';
+      const route = routes[key] ?? routes.other;
+      if (office) office.textContent = route.office;
+      form.dataset.route = route.company;
+    };
+    topics?.addEventListener('change', update);
+    update();
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const get = (k: string) => String(data.get(k) || '').trim();
+      const route = routes[(get('topic') || 'other')] ?? routes.other;
+      const subject = ar
+        ? `استفسار — ${route.company} — ${get('name')}`
+        : `Enquiry — ${route.company} — ${get('name')}`;
+      const body = [
+        `${ar ? 'الاسم' : 'Name'}: ${get('name')}`,
+        get('company') ? `${ar ? 'الشركة' : 'Company'}: ${get('company')}` : '',
+        `${ar ? 'البريد' : 'Email'}: ${get('email')}`,
+        `${ar ? 'الموضوع' : 'Topic'}: ${route.company}`,
+        '',
+        get('message'),
+      ].filter(Boolean).join('\n');
+      const to = form.dataset.email || 'info@ebicompany.com';
+      window.location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  }
+</script>
+
+<style>
+  .form-section { background: var(--white); }
+  .form-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(1.5rem, 5vw, 4.5rem);
+    align-items: start;
+  }
+  .h2 { font-size: var(--step-3); margin-block-end: 1rem; max-width: 22ch; }
+  .form-note { margin-block-start: 1rem; color: var(--navy-700); font-size: 0.9375rem; max-width: 42ch; }
+  .contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    border: 1px solid var(--hairline);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--sand);
+  }
+  .field { display: grid; gap: 0.4rem; }
+  .field--full { grid-column: 1 / -1; }
+  label { font-size: 0.8125rem; font-weight: 600; color: var(--navy); }
+  input, select, textarea {
+    font: inherit;
+    font-size: 0.9375rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--hairline);
+    background: var(--white);
+    color: var(--navy);
+    border-radius: 0;
+    width: 100%;
+  }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold-700); outline-offset: 1px; }
+  textarea { resize: vertical; min-height: 7rem; }
+  .routing { grid-column: 1 / -1; font-size: 0.875rem; color: var(--navy-700); margin-block-start: 0.25rem; }
+  .form-actions { grid-column: 1 / -1; display: flex; gap: 0.75rem; flex-wrap: wrap; margin-block-start: 0.5rem; }
+  .fallback { grid-column: 1 / -1; font-size: 0.8125rem; color: var(--slate); }
+  @media (max-width: 900px) {
+    .form-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .contact-form { grid-template-columns: 1fr; }
+  }
+</style>

@@ -24,3 +24,9 @@ export function absolute(path: string, locale: Locale = 'en'): string {
 export function otherLocale(locale: Locale): Locale {
   return locale === 'ar' ? 'en' : 'ar';
 }
+
+/** Full URL for a static asset, for metadata that must be absolute. */
+export function absoluteAsset(path: string): string {
+  const site = import.meta.env.SITE.replace(/\/$/, '');
+  return site + asset(path);
+}

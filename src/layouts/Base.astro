@@ -1,7 +1,7 @@
 ---
 import type { Locale, Page } from '../data/types';
 import { site, ui } from '../data/site';
-import { absolute, asset, href } from '../lib/url';
+import { absolute, absoluteAsset, asset, href } from '../lib/url';
 import { alternates, breadcrumbSchema, organizationSchema } from '../lib/seo';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -11,7 +11,7 @@ interface Props { locale: Locale; page: Page; }
 const { locale, page } = Astro.props;
 const t = ui[locale];
 const alt = alternates(page);
-const ogImage = asset(`og/${locale}-${page.slug || 'home'}.png`);
+const ogImage = absoluteAsset(`og/${locale}-${page.slug || 'home'}.png`);
 const dir = locale === 'ar' ? 'rtl' : 'ltr';
 const jsonLd = [organizationSchema(locale)];
 if (page.slug) jsonLd.push(breadcrumbSchema(page, locale));

@@ -7,6 +7,7 @@ export const directionCopy = {
     eyebrow: 'Egypt · United Arab Emirates',
     heroLines: ['One group.', 'Six sectors.', 'One standard.'],
     heroNote: 'Scroll — the page is cut, not stacked.',
+    heroNoteB: 'Scroll — the drawing completes as you go.',
     sectorsLabel: 'The sectors',
     sectors: [
       { n: '01', title: 'Shipping and chartering', line: 'A vessel chosen for the cargo, not the other way round.' },
@@ -30,6 +31,7 @@ export const directionCopy = {
     eyebrow: 'مصر · الإمارات العربية المتحدة',
     heroLines: ['مجموعة واحدة.', 'ستة قطاعات.', 'معيار واحد.'],
     heroNote: 'انزل — الصفحة مقطوعة، لا مكدّسة.',
+    heroNoteB: 'انزل — يكتمل الرسم مع النزول.',
     sectorsLabel: 'القطاعات',
     sectors: [
       { n: '01', title: 'الشحن واستئجار السفن', line: 'سفينة تُختار للحمولة، لا العكس.' },

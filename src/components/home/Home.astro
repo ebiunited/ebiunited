@@ -157,9 +157,11 @@ const ar = locale === 'ar';
   html[lang='ar'] .home .label { letter-spacing: 0; font-size: 0.8125rem; }
 
   .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.9rem 1.5rem; text-decoration: none; font-weight: 600; font-size: 0.9375rem; }
-  .btn--solid { background: var(--accent); color: var(--surface); }
+  .btn--solid { background: var(--accent); color: var(--on-accent); }
   .btn--line { border: 1px solid var(--line); color: var(--ink); }
   .btn--line:hover { border-color: var(--ink); }
+  .hero .btn--line { border-color: var(--line-inverse); color: var(--ink-inverse); }
+  .hero .btn--line:hover { border-color: var(--ink-inverse); background: rgba(255, 255, 255, 0.06); }
   .text-link { display: inline-flex; gap: 0.5rem; text-decoration: none; color: var(--ink); font-weight: 600; border-block-end: 1px solid var(--accent-text); padding-block-end: 2px; margin-block-start: 0.5rem; }
 
   .hero { position: relative; background: var(--surface-inverse); color: var(--ink-inverse); padding-block: clamp(5rem, 11vw, 8rem) clamp(2rem, 4vw, 3rem); overflow: hidden; }

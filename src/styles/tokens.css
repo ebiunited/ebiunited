@@ -74,6 +74,7 @@ html[lang='ar'] {
   --line-inverse: rgba(255, 255, 255, 0.16);
   --accent: #d5b575;
   --accent-text: #8a6d34;
+  --on-accent: #101c30;
 }
 
 html[data-theme='dark'] {
@@ -88,4 +89,5 @@ html[data-theme='dark'] {
   --line-inverse: rgba(255, 255, 255, 0.16);
   --accent: #d5b575;
   --accent-text: #d5b575;
+  --on-accent: #101c30;
 }

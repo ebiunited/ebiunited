@@ -6,7 +6,7 @@ export const home = {
     eyebrow: 'Egypt · United Arab Emirates',
     h1: ['One group.', 'Six sectors.', 'One standard.'],
     lede:
-      'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE — shipping, logistics, transportation, energy, technology and financial services, delivered under one accountable standard.',
+      'EBI UNITED is the group brand for two licensed companies, one in Cairo and one in Dubai, that move goods, build projects and invest under one accountable standard.',
     cta: 'Start a conversation',
     cta2: 'See the evidence',
     facts: [
@@ -34,7 +34,7 @@ export const home = {
       },
     },
     sectorsLabel: 'The sectors',
-    sectorsIntro: 'Five sectors and one platform. Each one says what is actually done, and where to go next.',
+    sectorsIntro: 'Five sectors, one platform: six areas of work. Each one says what is actually done, and where to go next.',
     sectors: [
       {
         n: '01',
@@ -152,7 +152,7 @@ export const home = {
     eyebrow: 'مصر · الإمارات العربية المتحدة',
     h1: ['مجموعة واحدة.', 'ستة قطاعات.', 'معيار واحد.'],
     lede:
-      'إي بي آي يونايتد هي العلامة الجامعة لشركة إي بي آي للنقل والخدمات اللوجستية في مصر، وشركة إي بي آي سمارت للاستثمار في الإمارات — شحن ولوجستيات ونقل وطاقة وتقنية وخدمات مالية، بمعيار واحد للمساءلة.',
+      'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في القاهرة وأخرى في دبي، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
     cta: 'ابدأ حديثًا',
     cta2: 'الأدلة',
     facts: [
@@ -180,7 +180,7 @@ export const home = {
       },
     },
     sectorsLabel: 'القطاعات',
-    sectorsIntro: 'خمسة قطاعات ومنصة واحدة. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
+    sectorsIntro: 'خمسة قطاعات ومنصة واحدة: ست مجالات عمل. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
     sectors: [
       {
         n: '01',

@@ -113,8 +113,7 @@ export const core: Page[] = [
     h1: 'A group brand over two licensed companies.',
     lede:
       'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE, with technology and communications delivered as a shared capability across both.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'How the group is built',
         paragraphs: [
@@ -122,8 +121,7 @@ export const core: Page[] = [
           'That structure protects what each company has already built. The Egyptian company carries its registration and its local standing; the Dubai company carries its licence and its holding activity. Neither has to be renamed for the group to be understood.',
           'The group’s stated scope covers shipping, logistics, transportation, oil and energy, technology and financial services.',
         ],
-      },
-      {
+      },      {
         type: 'facts',
         heading: 'At a glance',
         items: [
@@ -133,8 +131,7 @@ export const core: Page[] = [
           { label: 'United Arab Emirates', value: 'E B I Smart Investment L.L.C', note: 'Dubai, licence 944507' },
           { label: 'Shared capability', value: 'Technology and communications' },
         ],
-      },
-      {
+      },      {
         type: 'entities',
         heading: 'The two companies',
         items: [
@@ -155,21 +152,32 @@ export const core: Page[] = [
             meta: 'Licence 944507',
           },
         ],
-      },
-      {
+      },      {
         type: 'prose',
         heading: 'How decisions are taken',
         paragraphs: [
           'Each company runs its own operations and answers for its own contracts. The group sets the standard both work to: how a proposal is written, how a commitment is recorded, how a delay is reported before the client has to ask.',
           'Anything that binds the group financially is decided by the company that signs it. This site does not describe an ownership structure beyond that.',
         ],
-      },
-      {
+      },      {
         type: 'notice',
         tone: 'pending',
         text: 'Board and leadership names, and the group’s registered holding entity, are not published yet. Both are marked for confirmation before the site goes on a public domain.',
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'In the group’s own words',
+        paragraphs: [
+          'Easy Business Interactions works on business services and solutions: intelligent platforms, applications, marine services, and strategic project investment. Since its founding in 2020 the stated aim has been to answer the needs of contemporary markets with electronic solutions and smart systems, and to keep sustainable practice at the front of its operations.',
+          'That is the description the group gives of itself. It does not put numbers behind it: no headcount, no revenue, no fleet size, no client list. Those are listed as open items on the evidence page rather than estimated here.',
+        ],
+      },      {
+        type: 'prose',
+        heading: 'Mission and vision',
+        paragraphs: [
+          'The mission, as stated in the 2026 company profile: to deliver solutions across energy, technology and logistics, and through innovation and partnership to help clients reach operational excellence while contributing to sustainable and inclusive economic growth.',
+          'The vision: to be a global authority in next-generation digital services and intelligent systems, with integrated solutions that drive social impact, economic growth and environmental responsibility across local and international markets.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Questions about the group?',
         text: 'Institutional, partnership and supplier enquiries all reach the same office first.',
@@ -187,24 +195,21 @@ export const core: Page[] = [
     h1: 'EBI Transport & Logistics',
     lede:
       'Transport and logistics from Cairo, with ship chartering built around individual projects and long experience in shipping contracts for the oil and gas industry.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'media',
         caption: 'The Cairo operation: chartering, road transport, and the port work that sits between them.',
         alt: 'Reserved for a photograph of the Cairo operation',
         placeholder:
           'A vessel alongside at Alexandria with cargo handling in frame, or the yard at the Cairo office with trucks loading — daylight, wide, the group’s own equipment.',
         ratio: '16/9',
-      },
-      {
+      },      {
         type: 'prose',
         heading: 'What the company does',
         paragraphs: [
           'The company moves goods and equipment, and arranges the vessels that carry them. Chartering is handled project by project: the cargo, the route, the port and the timing decide the vessel, rather than a fixed schedule deciding what can be carried.',
           'Most of that work sits in the oil and gas supply chain, where a missed sailing is a stopped operation. The company’s record there is the reason clients keep coming back to it for the next contract.',
         ],
-      },
-      {
+      },      {
         type: 'cards',
         heading: 'Services',
         columns: 3,
@@ -222,8 +227,7 @@ export const core: Page[] = [
             text: 'The parts between the port and the site: scheduling, handling, and the paperwork that lets cargo move.',
           },
         ],
-      },
-      {
+      },      {
         type: 'facts',
         heading: 'The company',
         items: [
@@ -232,13 +236,17 @@ export const core: Page[] = [
           { label: 'Focus', value: 'Shipping, transport and logistics' },
           { label: 'Group', value: 'EBI UNITED' },
         ],
-      },
-      {
+      },      {
         type: 'notice',
         tone: 'pending',
         text: 'Fleet details, vessel classes, annual tonnage and the Egyptian commercial registration number are not published here yet. They are the first items to add once the company confirms the figures — a number with no source behind it is worse than no number.',
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'The division’s own description',
+        paragraphs: [
+          'Transportation and logistics is presented as moving goods and resources reliably: ship chartering customised for individual projects, with the right vessel for each task, and transportation and shipping contracts for the oil and gas industry. The stated priorities are efficiency and reliability — a supply chain that runs on time.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Shipping or moving something?',
         text: 'Send the cargo, the route and the date. The answer comes back with a vessel and a price, or with the reason it cannot be done.',
@@ -256,24 +264,21 @@ export const core: Page[] = [
     h1: 'EBI Smart Investments',
     lede:
       'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'media',
         caption: 'The Dubai side: holding and investment, and the construction and infrastructure it sits behind.',
         alt: 'Reserved for a photograph of the Dubai operation',
         placeholder:
           'A site under construction in Dubai with the group’s work visible in frame, or the office with the project record open on the table — daylight, wide, no stock imagery.',
         ratio: '16/9',
-      },
-      {
+      },      {
         type: 'prose',
         heading: 'What the company does',
         paragraphs: [
           'The Dubai company holds and invests. Its licence covers holding and subsidiary management in trade, transport, contracting and finance, which is the structure the group uses to take a position in a project rather than only bid for the work.',
           'In practice that means partnering with operators who have the project and the local knowledge, and bringing capital, structure and the group’s own capability to it.',
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'How the company works',
         items: [
@@ -290,8 +295,7 @@ export const core: Page[] = [
             text: 'The same standard applies to an investment as to a shipment: if the group is behind it, the group answers for it.',
           },
         ],
-      },
-      {
+      },      {
         type: 'facts',
         heading: 'The company',
         items: [
@@ -300,13 +304,17 @@ export const core: Page[] = [
           { label: 'Base', value: 'Dubai, United Arab Emirates' },
           { label: 'Activity', value: 'Holding and investment' },
         ],
-      },
-      {
+      },      {
         type: 'notice',
         tone: 'pending',
         text: 'The current portfolio is not published. Holdings will be listed here once the company decides which positions it is willing to name in public.',
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'Investment activity',
+        paragraphs: [
+          'The group invests in strategic projects across construction, infrastructure and technology, partnering with clients to fund and develop scalable ventures. The measure stated in the profile is sustainable growth and long-term impact.',
+        ],
+      },      {
         type: 'cta',
         heading: 'A project that needs a partner?',
         text: 'Send the outline: what it is, where it sits, what is already committed and what is missing.',
@@ -324,16 +332,14 @@ export const core: Page[] = [
     h1: 'Technology and communications',
     lede:
       'Platforms, applications and systems built for operators. This is the group’s digital capability, not a separate company.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'Built to run operations, not to demo',
         paragraphs: [
           'The group builds the systems it needs to run its own companies, then offers the same work to clients with a comparable problem: a fleet to schedule, a site to monitor, a process that still runs on paper and a phone call.',
           'That order matters. A platform that has to survive a real operating day is specified differently from one built for a pitch, and the difference shows up in the first month.',
         ],
-      },
-      {
+      },      {
         type: 'cards',
         heading: 'What the capability covers',
         columns: 3,
@@ -351,15 +357,20 @@ export const core: Page[] = [
             text: 'Monitoring and automation for energy and industrial operations, including data capture from equipment and the reporting that follows.',
           },
         ],
-      },
-      {
+      },      {
         type: 'prose',
         heading: 'Rehladone',
         paragraphs: [
           'Rehladone is the clearest example of the capability in public: a shared-transport platform that connects passengers and drivers around scheduled trips, priced so that the trip costs the passenger less and still pays the driver.',
         ],
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'The division',
+        paragraphs: [
+          'Technology and communications is described in the profile as building digital platforms for individuals and organisations, to streamline how they operate and to serve the community. The stated emphasis is user-centric design and environmentally responsible implementation, with social impact and operational efficiency treated as the same goal rather than a trade-off.',
+          'The division is delivered across both licensed companies rather than as a separate entity, which is why it appears on this site as a capability and not as a company.',
+        ],
+      },      {
         type: 'cta',
         heading: 'See the platform',
         text: 'How Rehladone is built and who it is for.',

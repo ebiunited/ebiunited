@@ -57,16 +57,14 @@ export const sectors: Page[] = [
     h1: 'Shipping and chartering',
     lede:
       'A vessel chosen for the cargo, not the other way round. Chartering is handled project by project, including the terms and the documents that let the cargo sail.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'How a charter is put together',
         paragraphs: [
           'Every enquiry starts with four facts: what is moving, from where to where, when it has to arrive, and what the cargo needs on board. Those four decide the vessel class, the route and the laycan before anyone discusses a rate.',
           'From there the work is the contract: the charter party, the loading and discharge terms, the documents the port will ask for, and the person who answers the phone when a berth moves by two days.',
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'Where the experience sits',
         items: [
@@ -83,8 +81,13 @@ export const sectors: Page[] = [
             text: 'The same movement done again, with the terms already agreed and the documents on file.',
           },
         ],
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'What a charter is for',
+        paragraphs: [
+          'Chartering is offered project by project: the cargo, the route, the port and the timing decide the vessel, not a fixed schedule deciding what can be carried. The same division holds transportation and shipping contracts for the oil and gas industry, which is where most of the group’s shipping experience sits.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Charter enquiry',
         text: 'Send the cargo, the ports and the dates. You get a vessel and a price, or a straight answer about why it will not work.',
@@ -102,16 +105,14 @@ export const sectors: Page[] = [
     h1: 'Transport and logistics',
     lede:
       'The distance between the port and the site is where schedules are lost. This is the part of the group that keeps that distance short.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'What is handled',
         paragraphs: [
           'Transport is arranged around the delivery date rather than the departure date: what has to be on site, when the site can receive it, and which documents the gate will ask for.',
           'Logistics coordination covers what sits between the two: handling at the port, storage, sequencing of deliveries so that a site is not holding what it cannot yet install, and the paperwork that travels with the cargo.',
         ],
-      },
-      {
+      },      {
         type: 'cards',
         heading: 'Services',
         columns: 3,
@@ -120,13 +121,17 @@ export const sectors: Page[] = [
           { title: 'Port handling', text: 'Collection, clearance coordination and staging before onward movement.' },
           { title: 'Delivery sequencing', text: 'Getting material to site in the order the work needs it, not all at once.' },
         ],
-      },
-      {
+      },      {
         type: 'notice',
         tone: 'pending',
         text: 'Vehicle count, fleet types and warehouse capacity are not published yet. They will be added with figures the company confirms, not estimates.',
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'The chartering and contract side',
+        paragraphs: [
+          'The group’s transport and logistics work runs on two things. Ship chartering is customised for individual projects, so each task gets the vessel it actually needs rather than the nearest available one. Alongside it sit transportation and shipping contracts for the oil and gas industry, where the group’s stated priorities are efficiency and reliability, and where a missed sailing is a stopped operation.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Move something',
         text: 'Tell us what is moving and where it has to be.',
@@ -144,16 +149,14 @@ export const sectors: Page[] = [
     h1: 'Energy: oil, gas and power.',
     lede:
       'Technical work across the field life — from the study that decides where to drill, to the chemicals that keep the flow going, to the plant that turns it into power.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'Two halves of the same operation',
         paragraphs: [
           'The energy division works on the upstream side and the power side. Upstream is where the reservoir is understood and produced; power is where generation, infrastructure and automation are built and maintained.',
           'The two are usually sold separately by different companies. Here they sit under one division, which matters when a project needs both a field study and the electrical infrastructure to go with it.',
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'Power generation and automation',
         items: [
@@ -166,24 +169,42 @@ export const sectors: Page[] = [
             text: 'Monitoring and automation platforms that improve how an energy operation is run, measured and reported.',
           },
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'Field, reservoir and production',
         items: [
-          { title: 'Field and reservoir consultancy', text: 'Field development plans, full field reviews, reserve estimation (OOIP) and production enhancement.' },
-          { title: 'Improved and enhanced recovery', text: 'Thermal and chemical IOR/EOR projects, including nanotechnological applications.' },
-          { title: 'Equipment and materials supply', text: 'Artificial lift systems, completion tools, thermal wellheads and surface instrumentation.' },
-          { title: 'EPCC and infrastructure maintenance', text: 'Full EPCC for pipelines and facilities, plus operations and maintenance for flowline integrity.' },
-          { title: 'Chemicals and sustainability', text: 'Oilfield chemicals manufacturing, bioremediation and industrial wastewater treatment.' },
+          {
+            title: 'Field and reservoir technical consultancy',
+            text: 'Field development plan and field development feasibility review studies (FDP/FFR), reserve estimation by OOIP, and production enhancement.',
+          },
+          {
+            title: 'Enhanced oil recovery (IOR/EOR)',
+            text: 'Thermal and chemical EOR projects, and nanotechnology applications.',
+          },
+          {
+            title: 'Equipment and materials supply',
+            text: 'Artificial lift systems, completion tools, thermal wellheads, and surface instrumentation.',
+          },
+          {
+            title: 'EPCC and infrastructure maintenance',
+            text: 'Full EPCC for pipelines and facilities, plus operations and maintenance flowline integrity services.',
+          },
+          {
+            title: 'Chemicals and sustainability',
+            text: 'Manufacture of oilfield chemicals, bioremediation, and industrial wastewater treatment.',
+          },
         ],
-      },
-      {
+      },      {
         type: 'notice',
         tone: 'pending',
         text: 'Certifications, partner names and reference projects for the energy division are not listed yet. They will be added only where the client or partner has agreed to be named.',
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'Where this sits',
+        paragraphs: [
+          'These lines belong to the group’s energy division. The profile does not say which of the two licensed companies contracts them, which certifications the division holds, or where the work has been delivered — so that is on the evidence page as an open item, not filled in here.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Energy enquiry',
         text: 'A field study, a recovery project, a plant, or the automation on top of it.',
@@ -201,16 +222,14 @@ export const sectors: Page[] = [
     h1: 'Project investment',
     lede:
       'Capital, structure and the group’s own operating capability, brought to ventures in construction, infrastructure and technology.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'The approach',
         paragraphs: [
           'The group invests where it can do more than write a cheque. That means projects inside the sectors it already operates in, with a partner who runs the day-to-day and a structure that defines who decides what before the money moves.',
           'It also means a longer view than a fund’s cycle: an investment that the group’s own companies can serve — moving its materials, building its systems, maintaining its plant — is worth more to the group than one that only produces a return.',
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'Where the group invests',
         items: [
@@ -218,8 +237,13 @@ export const sectors: Page[] = [
           { title: 'Infrastructure', text: 'Assets that serve a region and need patient capital.' },
           { title: 'Technology', text: 'Platforms and systems with a route to revenue, including the group’s own.' },
         ],
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'What the group invests in',
+        paragraphs: [
+          'The group invests in strategic projects in construction, infrastructure and technology. The stated approach is collaboration and foresight: partnering with clients to fund and develop scalable ventures, with sustainable growth and long-term impact as the measure rather than a quick exit.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Bring a project',
         text: 'The outline first: what it is, where it sits, what is committed, what is missing.',
@@ -237,16 +261,14 @@ export const sectors: Page[] = [
     h1: 'Rehladone',
     lede:
       'A shared-transport platform built around scheduled trips: cheaper for the passenger, worthwhile for the driver, and predictable for both.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'prose',
         heading: 'The idea',
         paragraphs: [
           'Most ride-hailing is priced by the minute and decided at the last moment. Rehladone works the other way: trips are scheduled in advance, seats are shared, and the price is set before anyone gets in the car.',
           'That suits the daily journey — the commute, the university run, the regular hospital visit — better than a meter does. The passenger knows the cost and the departure time. The driver knows the route and the load before starting.',
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'What the platform does',
         items: [
@@ -254,13 +276,17 @@ export const sectors: Page[] = [
           { title: 'Shared seats', text: 'More than one passenger on the same route, which is what makes the price lower.' },
           { title: 'Savings on both sides', text: 'A lower fare for the passenger and a fuller, more predictable day for the driver.' },
         ],
-      },
-      {
+      },      {
         type: 'notice',
         tone: 'pending',
         text: 'The app store links, coverage cities and launch date are not published on this site yet. They will be added when the operating company confirms them.',
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'As the profile describes it',
+        paragraphs: [
+          'Rehladone is a social digital platform for shared transportation, connecting passengers and drivers around scheduled trips. The proposition is built on three things the profile names: savings, flexibility and safety — a lower cost for the passenger, and a more affordable arrangement for the driver.',
+        ],
+      },      {
         type: 'cta',
         heading: 'Technology behind the platform',
         text: 'Rehladone is built on the group’s own digital capability.',

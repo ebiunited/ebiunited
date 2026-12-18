@@ -1,0 +1,502 @@
+import type { Page } from '../types';
+
+export const sectors: Page[] = [
+  {
+    slug: 'sectors',
+    title: 'Sectors — shipping, transport, energy, technology, investment',
+    description:
+      'The six areas EBI UNITED works in: shipping and chartering, transport and logistics, energy, technology and communications, project investment, and the Rehladone platform.',
+    eyebrow: 'Sectors',
+    h1: 'Six sectors, one operating standard.',
+    lede:
+      'The group works where goods, energy and capital move. Each sector below says what is actually done, and by which company.',
+    blocks: [
+      {
+        type: 'sectors',
+        items: [
+          {
+            title: 'Shipping and chartering',
+            text: 'Vessel chartering for individual projects, with oil and gas shipping contracts as the core.',
+            href: '/sectors/shipping',
+          },
+          {
+            title: 'Transport and logistics',
+            text: 'Road transport and logistics coordination between port, warehouse and site.',
+            href: '/sectors/transport',
+          },
+          {
+            title: 'Energy',
+            text: 'Field and reservoir studies, recovery projects, equipment supply, EPCC and maintenance.',
+            href: '/sectors/energy',
+          },
+          {
+            title: 'Technology and communications',
+            text: 'Platforms, applications and digital automation for operators.',
+            href: '/technology',
+          },
+          {
+            title: 'Project investment',
+            text: 'Holding and investment in construction, infrastructure and technology.',
+            href: '/sectors/investment',
+          },
+          {
+            title: 'Rehladone',
+            text: 'A scheduled shared-transport platform for passengers and drivers.',
+            href: '/rehladone',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'sectors/shipping',
+    title: 'Shipping and chartering',
+    description:
+      'Ship chartering for individual projects and shipping contracts for the oil and gas industry, handled by EBI Transport & Logistics from Cairo.',
+    eyebrow: 'Sector',
+    h1: 'Shipping and chartering',
+    lede:
+      'A vessel chosen for the cargo, not the other way round. Chartering is handled project by project, including the terms and the documents that let the cargo sail.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'How a charter is put together',
+        paragraphs: [
+          'Every enquiry starts with four facts: what is moving, from where to where, when it has to arrive, and what the cargo needs on board. Those four decide the vessel class, the route and the laycan before anyone discusses a rate.',
+          'From there the work is the contract: the charter party, the loading and discharge terms, the documents the port will ask for, and the person who answers the phone when a berth moves by two days.',
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'Where the experience sits',
+        items: [
+          {
+            title: 'Oil and gas cargo',
+            text: 'Shipping contracts inside the oil and gas supply chain, where equipment and materials are on a critical path.',
+          },
+          {
+            title: 'Project chartering',
+            text: 'One-off movements where the vessel is chosen for a single load rather than a fixed liner schedule.',
+          },
+          {
+            title: 'Repeat routes',
+            text: 'The same movement done again, with the terms already agreed and the documents on file.',
+          },
+        ],
+      },
+      {
+        type: 'cta',
+        heading: 'Charter enquiry',
+        text: 'Send the cargo, the ports and the dates. You get a vessel and a price, or a straight answer about why it will not work.',
+        primary: { label: 'Contact the Cairo office', href: '/contact' },
+        secondary: { label: 'Transport & Logistics', href: '/transport-logistics' },
+      },
+    ],
+  },
+  {
+    slug: 'sectors/transport',
+    title: 'Transport and logistics',
+    description:
+      'Road transport and logistics coordination in Egypt: moving goods and equipment between port, warehouse and site, with the paperwork handled.',
+    eyebrow: 'Sector',
+    h1: 'Transport and logistics',
+    lede:
+      'The distance between the port and the site is where schedules are lost. This is the part of the group that keeps that distance short.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'What is handled',
+        paragraphs: [
+          'Transport is arranged around the delivery date rather than the departure date: what has to be on site, when the site can receive it, and which documents the gate will ask for.',
+          'Logistics coordination covers what sits between the two: handling at the port, storage, sequencing of deliveries so that a site is not holding what it cannot yet install, and the paperwork that travels with the cargo.',
+        ],
+      },
+      {
+        type: 'cards',
+        heading: 'Services',
+        columns: 3,
+        items: [
+          { title: 'Road transport', text: 'Movement of goods and equipment, planned to the receiving window.' },
+          { title: 'Port handling', text: 'Collection, clearance coordination and staging before onward movement.' },
+          { title: 'Delivery sequencing', text: 'Getting material to site in the order the work needs it, not all at once.' },
+        ],
+      },
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'Vehicle count, fleet types and warehouse capacity are not published yet. They will be added with figures the company confirms, not estimates.',
+      },
+      {
+        type: 'cta',
+        heading: 'Move something',
+        text: 'Tell us what is moving and where it has to be.',
+        primary: { label: 'Contact', href: '/contact' },
+        secondary: { label: 'Shipping and chartering', href: '/sectors/shipping' },
+      },
+    ],
+  },
+  {
+    slug: 'sectors/energy',
+    title: 'Energy — oil, gas and power services',
+    description:
+      'Energy services from EBI UNITED: field development and reservoir studies, improved and enhanced oil recovery, equipment supply, EPCC and maintenance, oilfield chemicals, power generation and digital automation.',
+    eyebrow: 'Sector',
+    h1: 'Energy: oil, gas and power.',
+    lede:
+      'Technical work across the field life — from the study that decides where to drill, to the chemicals that keep the flow going, to the plant that turns it into power.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'Two halves of the same operation',
+        paragraphs: [
+          'The energy division works on the upstream side and the power side. Upstream is where the reservoir is understood and produced; power is where generation, infrastructure and automation are built and maintained.',
+          'The two are usually sold separately by different companies. Here they sit under one division, which matters when a project needs both a field study and the electrical infrastructure to go with it.',
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'Power generation and automation',
+        items: [
+          {
+            title: 'Power generation',
+            text: 'Construction and maintenance of power plants, energy infrastructure and electrical systems for industrial and government clients.',
+          },
+          {
+            title: 'Digital automation',
+            text: 'Monitoring and automation platforms that improve how an energy operation is run, measured and reported.',
+          },
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'Field, reservoir and production',
+        items: [
+          { title: 'Field and reservoir consultancy', text: 'Field development plans, full field reviews, reserve estimation (OOIP) and production enhancement.' },
+          { title: 'Improved and enhanced recovery', text: 'Thermal and chemical IOR/EOR projects, including nanotechnological applications.' },
+          { title: 'Equipment and materials supply', text: 'Artificial lift systems, completion tools, thermal wellheads and surface instrumentation.' },
+          { title: 'EPCC and infrastructure maintenance', text: 'Full EPCC for pipelines and facilities, plus operations and maintenance for flowline integrity.' },
+          { title: 'Chemicals and sustainability', text: 'Oilfield chemicals manufacturing, bioremediation and industrial wastewater treatment.' },
+        ],
+      },
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'Certifications, partner names and reference projects for the energy division are not listed yet. They will be added only where the client or partner has agreed to be named.',
+      },
+      {
+        type: 'cta',
+        heading: 'Energy enquiry',
+        text: 'A field study, a recovery project, a plant, or the automation on top of it.',
+        primary: { label: 'Contact', href: '/contact' },
+        secondary: { label: 'The group', href: '/group' },
+      },
+    ],
+  },
+  {
+    slug: 'sectors/investment',
+    title: 'Project investment',
+    description:
+      'Project investment through EBI Smart Investments in Dubai: holding and investment in construction, infrastructure and technology ventures.',
+    eyebrow: 'Sector',
+    h1: 'Project investment',
+    lede:
+      'Capital, structure and the group’s own operating capability, brought to ventures in construction, infrastructure and technology.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'The approach',
+        paragraphs: [
+          'The group invests where it can do more than write a cheque. That means projects inside the sectors it already operates in, with a partner who runs the day-to-day and a structure that defines who decides what before the money moves.',
+          'It also means a longer view than a fund’s cycle: an investment that the group’s own companies can serve — moving its materials, building its systems, maintaining its plant — is worth more to the group than one that only produces a return.',
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'Where the group invests',
+        items: [
+          { title: 'Construction', text: 'Projects with a defined scope and a credible contractor.' },
+          { title: 'Infrastructure', text: 'Assets that serve a region and need patient capital.' },
+          { title: 'Technology', text: 'Platforms and systems with a route to revenue, including the group’s own.' },
+        ],
+      },
+      {
+        type: 'cta',
+        heading: 'Bring a project',
+        text: 'The outline first: what it is, where it sits, what is committed, what is missing.',
+        primary: { label: 'Contact the Dubai office', href: '/contact' },
+        secondary: { label: 'EBI Smart Investments', href: '/smart-investments' },
+      },
+    ],
+  },
+  {
+    slug: 'rehladone',
+    title: 'Rehladone — scheduled shared transport',
+    description:
+      'Rehladone is a shared-transport platform connecting passengers and drivers on scheduled trips, built and operated by the EBI group.',
+    eyebrow: 'Platform',
+    h1: 'Rehladone',
+    lede:
+      'A shared-transport platform built around scheduled trips: cheaper for the passenger, worthwhile for the driver, and predictable for both.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'The idea',
+        paragraphs: [
+          'Most ride-hailing is priced by the minute and decided at the last moment. Rehladone works the other way: trips are scheduled in advance, seats are shared, and the price is set before anyone gets in the car.',
+          'That suits the daily journey — the commute, the university run, the regular hospital visit — better than a meter does. The passenger knows the cost and the departure time. The driver knows the route and the load before starting.',
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'What the platform does',
+        items: [
+          { title: 'Scheduled trips', text: 'Departures planned ahead rather than requested on demand.' },
+          { title: 'Shared seats', text: 'More than one passenger on the same route, which is what makes the price lower.' },
+          { title: 'Savings on both sides', text: 'A lower fare for the passenger and a fuller, more predictable day for the driver.' },
+        ],
+      },
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'The app store links, coverage cities and launch date are not published on this site yet. They will be added when the operating company confirms them.',
+      },
+      {
+        type: 'cta',
+        heading: 'Technology behind the platform',
+        text: 'Rehladone is built on the group’s own digital capability.',
+        primary: { label: 'Technology', href: '/technology' },
+        secondary: { label: 'Contact', href: '/contact' },
+      },
+    ],
+  },
+  {
+    slug: 'evidence',
+    title: 'Evidence — licences, entities and what can be verified',
+    description:
+      'What EBI UNITED can evidence today: the two licensed companies, the Dubai licence number, the offices, and what is still to be published.',
+    eyebrow: 'Evidence',
+    h1: 'What can be checked today.',
+    lede:
+      'A group is trusted for what can be verified, not for what it says about itself. This page lists what is verifiable now, and what is still missing.',
+    blocks: [
+      {
+        type: 'facts',
+        heading: 'Verifiable now',
+        items: [
+          { label: 'Egypt', value: 'E B I for Transportation and Logistics Services', note: 'Cairo' },
+          { label: 'United Arab Emirates', value: 'E B I Smart Investment L.L.C', note: 'Dubai licence 944507' },
+          { label: 'Group brand', value: 'EBI UNITED' },
+          { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Still to be published',
+        paragraphs: [
+          'Three things would make this page what it should be, and none of them can be invented: the names of clients who have agreed to be named, the certifications the companies actually hold, and reference projects with a date and a scope.',
+          'They are listed below as open items rather than filled with something plausible. A visitor can tell the difference, and so can a procurement team.',
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'Open items',
+        items: [
+          { title: 'Client references', text: 'Names and projects, with each client’s written agreement.' },
+          { title: 'Certifications', text: 'ISO and sector certifications, with certificate numbers and issuing bodies.' },
+          { title: 'Project record', text: 'Selected contracts with dates, scope and outcome.' },
+          { title: 'Egyptian registration', text: 'The commercial registration number and tax registration for the Cairo company.' },
+          { title: 'Leadership', text: 'Board and management names, once the group decides to publish them.' },
+        ],
+      },
+      {
+        type: 'cta',
+        heading: 'Need a document we have not published?',
+        text: 'Licences, registration certificates and references can be provided directly for a tender or a due-diligence file.',
+        primary: { label: 'Request documents', href: '/contact' },
+        secondary: { label: 'Investor information', href: '/investors' },
+      },
+    ],
+  },
+  {
+    slug: 'investors',
+    title: 'Investor relations',
+    description:
+      'Investor information for EBI UNITED: group structure, investment approach through EBI Smart Investments, and the route for institutional enquiries.',
+    eyebrow: 'Investors',
+    h1: 'Investor relations',
+    lede:
+      'How the group is structured, what it invests in, and who to speak to about a position, a partnership or a project.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'The structure in one paragraph',
+        paragraphs: [
+          'EBI UNITED is the group brand. Operating activity sits in two licensed companies: EBI Transport & Logistics in Egypt and EBI Smart Investments in Dubai. Technology and communications are delivered as a shared capability across both rather than as a separate legal entity.',
+        ],
+      },
+      {
+        type: 'cards',
+        heading: 'For investors',
+        columns: 2,
+        items: [
+          { title: 'Group profile', text: 'The company profile document, in English and Arabic, is being rebuilt on the current identity and will be downloadable here.', pending: true },
+          { title: 'Governance', text: 'Board composition, decision rights and reporting lines will be published once the group confirms them.', pending: true },
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Enquiries',
+        paragraphs: [
+          'Institutional enquiries, partnership proposals and due-diligence requests go to the Dubai office and are routed from there. Documents that cannot be published — licences, registration certificates, references — are provided directly under an NDA where one is needed.',
+        ],
+      },
+      {
+        type: 'cta',
+        heading: 'Speak to the group',
+        text: 'One route in, whatever the question.',
+        primary: { label: 'Contact', href: '/contact' },
+        secondary: { label: 'Evidence', href: '/evidence' },
+      },
+    ],
+  },
+  {
+    slug: 'contact',
+    title: 'Contact EBI UNITED — Cairo and Dubai',
+    description:
+      'Contact EBI UNITED: the Cairo office for transport, shipping and logistics, and the Dubai office for investment and group enquiries.',
+    eyebrow: 'Contact',
+    h1: 'Two offices, one route in.',
+    lede:
+      'Tell us which company the enquiry belongs to, or send it to the group and it will be routed.',
+    blocks: [
+      {
+        type: 'cards',
+        heading: 'Offices',
+        columns: 2,
+        items: [
+          {
+            title: 'Dubai — EBI Smart Investments',
+            text: 'Investment, holding activity and group enquiries.\n+971 55 724 3353\ninfo@ebicompany.com',
+            tag: 'United Arab Emirates',
+          },
+          {
+            title: 'Cairo — EBI Transport & Logistics',
+            text: 'Shipping, chartering, transport and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo\n+20 115 085 9031',
+            tag: 'Egypt',
+          },
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'What to send',
+        paragraphs: [
+          'For a charter or a movement: the cargo, the ports, the dates and the volume. For a project or an investment: what it is, where it sits, what is committed and what is missing. For a tender or due diligence: the document list and the deadline.',
+          'A short, specific first message gets a useful answer. A general introduction gets a general one.',
+        ],
+      },
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'An enquiry form that routes to the right company is being built. Until it is live, email reaches the same people — and a named contact for each company will be added here.',
+      },
+    ],
+  },
+  {
+    slug: 'legal/privacy',
+    title: 'Privacy notice',
+    description: 'How EBI UNITED handles personal data collected through this website.',
+    eyebrow: 'Legal',
+    h1: 'Privacy notice',
+    updated: '2026-12-18',
+    blocks: [
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'Draft. This notice describes what the site does today. It must be reviewed against Egyptian and UAE data-protection law, and against the group’s registered details, before the site is published on a public domain.',
+      },
+      {
+        type: 'prose',
+        heading: 'What this site collects',
+        paragraphs: [
+          'This site sets no advertising cookies and runs no third-party tracking scripts. It loads its fonts and images from its own server, so reading a page does not send a request to another company.',
+          'If you email the address on the contact page, the message and the address it came from are held by the office that receives it, for as long as it takes to answer and to keep a record of the enquiry.',
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Your rights',
+        paragraphs: [
+          'You can ask what personal data the group holds about you, ask for a copy, ask for a correction, or ask for it to be deleted. Write to info@ebicompany.com and say what you want; the request is answered by the office that holds the data.',
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Controller',
+        paragraphs: [
+          'The company responsible for the data depends on which office you dealt with: E B I Smart Investment L.L.C in Dubai, or E B I for Transportation and Logistics Services in Cairo. Registered details for both are being added to this page.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'legal/terms',
+    title: 'Terms of use',
+    description: 'The terms on which this website is provided.',
+    eyebrow: 'Legal',
+    h1: 'Terms of use',
+    updated: '2026-12-18',
+    blocks: [
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'Draft. To be reviewed with the group’s legal adviser, including the governing law and the registered details of each company, before publication on a public domain.',
+      },
+      {
+        type: 'prose',
+        heading: 'This site is information, not an offer',
+        paragraphs: [
+          'Everything on this site describes the group and its companies. It is not an offer to sell, a solicitation to invest, or a commitment to provide a service. Any engagement is governed by the contract signed with the relevant company, not by these pages.',
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Accuracy',
+        paragraphs: [
+          'The group keeps this site as accurate as it can, and corrects errors when they are found. Figures, service lists and availability can change without notice. Where a detail is not yet confirmed it is marked as such rather than presented as fact.',
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Content and marks',
+        paragraphs: [
+          'The text, the identity and the marks on this site belong to the group. You may read, quote and link to the site; you may not present its content as your own or use the marks without written permission.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'legal/cookies',
+    title: 'Cookies',
+    description: 'What this website stores in your browser.',
+    eyebrow: 'Legal',
+    h1: 'Cookies',
+    updated: '2026-12-18',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'What is stored',
+        paragraphs: [
+          'This site uses no advertising or analytics cookies. It stores one preference: the language you last chose, so that the next page you open is in the same language. That value stays in your browser and is not sent anywhere.',
+          'If analytics or a consent banner is added later, this page will list what is set, what it is for, and how long it lasts, before it goes live.',
+        ],
+      },
+      {
+        type: 'prose',
+        heading: 'Removing it',
+        paragraphs: [
+          'Clearing site data in your browser removes the stored language preference. Nothing else is kept.',
+        ],
+      },
+    ],
+  },
+];

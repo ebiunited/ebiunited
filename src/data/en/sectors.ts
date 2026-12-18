@@ -304,8 +304,7 @@ export const sectors: Page[] = [
     h1: 'What can be checked today.',
     lede:
       'A group is trusted for what can be verified, not for what it says about itself. This page lists what is verifiable now, and what is still missing.',
-    blocks: [
-      {
+    blocks: [      {
         type: 'facts',
         heading: 'Verifiable now',
         items: [
@@ -314,16 +313,14 @@ export const sectors: Page[] = [
           { label: 'Group brand', value: 'EBI UNITED' },
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
         ],
-      },
-      {
+      },      {
         type: 'prose',
         heading: 'Still to be published',
         paragraphs: [
           'Three things would make this page what it should be, and none of them can be invented: the names of clients who have agreed to be named, the certifications the companies actually hold, and reference projects with a date and a scope.',
           'They are listed below as open items rather than filled with something plausible. A visitor can tell the difference, and so can a procurement team.',
         ],
-      },
-      {
+      },      {
         type: 'list',
         heading: 'Open items',
         items: [
@@ -333,8 +330,23 @@ export const sectors: Page[] = [
           { title: 'Egyptian registration', text: 'The commercial registration number and tax registration for the Cairo company.' },
           { title: 'Leadership', text: 'Board and management names, once the group decides to publish them.' },
         ],
-      },
-      {
+      },      {
+        type: 'prose',
+        heading: 'The document this site is built from',
+        paragraphs: [
+          'The copy here comes from the group’s 2026 company profile: the about text, the mission and vision, the five service areas, the Rehladone platform, and the Dubai contact details. It is the only public document the group has given us to work from.',
+          'That sets the boundary. A claim that is in the document appears on this site. A claim that is not in it does not, however ordinary it would be for a company to make it — and where a page needs a figure the document does not carry, the page says so rather than filling the gap.',
+        ],
+      },      {
+        type: 'facts',
+        heading: 'What the document covers',
+        items: [
+          { label: 'Document', value: 'Company profile, 2026', note: 'Nine pages.' },
+          { label: 'Sections', value: 'About, mission and vision, services, Rehladone, contact' },
+          { label: 'Contact route', value: '+971 55 724 3353', note: 'info@ebicompany.com' },
+          { label: 'Website', value: 'www.ebicompany.com' },
+        ],
+      },      {
         type: 'cta',
         heading: 'Need a document we have not published?',
         text: 'Licences, registration certificates and references can be provided directly for a tender or a due-diligence file.',

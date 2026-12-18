@@ -1,0 +1,14 @@
+---
+import type { Locale, Page } from '../data/types';
+import Base from '../layouts/Base.astro';
+import Hero from './Hero.astro';
+import Blocks from './Blocks.astro';
+
+interface Props { locale: Locale; page: Page; }
+const { locale, page } = Astro.props;
+---
+
+<Base locale={locale} page={page}>
+  <Hero locale={locale} page={page} />
+  {page.blocks.map((block, i) => <Blocks block={block} locale={locale} index={i} />)}
+</Base>

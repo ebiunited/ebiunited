@@ -1,0 +1,117 @@
+---
+import type { Locale, Page } from '../data/types';
+import { contact, site, ui } from '../data/site';
+import { href } from '../lib/url';
+
+interface Props { locale: Locale; page: Page; }
+const { locale, page } = Astro.props;
+const t = ui[locale];
+const isHome = page.slug === '';
+---
+
+<section class:list={['hero', 'dark', isHome ? 'hero--home' : 'hero--page']}>
+  <div class="hero-geometry" aria-hidden="true">
+    <span class="geo-line"></span>
+    <span class="geo-cut"></span>
+  </div>
+  <div class="wrap wrap--wide hero-inner">
+    {page.eyebrow && <p class="eyebrow" data-reveal>{page.eyebrow}</p>}
+    <h1 data-reveal style="--delay:80ms">{page.h1}</h1>
+    {page.lede && <p class="hero-lede" data-reveal style="--delay:160ms">{page.lede}</p>}
+
+    {isHome && (
+      <div class="hero-foot" data-reveal style="--delay:240ms">
+        <a class="button button--gold" href={href('/contact', locale)}>{t.contactCta}</a>
+        <div class="hero-entities">
+          <a href={href('/transport-logistics', locale)}>
+            <span class="hero-entity-label">{locale === 'ar' ? 'مصر' : 'Egypt'}</span>
+            <span class="hero-entity-name">{locale === 'ar' ? 'إي بي آي للنقل والخدمات اللوجستية' : 'EBI Transport & Logistics'}</span>
+          </a>
+          <a href={href('/smart-investments', locale)}>
+            <span class="hero-entity-label">{locale === 'ar' ? 'الإمارات' : 'UAE'}</span>
+            <span class="hero-entity-name">{locale === 'ar' ? 'إي بي آي سمارت للاستثمار' : 'EBI Smart Investments'}</span>
+          </a>
+        </div>
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding-block: clamp(3.5rem, 9vw, 8rem) clamp(3rem, 7vw, 6rem);
+    isolation: isolate;
+  }
+  .hero--page { padding-block: clamp(3rem, 6vw, 5.5rem) clamp(2.5rem, 5vw, 4rem); }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset-block-end: 0;
+    inset-inline: 0;
+    block-size: 1px;
+    background: linear-gradient(to right, var(--gold), transparent 55%);
+    opacity: 0.5;
+  }
+  .hero-geometry { position: absolute; inset: 0; z-index: -1; }
+  .geo-line {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: clamp(2rem, 12vw, 14rem);
+    inline-size: 1px;
+    block-size: 100%;
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .geo-cut {
+    position: absolute;
+    inset-block-start: clamp(-6rem, -8vw, -3rem);
+    inset-inline-end: clamp(-4rem, -6vw, -2rem);
+    inline-size: clamp(14rem, 26vw, 26rem);
+    aspect-ratio: 1;
+    border: 1px solid rgba(213, 181, 117, 0.22);
+    clip-path: polygon(38% 0, 100% 0, 100% 62%, 62% 100%, 0 100%, 0 38%);
+  }
+
+  .hero-inner { position: relative; }
+  .hero h1 {
+    font-size: var(--step-5);
+    max-width: 20ch;
+    letter-spacing: -0.02em;
+  }
+  html[lang='ar'] .hero h1 { max-width: 24ch; letter-spacing: 0; }
+  .hero-lede {
+    margin-block-start: clamp(1.25rem, 2.5vw, 2rem);
+    max-width: 52ch;
+    font-size: var(--step-1);
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.82);
+  }
+  .hero-foot {
+    margin-block-start: clamp(2rem, 4vw, 3.5rem);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 4rem);
+    justify-content: space-between;
+  }
+  .hero-entities { display: flex; gap: clamp(1.5rem, 4vw, 3.5rem); flex-wrap: wrap; }
+  .hero-entities a {
+    display: grid;
+    gap: 0.3rem;
+    text-decoration: none;
+    color: var(--white);
+    border-inline-start: 1px solid rgba(255, 255, 255, 0.22);
+    padding-inline-start: 1rem;
+    transition: border-color 200ms var(--ease);
+  }
+  .hero-entities a:hover { border-inline-start-color: var(--gold); }
+  .hero-entity-label {
+    font-size: 0.6875rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  html[lang='ar'] .hero-entity-label { letter-spacing: 0; font-size: 0.75rem; }
+  .hero-entity-name { font-size: 1rem; color: rgba(255, 255, 255, 0.92); }
+</style>

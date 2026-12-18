@@ -1,0 +1,15 @@
+---
+import type { GetStaticPaths } from 'astro';
+import PageView from '../../components/PageView.astro';
+import { getPage, slugs } from '../../data/index';
+
+export const getStaticPaths = (() =>
+  slugs.map((slug) => ({
+    params: { slug: slug === '' ? undefined : slug },
+    props: { page: getPage('ar', slug)! },
+  }))) satisfies GetStaticPaths;
+
+const { page } = Astro.props;
+---
+
+<PageView locale="ar" page={page} />

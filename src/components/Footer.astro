@@ -1,0 +1,137 @@
+---
+import type { Locale } from '../data/types';
+import { contact, legalName, nav, site, ui } from '../data/site';
+import { href } from '../lib/url';
+import Mark from './Mark.astro';
+
+interface Props { locale: Locale; slug: string; }
+const { locale, slug } = Astro.props;
+const t = ui[locale];
+const n = nav(locale);
+const other: Locale = locale === 'ar' ? 'en' : 'ar';
+const year = new Date().getFullYear();
+const groups: { title: string; links: { label: string; href: string }[] }[] = [
+  { title: locale === 'ar' ? 'المجموعة' : 'Group', links: n.group },
+  { title: locale === 'ar' ? 'الشركات' : 'Companies', links: n.companies },
+  { title: locale === 'ar' ? 'المعلومات' : 'Information', links: n.company },
+];
+---
+
+<footer class="site-footer dark">
+  <div class="wrap wrap--wide footer-grid">
+    <div class="footer-brand">
+      <Mark class="footer-mark" title={site.groupName[locale]} />
+      <p class="footer-name">{site.groupName[locale]}</p>
+      <p class="footer-tagline">{site.tagline[locale]}</p>
+      <a class="footer-lang" href={href(slug, other)} hreflang={other} lang={other}>
+        {other === 'ar' ? 'العربية' : 'English'}
+      </a>
+    </div>
+
+    {groups.map((g) => (
+      <div class="footer-col">
+        <h2 class="footer-heading">{g.title}</h2>
+        <ul>
+          {g.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </div>
+    ))}
+
+    <div class="footer-col footer-contact">
+      <h2 class="footer-heading">{contact.dubai.label[locale]}</h2>
+      <address>
+        {contact.dubai.lines[locale].map((line) => <span>{line}</span>)}
+        <a href={`tel:${contact.dubai.phone.replace(/\s/g, '')}`} dir="ltr">{contact.dubai.phone}</a>
+        <a href={`mailto:${contact.dubai.email}`} dir="ltr">{contact.dubai.email}</a>
+        <a href={contact.dubai.websiteUrl} dir="ltr">{contact.dubai.website}</a>
+      </address>
+    </div>
+  </div>
+
+  <div class="wrap wrap--wide footer-base">
+    <p>© {year} {legalName(locale)}. {locale === 'ar' ? 'جميع الحقوق محفوظة.' : 'All rights reserved.'}</p>
+    <ul class="footer-legal">
+      {n.legal.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+    </ul>
+  </div>
+</footer>
+
+<style>
+  .site-footer { padding-block: clamp(3rem, 6vw, 5rem) 1.5rem; }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr repeat(3, 1fr) 1.4fr;
+    gap: clamp(1.5rem, 3vw, 3rem);
+  }
+  :global(.footer-mark) { inline-size: 92px; color: var(--gold); }
+  :global(.footer-mark) path { fill: var(--gold); }
+  .footer-name {
+    font-family: var(--font-display);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    margin-block-start: 1rem;
+  }
+  html[lang='ar'] .footer-name { font-family: var(--font-arabic); letter-spacing: 0; font-size: 0.9375rem; }
+  .footer-tagline {
+    color: rgba(255, 255, 255, 0.66);
+    font-size: 0.9375rem;
+    margin-block-start: 0.5rem;
+    max-inline-size: 26ch;
+  }
+  .footer-lang {
+    display: inline-block;
+    margin-block-start: 1.25rem;
+    font-size: 0.875rem;
+    color: var(--gold);
+    text-decoration: none;
+    border-block-end: 1px solid rgba(213, 181, 117, 0.4);
+    padding-block-end: 2px;
+  }
+  .footer-heading {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-block-end: 1rem;
+  }
+  html[lang='ar'] .footer-heading { font-family: var(--font-arabic); letter-spacing: 0; font-size: 0.875rem; }
+  .footer-col ul { list-style: none; display: grid; gap: 0.55rem; }
+  .footer-col a {
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+    font-size: 0.9375rem;
+    transition: color 160ms var(--ease);
+  }
+  .footer-col a:hover { color: var(--white); }
+  .footer-contact address { font-style: normal; display: grid; gap: 0.4rem; font-size: 0.9375rem; color: rgba(255, 255, 255, 0.78); }
+  .footer-contact a { color: rgba(255, 255, 255, 0.9); }
+
+  .footer-base {
+    margin-block-start: clamp(2.5rem, 5vw, 4rem);
+    padding-block-start: 1.25rem;
+    border-block-start: 1px solid var(--hairline-dark);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8125rem;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  .footer-legal { list-style: none; display: flex; gap: 1.25rem; }
+  .footer-legal a { color: rgba(255, 255, 255, 0.7); text-decoration: none; }
+  .footer-legal a:hover { color: var(--white); }
+
+  @media (max-width: 1100px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .footer-brand { grid-column: 1 / -1; }
+  }
+  @media (max-width: 620px) {
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-base { flex-direction: column; align-items: flex-start; }
+  }
+</style>

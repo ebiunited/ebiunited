@@ -7,7 +7,7 @@ export const core: Page[] = [
     description:
       'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE: shipping, logistics, transport, energy, technology and financial services.',
     eyebrow: 'Egypt · United Arab Emirates',
-    h1: 'One group. Six sectors. One standard.',
+    h1: 'One group. Five sectors. One standard.',
     lede:
       'Shipping, logistics, transportation, energy, technology and financial services, delivered under one accountable standard across Egypt and the UAE.',
     blocks: [
@@ -189,6 +189,14 @@ export const core: Page[] = [
       'Transport and logistics from Cairo, with ship chartering built around individual projects and long experience in shipping contracts for the oil and gas industry.',
     blocks: [
       {
+        type: 'media',
+        caption: 'The Cairo operation: chartering, road transport, and the port work that sits between them.',
+        alt: 'Reserved for a photograph of the Cairo operation',
+        placeholder:
+          'A vessel alongside at Alexandria with cargo handling in frame, or the yard at the Cairo office with trucks loading — daylight, wide, the group’s own equipment.',
+        ratio: '16/9',
+      },
+      {
         type: 'prose',
         heading: 'What the company does',
         paragraphs: [
@@ -249,6 +257,14 @@ export const core: Page[] = [
     lede:
       'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',
     blocks: [
+      {
+        type: 'media',
+        caption: 'The Dubai side: holding and investment, and the construction and infrastructure it sits behind.',
+        alt: 'Reserved for a photograph of the Dubai operation',
+        placeholder:
+          'A site under construction in Dubai with the group’s work visible in frame, or the office with the project record open on the table — daylight, wide, no stock imagery.',
+        ratio: '16/9',
+      },
       {
         type: 'prose',
         heading: 'What the company does',

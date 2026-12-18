@@ -4,7 +4,7 @@ import type { Locale } from './types';
 export const home = {
   en: {
     eyebrow: 'Egypt · United Arab Emirates',
-    h1: ['One group.', 'Six sectors.', 'One standard.'],
+    h1: ['One group.', 'Five sectors.', 'One standard.'],
     lede:
       'EBI UNITED is the group brand for two licensed companies, one in Cairo and one in Dubai, that move goods, build projects and invest under one accountable standard.',
     cta: 'Start a conversation',
@@ -34,7 +34,7 @@ export const home = {
       },
     },
     sectorsLabel: 'The sectors',
-    sectorsIntro: 'Five sectors, one platform: six areas of work. Each one says what is actually done, and where to go next.',
+    sectorsIntro: 'Five sectors and one platform. Each one says what is actually done, and where to go next.',
     sectors: [
       {
         n: '01',
@@ -107,7 +107,7 @@ export const home = {
       },
     ],
     platform: {
-      label: 'The sixth',
+      label: 'The platform',
       h2: 'Rehladone',
       text:
         'A shared-transport platform built around scheduled trips: seats are shared, the price is set before anyone gets in the car, and the trip costs the passenger less while still paying the driver.',
@@ -150,7 +150,7 @@ export const home = {
   },
   ar: {
     eyebrow: 'مصر · الإمارات العربية المتحدة',
-    h1: ['مجموعة واحدة.', 'ستة قطاعات.', 'معيار واحد.'],
+    h1: ['مجموعة واحدة.', 'خمسة قطاعات.', 'معيار واحد.'],
     lede:
       'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في القاهرة وأخرى في دبي، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
     cta: 'ابدأ حديثًا',
@@ -180,7 +180,7 @@ export const home = {
       },
     },
     sectorsLabel: 'القطاعات',
-    sectorsIntro: 'خمسة قطاعات ومنصة واحدة: ست مجالات عمل. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
+    sectorsIntro: 'خمسة قطاعات ومنصة واحدة. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
     sectors: [
       {
         n: '01',
@@ -253,7 +253,7 @@ export const home = {
       },
     ],
     platform: {
-      label: 'السادس',
+      label: 'المنصة',
       h2: 'رحلادون',
       text:
         'منصة نقل مشترك تُبنى حول رحلات مجدولة: المقاعد تُشارك، والسعر يُحدد قبل أن يستقل أحد السيارة، فتصبح الرحلة أرخص للراكب ومُجدية للسائق.',

@@ -40,6 +40,7 @@
   /* Geometry — from the mark: stroke 30, counters 18.5, chamfer 46.7deg */
   --stroke: 2px;
   --chamfer: clamp(18px, 2.4vw, 34px);
+  --cut-lg: clamp(30px, 4.2vw, 64px);
   --radius: 2px;
 
   /* Motion */

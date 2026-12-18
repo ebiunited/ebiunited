@@ -93,9 +93,10 @@ ul, ol { margin: 0; padding: 0; }
 .section { padding-block: var(--section-y); }
 .section--tight { padding-block: calc(var(--section-y) * 0.6); }
 
-.dark { background: var(--navy); color: var(--white); }
-.dark h1, .dark h2, .dark h3 { color: var(--white); }
-.sand { background: var(--sand); }
+.dark { background: var(--surface-inverse); color: var(--ink-inverse); }
+.dark h1, .dark h2, .dark h3 { color: var(--ink-inverse); }
+.sand { background: var(--surface-alt); }
+.white { background: var(--surface); color: var(--ink); }
 
 .eyebrow {
   display: flex;
@@ -106,10 +107,10 @@ ul, ol { margin: 0; padding: 0; }
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--gold-700);
+  color: var(--accent-text);
   margin: 0 0 1.1rem;
 }
-.dark .eyebrow { color: var(--gold); }
+.dark .eyebrow { color: var(--accent); }
 html[lang='ar'] .eyebrow { letter-spacing: 0; text-transform: none; font-size: var(--step-0); }
 
 .eyebrow::before {
@@ -123,17 +124,16 @@ html[lang='ar'] .eyebrow { letter-spacing: 0; text-transform: none; font-size: v
 .lede {
   font-size: var(--step-1);
   line-height: 1.55;
-  color: var(--navy-700);
+  color: var(--ink-muted);
   max-width: var(--measure);
 }
-.dark .lede { color: rgba(255, 255, 255, 0.82); }
+.dark .lede { color: var(--ink-inverse-muted); }
 
 .prose { max-width: var(--measure); }
-.prose p { color: var(--navy-700); }
-.dark .prose p { color: rgba(255, 255, 255, 0.8); }
+.prose p { color: var(--ink-muted); }
+.dark .prose p { color: var(--ink-inverse-muted); }
 
-.hairline { border: 0; border-block-start: 1px solid var(--hairline); margin: 0; }
-.dark .hairline { border-block-start-color: var(--hairline-dark); }
+.hairline { border: 0; border-block-start: 1px solid var(--line); margin: 0; }
 
 /* The mark's chamfer, used as the site's cut corner */
 .chamfer {
@@ -186,11 +186,11 @@ html[lang='ar'] .eyebrow { letter-spacing: 0; text-transform: none; font-size: v
   border: 1px solid transparent;
   transition: background 180ms var(--ease), color 180ms var(--ease), border-color 180ms var(--ease);
 }
-.button--gold { background: var(--gold); color: var(--navy); }
+.button--gold { background: var(--accent); color: var(--on-accent); }
 .button--gold:hover { background: #e2c68f; }
-.button--navy { background: var(--navy); color: var(--white); }
-.button--navy:hover { background: var(--navy-800); }
-.button--ghost { border-color: rgba(255, 255, 255, 0.35); color: var(--white); }
-.button--ghost:hover { border-color: var(--white); }
-.button--outline { border-color: var(--navy); color: var(--navy); }
-.button--outline:hover { background: var(--navy); color: var(--white); }
+.button--navy { background: var(--surface-inverse); color: var(--ink-inverse); }
+.button--navy:hover { filter: brightness(1.15); }
+.button--ghost { border-color: var(--line-inverse); color: var(--ink-inverse); }
+.button--ghost:hover { border-color: var(--ink-inverse); }
+.button--outline { border-color: var(--line); color: var(--ink); }
+.button--outline:hover { border-color: var(--ink); }

@@ -8,7 +8,7 @@ interface Props { locale: Locale; page: Page; }
 const { locale, page } = Astro.props;
 ---
 
-<Base locale={locale} page={page}>
+<Base locale={locale} page={page} themed>
   <Hero locale={locale} page={page} />
   {page.blocks.map((block, i) => <Blocks block={block} locale={locale} index={i} />)}
 </Base>

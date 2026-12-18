@@ -7,7 +7,7 @@ export const sectors: Page[] = [
     description:
       'The six areas EBI UNITED works in: shipping and chartering, transport and logistics, energy, technology and communications, project investment, and the Rehladone platform.',
     eyebrow: 'Sectors',
-    h1: 'Six sectors, one operating standard.',
+    h1: 'Five sectors, one operating standard.',
     lede:
       'The group works where goods, energy and capital move. Each sector below says what is actually done, and by which company.',
     blocks: [

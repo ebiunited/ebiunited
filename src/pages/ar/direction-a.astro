@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Cut from '../../components/directions/Cut.astro';
+import type { Page } from '../../data/types';
+
+const page: Page = {
+  slug: 'direction-a',
+  title: 'الاتجاه أ — القطع · إي بي آي يونايتد',
+  description: 'اتجاه الصفحة الرئيسية أ: قطع العلامة يقصّ الصفحة.',
+  h1: '',
+  blocks: [],
+  noindex: true,
+};
+---
+
+<Base locale="ar" page={page} bare>
+  <Cut locale="ar" />
+</Base>

@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Cut from '../components/directions/Cut.astro';
+import type { Page } from '../data/types';
+
+const page: Page = {
+  slug: 'direction-a',
+  title: 'Direction A — The Cut · EBI UNITED',
+  description: 'Home page direction A for EBI UNITED: the mark’s chamfer cuts the page.',
+  h1: '',
+  blocks: [],
+  noindex: true,
+};
+---
+
+<Base locale="en" page={page} bare>
+  <Cut locale="en" />
+</Base>

@@ -1,0 +1,324 @@
+---
+import type { Locale } from '../../data/types';
+import { directionCopy } from '../../data/directions';
+import { contact, site, ui } from '../../data/site';
+import { href } from '../../lib/url';
+import Mark from '../Mark.astro';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const c = directionCopy[locale];
+const t = ui[locale];
+const other: Locale = locale === 'ar' ? 'en' : 'ar';
+const back = locale === 'ar' ? '/ar/' : '/';
+const themeLabel = locale === 'ar' ? 'تبديل الوضع' : 'Switch theme';
+const specs = locale === 'ar'
+  ? [{ k: 'التأسيس', v: '2020' }, { k: 'الشركات', v: 'اثنتان' }, { k: 'البلدان', v: 'مصر · الإمارات' }, { k: 'العلامة', v: 'إي بي آي يونايتد' }]
+  : [{ k: 'Founded', v: '2020' }, { k: 'Companies', v: 'Two' }, { k: 'Countries', v: 'Egypt · UAE' }, { k: 'Brand', v: 'EBI UNITED' }];
+---
+
+<div class="dwg">
+  <header class="dwg-bar">
+    <a class="dwg-brand" href={href(back, locale)}>
+      <Mark class="dwg-mark-sm" title={site.groupName[locale]} />
+      <span>{site.groupName[locale]}</span>
+    </a>
+    <div class="dwg-bar-right">
+      <span class="dwg-label">Direction B — The Drawing</span>
+      <button class="theme-toggle" type="button" aria-label={themeLabel} aria-pressed="false" title={themeLabel}>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      <a class="dwg-lang" href={href('/direction-b', other)} hreflang={other} lang={other}>
+        {other === 'ar' ? 'العربية' : 'English'}
+      </a>
+    </div>
+  </header>
+
+  <section class="dwg-hero">
+    <div class="dwg-grid" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-top">
+      <p class="dwg-eyebrow">{c.eyebrow}</p>
+      <div class="hero-mark" aria-hidden="true">
+        <Mark class="dwg-mark" title="" />
+      </div>
+    </div>
+    <h1>
+      {c.heroLines.map((line, i) => (
+        <span class="line" style={`--i:${i}`}><span>{line}</span></span>
+      ))}
+    </h1>
+    <dl class="specs">
+      {specs.map((s) => (
+        <div><dt>{s.k}</dt><dd>{s.v}</dd></div>
+      ))}
+    </dl>
+    <p class="hero-note">{c.heroNote}</p>
+  </section>
+
+  <section class="dwg-index" aria-label={c.sectorsLabel}>
+    <p class="dwg-label index-label">{c.sectorsLabel}</p>
+    <ol>
+      {c.sectors.map((s) => (
+        <li class="row">
+          <span class="row-n">{s.n}</span>
+          <div class="row-body">
+            <h2>{s.title}</h2>
+            <p>{s.line}</p>
+          </div>
+          <span class="row-rule" aria-hidden="true"></span>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="dwg-entities">
+    <p class="dwg-label">{c.companiesLabel}</p>
+    {c.companies.map((co, i) => (
+      <a class:list={['entity', i === 0 ? 'entity--egypt' : 'entity--uae']} href={href(co.href, locale)}>
+        <span class="entity-mark"><Mark title={co.name} /></span>
+        <span class="entity-main">
+          <span class="entity-name">{co.name}</span>
+          <span class="entity-line">{co.line}</span>
+        </span>
+        <span class="entity-place">{co.place}</span>
+        <span class="entity-arrow" aria-hidden="true">→</span>
+      </a>
+    ))}
+  </section>
+
+  <section class="dwg-close">
+    <h2>{c.closing.map((line) => <span>{line}</span>)}</h2>
+    <div class="close-actions">
+      <a class="dwg-button" href={href('/contact', locale)}>{c.cta}</a>
+      <a class="dwg-ghost" href={`tel:${contact.dubai.phone.replace(/\s/g, '')}`} dir="ltr">{contact.dubai.phone}</a>
+    </div>
+    <p class="dwg-fine">{c.markNote}</p>
+  </section>
+</div>
+
+<script>
+  const doc = document.documentElement;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(() => doc.classList.add('dwg-ready'));
+
+  const toggle = document.querySelector<HTMLButtonElement>('.theme-toggle');
+  const syncToggle = () => toggle?.setAttribute('aria-pressed', String(doc.getAttribute('data-theme') !== 'light'));
+  syncToggle();
+  toggle?.addEventListener('click', () => {
+    const next = doc.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    doc.setAttribute('data-theme', next);
+    try { localStorage.setItem('ebi-theme', next); } catch (e) {}
+    syncToggle();
+  });
+
+  const rows = Array.from(document.querySelectorAll<HTMLElement>('.row, .entity, .specs'));
+  if (reduce || !('IntersectionObserver' in window)) {
+    rows.forEach((r) => r.classList.add('is-live'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('is-live'); });
+    }, { threshold: 0.25 });
+    rows.forEach((r) => io.observe(r));
+  }
+</script>
+
+<style>
+  .dwg {
+    --pad: clamp(1.25rem, 5vw, 5rem);
+    background: var(--bg);
+    color: var(--fg);
+    transition: background 320ms var(--ease), color 320ms var(--ease);
+  }
+  :global(html[data-theme='dark']) .dwg {
+    --bg: var(--navy);
+    --fg: #ffffff;
+    --muted: rgba(255, 255, 255, 0.7);
+    --accent: var(--gold);
+    --rule: rgba(255, 255, 255, 0.2);
+    --rule-soft: rgba(255, 255, 255, 0.09);
+  }
+  :global(html[data-theme='light']) .dwg {
+    --bg: #ffffff;
+    --fg: var(--navy);
+    --muted: #4c5567;
+    --accent: var(--gold-700);
+    --rule: rgba(16, 28, 48, 0.22);
+    --rule-soft: rgba(16, 28, 48, 0.09);
+  }
+
+  .dwg-bar {
+    position: fixed;
+    inset-block-start: 0;
+    inset-inline: 0;
+    z-index: 45;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem var(--pad);
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(8px);
+    border-block-end: 1px solid var(--rule-soft);
+  }
+  .dwg-brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--fg); }
+  :global(.dwg-mark-sm) { inline-size: 70px; color: var(--fg); }
+  .dwg-brand span { font-family: var(--font-display); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
+  html[lang='ar'] .dwg-brand span { font-family: var(--font-arabic); letter-spacing: 0; font-size: 0.875rem; }
+  .dwg-bar-right { display: flex; align-items: center; gap: 0.75rem; }
+  .dwg-label { font-size: 0.6875rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin: 0; }
+  html[lang='ar'] .dwg-label { letter-spacing: 0; font-size: 0.8125rem; }
+  .dwg-bar .dwg-label { opacity: 0.85; }
+  .theme-toggle { inline-size: 2rem; block-size: 2rem; display: grid; place-items: center; background: none; border: 1px solid var(--rule); color: var(--fg); cursor: pointer; }
+  .theme-icon { inline-size: 0.9rem; block-size: 0.9rem; border-radius: 50%; border: 1px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+  :global(html[data-theme='dark']) .theme-icon { background: currentColor; }
+  .dwg-lang { color: var(--fg); font-size: 0.8125rem; text-decoration: none; border: 1px solid var(--rule); padding: 0.3rem 0.6rem; }
+  .dwg-lang:hover { border-color: var(--accent); }
+  @media (max-width: 760px) { .dwg-bar .dwg-label { display: none; } }
+
+  /* HERO */
+  .dwg-hero {
+    position: relative;
+    padding: clamp(6rem, 14vh, 10rem) var(--pad) clamp(3rem, 8vh, 6rem);
+    border-block-end: 1px solid var(--rule);
+    overflow: hidden;
+  }
+  .dwg-grid {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    pointer-events: none;
+  }
+  .dwg-grid span { border-inline-start: 1px solid var(--rule-soft); }
+  .dwg-grid span:last-child { border-inline-end: 1px solid var(--rule-soft); }
+
+  .hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; position: relative; }
+  .dwg-eyebrow { font-size: 0.6875rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin: 0; }
+  html[lang='ar'] .dwg-eyebrow { letter-spacing: 0; font-size: 0.8125rem; }
+  .hero-mark { inline-size: clamp(90px, 12vw, 150px); }
+  :global(.dwg-mark) { color: var(--fg); }
+  :global(.dwg-mark path) {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-dasharray: 1600;
+    stroke-dashoffset: 1600;
+    animation: trace 2.4s var(--ease) 0.15s forwards;
+  }
+  @keyframes trace { to { stroke-dashoffset: 0; } }
+
+  .dwg-hero h1 {
+    position: relative;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(2.5rem, 8.4vw, 7.5rem);
+    line-height: 0.94;
+    letter-spacing: -0.035em;
+    margin: clamp(2rem, 6vh, 4rem) 0 0;
+    max-inline-size: 15ch;
+  }
+  html[lang='ar'] .dwg-hero h1 { font-family: var(--font-arabic); font-weight: 600; font-size: clamp(2rem, 7vw, 6rem); line-height: 1.22; letter-spacing: 0; }
+  .dwg-hero h1 .line { display: block; overflow: hidden; }
+  .dwg-hero h1 .line span { display: block; transform: translateY(105%); transition: transform 850ms var(--ease); transition-delay: calc(150ms + var(--i) * 100ms); }
+  :global(html.dwg-ready) .dwg-hero h1 .line span { transform: none; }
+  .dwg-hero h1 .line:nth-child(2) span { color: var(--accent); }
+
+  .specs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    margin: clamp(2.5rem, 7vh, 5rem) 0 0;
+    border-block-start: 1px solid var(--rule);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 700ms var(--ease), transform 700ms var(--ease);
+  }
+  .specs.is-live { opacity: 1; transform: none; }
+  .specs > div { padding: 1rem 1rem 0 0; border-inline-end: 1px solid var(--rule-soft); }
+  .specs > div:last-child { border-inline-end: 0; }
+  .specs dt { font-size: 0.6875rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  html[lang='ar'] .specs dt { letter-spacing: 0; font-size: 0.8125rem; }
+  .specs dd { margin: 0.4rem 0 0; font-family: var(--font-display); font-size: clamp(1rem, 1.8vw, 1.35rem); font-variant-numeric: tabular-nums; }
+  html[lang='ar'] .specs dd { font-family: var(--font-arabic); }
+
+  .hero-note { position: relative; margin: clamp(1.5rem, 4vh, 3rem) 0 0; font-size: 0.875rem; color: var(--muted); }
+
+  /* INDEX */
+  .dwg-index { padding: clamp(3rem, 8vw, 6rem) var(--pad) clamp(2rem, 5vw, 4rem); }
+  .index-label { margin-block-end: clamp(1rem, 3vw, 2rem); }
+  .dwg-index ol { list-style: none; margin: 0; padding: 0; }
+  .row {
+    position: relative;
+    display: grid;
+    grid-template-columns: clamp(3rem, 8vw, 7rem) minmax(0, 1fr);
+    gap: clamp(1rem, 3vw, 3rem);
+    padding-block: clamp(1.5rem, 4vw, 2.75rem);
+    align-items: start;
+  }
+  .row-n { font-family: var(--font-display); font-size: clamp(0.875rem, 1.4vw, 1.1rem); color: var(--accent); font-variant-numeric: tabular-nums; padding-block-start: 0.4rem; }
+  .row-body h2 { font-size: clamp(1.5rem, 4.4vw, 3.5rem); line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 0.6rem; }
+  html[lang='ar'] .row-body h2 { letter-spacing: 0; line-height: 1.25; }
+  .row-body p { margin: 0; color: var(--muted); font-size: clamp(0.95rem, 1.4vw, 1.125rem); max-inline-size: 46ch; opacity: 0; transform: translateY(12px); transition: opacity 600ms var(--ease) 180ms, transform 600ms var(--ease) 180ms; }
+  .row.is-live .row-body p { opacity: 1; transform: none; }
+  .row-rule { position: absolute; inset-block-start: 0; inset-inline: 0; block-size: 1px; background: var(--rule); transform: scaleX(0); transform-origin: left; transition: transform 900ms var(--ease); }
+  [dir='rtl'] .row-rule { transform-origin: right; }
+  .row.is-live .row-rule { transform: scaleX(1); }
+  .row:last-child::after { content: ''; position: absolute; inset-block-end: 0; inset-inline: 0; block-size: 1px; background: var(--rule); }
+
+  /* ENTITIES */
+  .dwg-entities { padding: clamp(2rem, 5vw, 4rem) var(--pad) clamp(3rem, 8vw, 6rem); }
+  .dwg-entities .dwg-label { margin-block-end: clamp(1rem, 3vw, 2rem); }
+  .entity {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: clamp(0.75rem, 2.5vw, 2rem);
+    padding-block: clamp(1.25rem, 3vw, 2rem);
+    border-block-start: 2px solid var(--entity);
+    text-decoration: none;
+    color: var(--fg);
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 600ms var(--ease), transform 600ms var(--ease);
+  }
+  .entity.is-live { opacity: 1; transform: none; }
+  .entity--egypt { --entity: #2f7d74; }
+  .entity--uae { --entity: #b06a3b; }
+  .entity-mark { inline-size: clamp(44px, 5vw, 64px); color: var(--entity); display: block; }
+  .entity-mark :global(svg) { inline-size: 100%; }
+  .entity-name { display: block; font-family: var(--font-display); font-size: clamp(1.25rem, 3vw, 2.25rem); line-height: 1.1; color: var(--entity); }
+  html[lang='ar'] .entity-name { font-family: var(--font-arabic); font-weight: 600; }
+  .entity-line { display: block; font-size: 0.9375rem; color: var(--muted); margin-block-start: 0.25rem; }
+  .entity-place { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  html[lang='ar'] .entity-place { letter-spacing: 0; font-size: 0.8125rem; }
+  .entity-arrow { color: var(--entity); transition: transform 200ms var(--ease); }
+  .entity:hover .entity-arrow { transform: translateX(5px); }
+  [dir='rtl'] .entity-arrow { transform: scaleX(-1); }
+  [dir='rtl'] .entity:hover .entity-arrow { transform: scaleX(-1) translateX(5px); }
+
+  /* CLOSE */
+  .dwg-close { padding: clamp(4rem, 10vw, 8rem) var(--pad) clamp(3rem, 7vw, 5rem); border-block-start: 1px solid var(--rule); }
+  .dwg-close h2 { font-family: var(--font-display); font-size: clamp(2rem, 6.5vw, 5.5rem); line-height: 1; letter-spacing: -0.03em; margin: 0 0 clamp(2rem, 5vw, 3rem); }
+  html[lang='ar'] .dwg-close h2 { font-family: var(--font-arabic); letter-spacing: 0; line-height: 1.25; }
+  .dwg-close h2 span { display: block; }
+  .dwg-close h2 span:last-child { color: var(--accent); }
+  .close-actions { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+  .dwg-button { background: var(--fg); color: var(--bg); text-decoration: none; padding: 1rem 1.6rem; font-weight: 600; }
+  .dwg-ghost { color: var(--muted); text-decoration: none; font-size: 0.9375rem; }
+  .dwg-fine { margin-block-start: clamp(2rem, 5vw, 3.5rem); font-size: 0.75rem; color: var(--muted); opacity: 0.85; }
+
+  @media (max-width: 860px) {
+    .specs { grid-template-columns: repeat(2, 1fr); }
+    .entity { grid-template-columns: auto minmax(0, 1fr) auto; }
+    .entity-place { grid-column: 2 / 3; }
+    .dwg-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(.dwg-mark path) { animation: none; stroke-dashoffset: 0; }
+    .dwg-hero h1 .line span { transform: none; transition: none; }
+    .row-rule { transform: none; transition: none; }
+    .row-body p, .specs, .entity { opacity: 1; transform: none; transition: none; }
+  }
+</style>

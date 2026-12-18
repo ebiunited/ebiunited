@@ -7,8 +7,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/base.css';
 
-interface Props { locale: Locale; page: Page; }
-const { locale, page } = Astro.props;
+interface Props { locale: Locale; page: Page; bare?: boolean; }
+const { locale, page, bare = false } = Astro.props;
 const t = ui[locale];
 const alt = alternates(page);
 const ogImage = absoluteAsset(`og/${locale}-${page.slug || 'home'}.png`);
@@ -54,6 +54,19 @@ if (page.slug) jsonLd.push(breadcrumbSchema(page, locale));
     <link rel="preload" href={asset('fonts/space-grotesk-500-latin.woff2')} as="font" type="font/woff2" crossorigin />
     {locale === 'ar' && <link rel="preload" href={asset('fonts/ibm-plex-sans-arabic-400-arabic.woff2')} as="font" type="font/woff2" crossorigin />}
 
+    {bare && (
+      <script is:inline>
+        (function () {
+          try {
+            var stored = localStorage.getItem('ebi-theme');
+            var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+          } catch (e) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        })();
+      </script>
+    )}
     <script is:inline>
       document.documentElement.classList.remove('no-js');
       try {
@@ -67,11 +80,11 @@ if (page.slug) jsonLd.push(breadcrumbSchema(page, locale));
     ))}
   </head>
   <body>
-    <Header locale={locale} slug={page.slug} />
+    {!bare && <Header locale={locale} slug={page.slug} />}
     <main id="main">
       <slot />
     </main>
-    <Footer locale={locale} slug={page.slug} />
+    {!bare && <Footer locale={locale} slug={page.slug} />}
 
     <script>
       // Reveal on scroll — only when the user has not asked for less motion.

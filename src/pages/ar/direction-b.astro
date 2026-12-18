@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Drawing from '../../components/directions/Drawing.astro';
+import type { Page } from '../../data/types';
+
+const page: Page = {
+  slug: 'direction-b',
+  title: 'الاتجاه ب — المخطط · إي بي آي يونايتد',
+  description: 'اتجاه الصفحة الرئيسية ب: العلامة كمخطط إنشائي.',
+  h1: '',
+  blocks: [],
+  noindex: true,
+};
+---
+
+<Base locale="ar" page={page} bare>
+  <Drawing locale="ar" />
+</Base>

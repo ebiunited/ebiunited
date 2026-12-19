@@ -105,13 +105,13 @@ export const core: Page[] = [
   },
   {
     slug: 'group',
-    title: 'The group — structure, companies and governance',
+    title: 'The group — what it coordinates, and how it is organised',
     description:
-      'How EBI UNITED is organised: one group brand, two licensed operating companies, and technology delivered as a shared capability.',
+      'How EBI UNITED coordinates shipping, logistics, energy, technology and investment, and how the work is organised and decided.',
     eyebrow: 'The group',
-    h1: 'A group brand over two licensed companies.',
+    h1: 'The group behind the sectors.',
     lede:
-      'EBI UNITED is the group brand for two licensed companies, with technology and communications delivered as a shared capability across both.',
+      'EBI UNITED is the group brand. Shipping, logistics, energy, technology and investment are run as connected fields, with one standard for how work is proposed, delivered and reported. How that is organised, and who decides what, is set out below.',
     blocks: [            {
         type: 'media',
         caption: 'A team around a boardroom table, city windows behind them.',
@@ -125,8 +125,8 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'How the group is built',
         paragraphs: [
-          'There are two layers, and keeping them apart is deliberate. The brand layer is EBI UNITED: one name, one place to start a conversation. The legal layer is the two companies that hold the licences, sign the contracts and appear on invoices and customs papers.',
-          'That structure protects what each company has already built. Transportation and logistics carries its commercial registration; smart investment carries its holding licence. Neither has to be renamed for the group to be understood. Neither has to be renamed for the group to be understood.',
+          'There are two layers, and keeping them apart is deliberate. The brand layer is EBI UNITED: one name, one place to start a conversation. The operating layer is the two companies that sign the contracts and appear on invoices and customs papers.',
+          'That structure protects what each company has already built: its own registration, its own record, its own name. Neither has to be renamed for the group to be understood.',
           'The group’s stated scope covers shipping, logistics, transportation, oil and energy, technology and financial services.',
         ],
       },      {

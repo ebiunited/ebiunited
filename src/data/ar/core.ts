@@ -50,7 +50,7 @@ export const core: Page[] = [
       },
       {
         type: 'entities',
-        heading: 'شركتان تشغيليتان',
+        heading: 'الشركات',
         intro: 'إي بي آي يونايتد هي العلامة الجامعة. العمل تنفّذه شركتان مرخّصتان، واحدة في كل بلد.',
         items: [
           {
@@ -132,7 +132,7 @@ export const core: Page[] = [
         ],
       },      {
         type: 'entities',
-        heading: 'الشركتان',
+        heading: 'الشركات',
         items: [
           {
             name: 'إي بي آي للنقل والخدمات اللوجستية',

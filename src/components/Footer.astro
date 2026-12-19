@@ -12,7 +12,6 @@ const other: Locale = locale === 'ar' ? 'en' : 'ar';
 const year = new Date().getFullYear();
 const groups: { title: string; links: { label: string; href: string }[] }[] = [
   { title: locale === 'ar' ? 'المجموعة' : 'Group', links: n.group },
-  { title: locale === 'ar' ? 'الشركات' : 'Companies', links: n.companies },
   { title: locale === 'ar' ? 'المعلومات' : 'Information', links: n.company },
 ];
 ---

@@ -50,7 +50,7 @@ export const core: Page[] = [
       },
       {
         type: 'entities',
-        heading: 'Two operating companies',
+        heading: 'Companies',
         intro:
           'EBI UNITED is the group brand. The work is done by two licensed companies, one in each country.',
         items: [
@@ -133,7 +133,7 @@ export const core: Page[] = [
         ],
       },      {
         type: 'entities',
-        heading: 'The two companies',
+        heading: 'Companies',
         items: [
           {
             name: 'EBI Transport & Logistics',

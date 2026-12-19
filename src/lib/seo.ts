@@ -18,26 +18,6 @@ export function organizationSchema(locale: Locale) {
       locale === 'ar'
         ? 'مجموعة نقل وطاقة واستثمار تعمل من مصر والإمارات.'
         : 'A transport, energy and investment group operating from Egypt and the UAE.',
-    subOrganization: [
-      {
-        '@type': 'Organization',
-        name: locale === 'ar' ? 'إي بي آي للنقل والخدمات اللوجستية' : 'EBI Transport & Logistics',
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Cairo',
-          addressCountry: 'EG',
-        },
-      },
-      {
-        '@type': 'Organization',
-        name: locale === 'ar' ? 'إي بي آي سمارت للاستثمار' : 'EBI Smart Investments',
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Dubai',
-          addressCountry: 'AE',
-        },
-      },
-    ],
     contactPoint: [
       {
         '@type': 'ContactPoint',

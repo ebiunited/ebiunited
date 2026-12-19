@@ -52,6 +52,12 @@ export const home = {
         provenance: 'Placeholder frame: awaiting a photograph of Ahmed Ali.',
       },
     },
+    clientLogos: [
+      { name: 'Zinati Beauty', file: 'logos/zina-mask.png', ratio: '1096 / 260', note: '' },
+      { name: 'Arabian Village Trading', file: 'logos/avt-logo.svg', ratio: '766 / 166', note: '' },
+      { name: 'FAV STAR', file: 'logos/favstar-mask.png', ratio: '944 / 231', note: '' },
+      { name: 'Yumnat', file: '', ratio: '3 / 1', note: 'reserved' },
+    ],
     clients: {
       label: 'Clients',
       h2: 'The record is being assembled.',
@@ -123,7 +129,7 @@ export const home = {
         },
       },
     ],
-    companiesLabel: 'The two companies',
+    companiesLabel: 'Companies',
     companies: [
       {
         name: 'EBI Transport & Logistics',
@@ -241,6 +247,12 @@ export const home = {
         provenance: 'إطار مؤقت: في انتظار صورة لأحمد علي.',
       },
     },
+    clientLogos: [
+      { name: 'Zinati Beauty', file: 'logos/zina-mask.png', ratio: '1096 / 260', note: '' },
+      { name: 'Arabian Village Trading', file: 'logos/avt-logo.svg', ratio: '766 / 166', note: '' },
+      { name: 'FAV STAR', file: 'logos/favstar-mask.png', ratio: '944 / 231', note: '' },
+      { name: 'يُمنات', file: '', ratio: '3 / 1', note: 'reserved' },
+    ],
     clients: {
       label: 'العملاء',
       h2: 'السجل قيد الإعداد.',
@@ -312,7 +324,7 @@ export const home = {
         },
       },
     ],
-    companiesLabel: 'الشركتان',
+    companiesLabel: 'الشركات',
     companies: [
       {
         name: 'إي بي آي للنقل والخدمات اللوجستية',

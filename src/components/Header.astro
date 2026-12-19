@@ -57,10 +57,7 @@ const isCurrent = (h: string) => h === here;
         {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
       </ul>
       <div class="mobile-groups">
-        <div>
-          <p class="mobile-heading">{locale === 'ar' ? 'الشركات' : 'Companies'}</p>
-          <ul>{nav(locale).companies.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
-        </div>
+
         <div>
           <p class="mobile-heading">{locale === 'ar' ? 'قانوني' : 'Legal'}</p>
           <ul>{nav(locale).legal.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>

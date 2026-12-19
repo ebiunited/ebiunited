@@ -29,7 +29,7 @@ export const home = {
       p1:
         'Easy Business Interactions has worked since 2020 across business services and solutions: intelligent platforms and applications, marine services, and strategic project investment.',
       p2:
-        'Two licensed companies do the work. EBI Transport & Logistics in Cairo moves goods, charters vessels and runs shipping contracts for the oil and gas industry. EBI Smart Investments in Dubai holds and invests in construction, infrastructure and technology. Technology and communications are delivered as a shared capability across both rather than as a separate company.',
+        'Two licensed companies do the work, one in Egypt and one in the United Arab Emirates. Shipping and transport run from Egypt: goods moved, vessels chartered, shipping contracts handled for the oil and gas industry. Investment runs from the UAE: holding positions in construction, infrastructure and technology. Technology and communications are shared across both rather than held in a company of their own.',
       frame: {
         ratio: '3/4',
         note: 'Two men in blue shirts shaking hands at a window, a yacht on the water behind them.',
@@ -218,7 +218,7 @@ export const home = {
       p1:
         'تعمل إيزي بزنس إنتراكشنز منذ 2020 في خدمات وحلول الأعمال: منصات وتطبيقات ذكية، وخدمات بحرية، واستثمار مشروعات استراتيجية.',
       p2:
-        'والعمل تنفّذه شركتان مرخّصتان. إي بي آي للنقل والخدمات اللوجستية في القاهرة تنقل البضائع وتستأجر السفن وتدير عقود شحن لقطاع النفط والغاز. وإي بي آي سمارت للاستثمار في دبي تحمل وتستثمر في المقاولات والبنية التحتية والتقنية. أما التقنية والاتصالات فتُقدَّم كقدرة مشتركة بين الشركتين لا كشركة منفصلة.',
+        'والعمل تنفّذه شركتان مرخّصتان، واحدة في مصر وأخرى في الإمارات العربية المتحدة. الشحن والنقل من مصر: بضائع تُنقل، وسفن تُستأجر، وعقود شحن تُدار لقطاع النفط والغاز. والاستثمار من الإمارات: مراكز قابضة في المقاولات والبنية التحتية والتقنية. أما التقنية والاتصالات فمشتركة بين الشركتين لا شركة قائمة بذاتها.',
       frame: {
         ratio: '3/4',
         note: 'رجلان بقميصين أزرقين يتصافحان عند نافذة، ويخت في الماء خلفهما.',

@@ -195,7 +195,7 @@ export const sectors: Page[] = [
     slug: 'sectors/investment',
     title: 'Project investment',
     description:
-      'Project investment through EBI Smart Investments in Dubai: holding and investment in construction, infrastructure and technology ventures.',
+      'Project investment from Dubai: holding and investment in construction, infrastructure and technology ventures.',
     eyebrow: 'Sector',
     h1: 'Project investment',
     lede:
@@ -226,7 +226,7 @@ export const sectors: Page[] = [
         heading: 'Bring a project',
         text: 'The outline first: what it is, where it sits, what is committed, what is missing.',
         primary: { label: 'Contact the Dubai office', href: '/contact' },
-        secondary: { label: 'EBI Smart Investments', href: '/smart-investments' },
+        secondary: { label: 'Project investment', href: '/sectors/investment' },
       },
     ],
   },
@@ -337,7 +337,7 @@ export const sectors: Page[] = [
     slug: 'investors',
     title: 'Investor relations',
     description:
-      'Investor information for EBI UNITED: group structure, investment approach through EBI Smart Investments, and the route for institutional enquiries.',
+      'Investor information for EBI UNITED: group structure, investment approach, and the route for institutional enquiries.',
     eyebrow: 'Investors',
     h1: 'Investor relations',
     lede:
@@ -347,7 +347,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'The structure in one paragraph',
         paragraphs: [
-          'EBI UNITED is the group brand. Operating activity sits in two licensed companies: EBI Transport & Logistics in Egypt and EBI Smart Investments in Dubai. Technology and communications are delivered as a shared capability across both rather than as a separate legal entity.',
+          'EBI UNITED is the group brand. Operating activity sits in two licensed companies, one in Egypt and one in Dubai. Shipping, transport and logistics run from Egypt; holding and investment run from Dubai. Technology and communications are delivered as a shared capability across both rather than as a separate legal entity.',
         ],
       },
       {
@@ -391,12 +391,12 @@ export const sectors: Page[] = [
         columns: 2,
         items: [
           {
-            title: 'Dubai — EBI Smart Investments',
+            title: 'Dubai — holding and investment',
             text: 'Investment, holding activity and group enquiries.\n+971 55 724 3353\ninfo@ebicompany.com',
             tag: 'United Arab Emirates',
           },
           {
-            title: 'Cairo — EBI Transport & Logistics',
+            title: 'Cairo — shipping and transport',
             text: 'Shipping, chartering, transport and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo\n+20 115 085 9031',
             tag: 'Egypt',
           },

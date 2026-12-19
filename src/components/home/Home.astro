@@ -10,6 +10,9 @@ interface Props { locale: Locale; }
 const { locale } = Astro.props;
 const c = home[locale];
 const ar = locale === 'ar';
+// Neutral placeholder marks for the client band. Real client logos replace these
+// one at a time; the band, its timing and its reduced-motion behaviour stay.
+const MARKS = [0, 1, 2, 3, 4, 5];
 ---
 
 <div class="home">
@@ -73,14 +76,28 @@ const ar = locale === 'ar';
         <p>{c.clients.line}</p>
         <a class="text-link" href={href(c.clients.href, locale)}>{c.clients.link}<span aria-hidden="true">→</span></a>
       </div>
-      <ul class="clients-list">
-        {c.clients.entries.map((e) => (
-          <li>
-            <span class="clients-sector">{e.sector}</span>
-            <span class="clients-country">{e.country}</span>
-          </li>
-        ))}
-      </ul>
+      <div class="marquee" data-marquee aria-label={ar ? 'شريط العملاء' : 'Clients'}>
+        <div class="marquee-track">
+          {[0, 1].map((copy) => (
+            <ul class="marquee-set" aria-hidden={copy === 1 ? 'true' : undefined}>
+              {MARKS.map((mark, i) => (
+                <li class="marquee-item" data-mark={i}>
+                  <svg viewBox="0 0 64 32" role="img" aria-label={ar ? 'شعار عميل' : 'Client mark'}>
+                    <g fill="none" stroke="currentColor" stroke-width="1.5">
+                      {mark === 0 && <><path d="M4 26 L22 6 L40 26" /><path d="M14 26 L22 16 L30 26" /></>}
+                      {mark === 1 && <><rect x="6" y="8" width="20" height="16" /><path d="M34 24 V8 M34 16 H52" /></>}
+                      {mark === 2 && <><circle cx="18" cy="16" r="10" /><path d="M34 8 H56 M34 16 H50 M34 24 H56" /></>}
+                      {mark === 3 && <><path d="M6 24 L18 8 L30 24" /><circle cx="44" cy="16" r="8" /></>}
+                      {mark === 4 && <><path d="M8 8 H28 V24 H8 Z" /><path d="M36 8 L56 24 M56 8 L36 24" /></>}
+                      {mark === 5 && <><path d="M6 16 H58" /><path d="M18 8 V24 M38 8 V24" /></>}
+                    </g>
+                  </svg>
+                </li>
+              ))}
+            </ul>
+          ))}
+        </div>
+      </div>
     </div>
   </section>
 
@@ -344,23 +361,35 @@ const ar = locale === 'ar';
   .clients-strip { padding-block: clamp(2.5rem, 5vw, 4rem); background: var(--surface-alt); }
   .clients-strip-grid {
     display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: clamp(1.5rem, 4vw, 4rem);
     align-items: start;
   }
   .clients-strip-text h2 { font-family: var(--font-display); font-size: var(--step-2); line-height: 1.2; margin-block: 0.4rem 0.75rem; }
   .clients-strip-text p { color: var(--ink-muted); max-inline-size: 42ch; }
-  .clients-list { list-style: none; margin: 0; padding: 0; border-block-start: 1px solid var(--line); }
-  .clients-list li {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding-block: 0.85rem;
-    border-block-end: 1px solid var(--line);
-    font-size: 0.9375rem;
+  .marquee {
+    grid-column: 1 / -1;
+    margin-block-start: clamp(1.5rem, 3vw, 2.5rem);
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
   }
-  .clients-sector { color: var(--ink); }
-  .clients-country { color: var(--ink-muted); }
+  .marquee-track { display: flex; inline-size: max-content; animation: marquee 48s linear infinite; }
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track { animation-play-state: paused; }
+  .marquee-set { display: flex; gap: clamp(2rem, 5vw, 4.5rem); list-style: none; margin: 0; padding: 0 clamp(1rem, 2.5vw, 2.25rem); }
+  .marquee-item { display: grid; place-items: center; color: var(--ink-muted); opacity: 0.7; transition: opacity 200ms var(--ease), color 200ms var(--ease); }
+  .marquee-item:hover { opacity: 1; color: var(--ink); }
+  .marquee-item svg { inline-size: clamp(64px, 7vw, 88px); block-size: auto; display: block; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  html[dir='rtl'] .marquee-track { animation-name: marquee-rtl; }
+  @keyframes marquee-rtl { from { transform: translateX(0); } to { transform: translateX(50%); } }
+  html.reduced-motion .marquee-track { animation: none; }
+  html.reduced-motion .marquee { -webkit-mask-image: none; mask-image: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track { animation: none; }
+    .marquee { -webkit-mask-image: none; mask-image: none; }
+  }
   @media (max-width: 860px) {
     .responsible-grid, .clients-strip-grid { grid-template-columns: minmax(0, 1fr); }
     .responsible-portrait { max-inline-size: 220px; }

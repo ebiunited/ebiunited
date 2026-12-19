@@ -7,6 +7,7 @@
  * list of places it renders.
  */
 import type { Link, Locale, Nav } from './types';
+import { href } from '../lib/url';
 
 export const NAME_FORM: 'plural' | 'singular' = 'plural';
 
@@ -69,7 +70,9 @@ export const registries = {
 };
 
 export const nav = (locale: Locale): Nav => {
-  const p = (path: string) => (locale === 'ar' ? `/ar${path}` : path || '/');
+  // Every internal link goes through the base-aware helper so the site works
+  // under /ebi-united/ today and at the root on the day the domain lands.
+  const p = (path: string) => href(path, locale);
   const t = locale === 'ar';
   return {
     group: [
@@ -100,7 +103,7 @@ export const nav = (locale: Locale): Nav => {
 
 export const primaryNav = (locale: Locale): Link[] => {
   const t = locale === 'ar';
-  const p = (path: string) => (locale === 'ar' ? `/ar${path}` : path);
+  const p = (path: string) => href(path, locale);
   return [
     { label: t ? 'المجموعة' : 'Group', href: p('/group') },
     { label: t ? 'القطاعات' : 'Sectors', href: p('/sectors') },

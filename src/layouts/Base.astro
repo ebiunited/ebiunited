@@ -81,10 +81,16 @@ if (page.slug) jsonLd.push(breadcrumbSchema(page, locale));
   </head>
   <body>
     {!bare && <Header locale={locale} slug={page.slug} themed={themed} />}
+    <div class="identity-thread" aria-hidden="true"></div>
     <main id="main">
       <slot />
     </main>
     {!bare && <Footer locale={locale} slug={page.slug} />}
+
+    <script>
+      import { initMotion } from '../lib/motion';
+      initMotion();
+    </script>
 
     <script>
       // Reveal on scroll — only when the user has not asked for less motion.

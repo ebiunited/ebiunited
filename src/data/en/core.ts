@@ -5,7 +5,7 @@ export const core: Page[] = [
     slug: '',
     title: 'EBI UNITED — transport, energy and investment in Egypt and the UAE',
     description:
-      'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE: shipping, logistics, transport, energy, technology and financial services.',
+      'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE: shipping and logistics, transport, energy, technology and investment.',
     eyebrow: 'Egypt · United Arab Emirates',
     h1: 'One group. Four sectors. United for Growth.',
     lede:
@@ -112,7 +112,7 @@ export const core: Page[] = [
     eyebrow: 'The group',
     h1: 'A group brand over two licensed companies.',
     lede:
-      'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE, with technology and communications delivered as a shared capability across both.',
+      'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE, with technology and communications delivered as a shared capability across both.',
     blocks: [      {
         type: 'prose',
         heading: 'How the group is built',

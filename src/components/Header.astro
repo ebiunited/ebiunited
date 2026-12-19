@@ -89,6 +89,7 @@ const isCurrent = (h: string) => h === here;
         stuck = next;
         header.classList.toggle('is-stuck', stuck);
       }
+      header.classList.toggle('is-scrolled', window.scrollY > 2);
     };
     measure();
     apply();
@@ -123,6 +124,23 @@ const isCurrent = (h: string) => h === here;
       backdrop-filter 260ms var(--ease),
       color 260ms var(--ease);
   }
+  /* A soft scrim in the hero's own colour while the page is moving but the bar
+     still belongs to the hero: content dissolves under it instead of running
+     through the links. No surface, no hairline, no shadow. */
+  .site-header::before {
+    content: '';
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0;
+    block-size: calc(100% + 34px);
+    background: linear-gradient(to bottom, var(--surface-inverse) 0%, color-mix(in srgb, var(--surface-inverse) 55%, transparent) 55%, transparent 100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 260ms var(--ease);
+    z-index: -1;
+  }
+  .site-header.is-scrolled:not(.is-stuck)::before { opacity: 1; }
+  .site-header.is-stuck::before { opacity: 0; }
   .site-header.is-stuck {
     --header-ink: var(--ink);
     --header-line: var(--line);
@@ -235,9 +253,22 @@ const isCurrent = (h: string) => h === here;
   .theme-icon { inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; border: 1px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
   :global(html[data-theme='dark']) .theme-icon { background: currentColor; }
 
-  .mobile-menu { border-block-start: 1px solid var(--line); background: var(--surface); }
+  .mobile-menu {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: 100%;
+    block-size: calc(100dvh - var(--header-h) + 14px);
+    border-block-start: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: 0 18px 44px rgba(16, 28, 48, 0.14);
+    overflow-y: auto;
+    padding-block-end: 2rem;
+  }
+  .mobile-menu a { color: var(--ink); }
+  .mobile-menu a:hover { color: var(--accent-text); }
   .mobile-menu ul { list-style: none; display: grid; gap: 0.25rem; padding: 1rem var(--gutter) 0; }
-  .mobile-menu a { text-decoration: none; font-size: 1.05rem; display: block; padding-block: 0.4rem; }
+  .mobile-menu a { text-decoration: none; font-size: 1.05rem; display: block; padding-block: 0.55rem; }
   .mobile-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1rem var(--gutter); }
   .mobile-heading {
     font-size: 0.75rem;
@@ -259,6 +290,7 @@ const isCurrent = (h: string) => h === here;
     .menu-toggle { display: inline-flex; }
   }
   @media (max-width: 620px) {
+    :global(html) { --header-h: 64px; }
     .brand-tagline { display: none; }
     :global(.brand-mark) { inline-size: 62px; }
     .header-inner { min-block-size: 64px; gap: 0.75rem; }

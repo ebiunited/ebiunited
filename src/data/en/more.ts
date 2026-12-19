@@ -62,7 +62,7 @@ export const more: Page[] = [
         heading: 'Sending an application anyway',
         paragraphs: [
           'Speculative applications are read. Send a CV and two lines on what you have done that is relevant to the work — a route you ran, a plant you maintained, a system you shipped — to info@ebicompany.com, and put the role or discipline in the subject line.',
-          'Applications go to the company that would employ you: EBI Transport & Logistics in Cairo, or EBI Smart Investments in Dubai. Say which one in your message.',
+          'Applications go to the office that would employ you: Cairo for shipping, transport and logistics, Dubai for holding and investment. Say which one in your message.',
         ],
       },
       {

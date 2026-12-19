@@ -33,7 +33,9 @@ if (!ogExists) {
 }
 const ogPath = ogExists ? ogFile : `og/${locale}-home.jpg`;
 const ogImage = absoluteAsset(ogPath);
-const ogAlt = `${page.h1} — ${site.groupName[locale]}`;
+const ogAlt = page.h1
+  ? `${page.h1} — ${site.groupName[locale]}`
+  : `${site.groupName[locale]} — ${site.tagline[locale]}`;
 const dir = locale === 'ar' ? 'rtl' : 'ltr';
 
 const companyFacts =

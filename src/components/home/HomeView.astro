@@ -1,23 +1,16 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Home from './Home.astro';
+import { pages } from '../../data/index';
 import type { Locale, Page } from '../../data/types';
 
 interface Props { locale: Locale; }
 const { locale } = Astro.props;
-const page: Page = {
-  slug: '',
-  title:
-    locale === 'ar'
-      ? 'إي بي آي يونايتد — نقل وطاقة واستثمار في مصر والإمارات'
-      : 'EBI UNITED — transport, energy and investment in Egypt and the UAE',
-  description:
-    locale === 'ar'
-      ? 'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في مصر وأخرى في الإمارات: شحن ولوجستيات ونقل وطاقة وتقنية واستثمار.'
-      : 'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE: shipping and logistics, transport, energy, technology and investment.',
-  h1: '',
-  blocks: [],
-};
+
+// The home record lives with the rest of the content, so its title and
+// description have one source: data/<locale>/core.ts.
+const record = pages[locale].get('') as Page;
+const page: Page = { ...record, h1: '', blocks: [] };
 ---
 
 <Base locale={locale} page={page} themed>

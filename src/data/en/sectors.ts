@@ -326,6 +326,7 @@ export const sectors: Page[] = [
           { label: 'Egypt', value: 'Transportation and Logistics' },
           { label: 'United Arab Emirates', value: 'Smart Investment' },
           { label: 'Group brand', value: 'EBI UNITED' },
+          { label: 'Dubai licence', value: '944507', note: 'Dubai licence register.' },
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
         ],
       },      {

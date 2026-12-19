@@ -22,8 +22,8 @@ export function organizationSchema(locale: Locale) {
     foundingDate: String(site.foundedYear),
     description:
       locale === 'ar'
-        ? 'مجموعة نقل وطاقة واستثمار تعمل من مصر والإمارات.'
-        : 'A transport, energy and investment group operating from Egypt and the UAE.',
+        ? 'مجموعة تنسّق الشحن والخدمات اللوجستية والطاقة والتقنية والاستثمار بمعيار واحد للتسليم.'
+        : 'A group coordinating shipping, logistics, energy, technology and investment under one standard of delivery.',
     contactPoint: [
       {
         '@type': 'ContactPoint',

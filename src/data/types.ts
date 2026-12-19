@@ -79,6 +79,10 @@ export interface MediaBlock {
   alt: string;
   /** Short description of the photograph this frame is reserved for. */
   placeholder: string;
+  /** The photograph itself. Absent leaves the reserved plate. */
+  src?: string;
+  focal?: string;
+  fit?: 'cover' | 'contain';
   ratio?: '16/9' | '4/3' | '1/1' | '3/2';
   side?: 'start' | 'end';
 }

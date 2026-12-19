@@ -32,7 +32,7 @@ const ar = locale === 'ar';
       </dl>
     </div>
     <div class="wrap wrap--wide hero-frame">
-      <ImageFrame ratio={c.heroFrame.ratio} note={c.heroFrame.note} alt={c.heroFrame.alt} cut="both" focal="50% 55%" />
+      <ImageFrame ratio={c.heroFrame.ratio} note={c.heroFrame.note} alt={c.heroFrame.alt} cut="both" focal={c.heroFrame.focal} src={c.heroFrame.src} />
     </div>
   </section>
 
@@ -46,7 +46,7 @@ const ar = locale === 'ar';
         <a class="text-link" href={href('/group', locale)}>{ar ? 'المجموعة' : 'The group'}<span aria-hidden="true">→</span></a>
       </div>
       <div class="about-frame">
-        <ImageFrame ratio={c.about.frame.ratio} note={c.about.frame.note} alt={c.about.frame.alt} cut="start" focal="50% 35%" />
+        <ImageFrame ratio={c.about.frame.ratio} note={c.about.frame.note} alt={c.about.frame.alt} cut="start" focal={c.about.frame.focal} src={c.about.frame.src} />
       </div>
     </div>
   </section>
@@ -70,7 +70,7 @@ const ar = locale === 'ar';
             </div>
             {s.frame && (
               <div class="sector-frame">
-                <ImageFrame ratio={s.frame.ratio} note={s.frame.note} alt={s.frame.alt} cut="end" focal={s.frame.focal ?? '50% 50%'} />
+                <ImageFrame ratio={s.frame.ratio} note={s.frame.note} alt={s.frame.alt} cut="end" focal={s.frame.focal ?? '50% 50%'} src={s.frame.src} fit={s.frame.fit} />
               </div>
             )}
           </div>
@@ -106,7 +106,7 @@ const ar = locale === 'ar';
         <a class="btn btn--solid" href={href(c.platform.href, locale)}>{c.platform.cta}</a>
       </div>
       <div class="platform-frame">
-        <ImageFrame ratio={c.platform.frame.ratio} note={c.platform.frame.note} alt={c.platform.frame.alt} cut="end" focal="50% 35%" />
+        <ImageFrame ratio={c.platform.frame.ratio} note={c.platform.frame.note} alt={c.platform.frame.alt} cut="end" focal={c.platform.frame.focal} src={c.platform.frame.src} fit={c.platform.frame.fit} />
       </div>
     </div>
   </section>
@@ -127,7 +127,7 @@ const ar = locale === 'ar';
       </div>
     </div>
     <div class="wrap wrap--wide standard-frame">
-      <ImageFrame ratio={c.standard.frame.ratio} note={c.standard.frame.note} alt={c.standard.frame.alt} cut="start" />
+      <ImageFrame ratio={c.standard.frame.ratio} note={c.standard.frame.note} alt={c.standard.frame.alt} cut="start" focal={c.standard.frame.focal} src={c.standard.frame.src} />
     </div>
   </section>
 

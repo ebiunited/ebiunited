@@ -1,9 +1,10 @@
 ---
 import Mark from './Mark.astro';
+import { asset } from '../lib/url';
 
 interface Props {
   ratio: string;
-  note: string;
+  note?: string;
   alt: string;
   cut?: 'start' | 'end' | 'both' | 'none';
   label?: string;
@@ -11,15 +12,17 @@ interface Props {
   src?: string;
   /** object-position for the crop, e.g. '50% 55%'. */
   focal?: string;
+  /** How the photograph fills its box: 'cover' crops it, 'contain' shows it whole. */
+  fit?: 'cover' | 'contain';
 }
-const { ratio, note, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%' } = Astro.props;
+const { ratio, note, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%', fit = 'cover' } = Astro.props;
 const [w, h] = ratio.split('/').map(Number);
 ---
 
-<figure class:list={['frame', `frame--${cut}`]} style={`--ar:${w} / ${h}; --focal:${focal}`}>
+<figure class:list={['frame', `frame--${cut}`]} style={`--ar:${w} / ${h}; --focal:${focal}; --fit:${fit}`}>
   <div class:list={['frame-plate', src && 'frame-plate--filled']} role={src ? undefined : 'img'} aria-label={src ? undefined : alt}>
     {src ? (
-      <img class="frame-img" src={src} alt={alt} loading="lazy" decoding="async" />
+      <img class="frame-img" src={asset(src)} alt={alt} loading="lazy" decoding="async" />
     ) : (
       <>
         <span class="frame-diagonal" aria-hidden="true"></span>
@@ -28,7 +31,7 @@ const [w, h] = ratio.split('/').map(Number);
       </>
     )}
   </div>
-  <figcaption class="frame-caption">{note}</figcaption>
+  {note && <figcaption class="frame-caption">{note}</figcaption>}
 </figure>
 
 <style>
@@ -105,7 +108,7 @@ const [w, h] = ratio.split('/').map(Number);
     inset: 0;
     inline-size: 100%;
     block-size: 100%;
-    object-fit: cover;
+    object-fit: var(--fit, cover);
     object-position: var(--focal, 50% 50%);
     display: block;
   }

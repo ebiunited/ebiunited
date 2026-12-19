@@ -17,8 +17,10 @@ export const home = {
     ],
     heroFrame: {
       ratio: '21/9',
-      note: 'A project cargo vessel alongside at Alexandria — the group’s own operation, shot at dawn, low angle.',
-      alt: 'Reserved for a photograph of a cargo vessel at berth',
+      note: 'A pumpjack working under open sky. Stock photograph, shown until the group’s own field image is shot.',
+      alt: 'A yellow pumpjack working under a clear blue sky. Stock photograph.',
+      src: 'img/hero-platform.webp',
+      focal: '50% 45%',
     },
     about: {
       label: 'The group',
@@ -29,8 +31,10 @@ export const home = {
         'Two licensed companies do the work. EBI Transport & Logistics in Cairo moves goods, charters vessels and runs shipping contracts for the oil and gas industry. EBI Smart Investments in Dubai holds and invests in construction, infrastructure and technology. Technology and communications are delivered as a shared capability across both rather than as a separate company.',
       frame: {
         ratio: '3/4',
-        note: 'Portrait: a loading operation on the quay, people and equipment in the frame, not an empty dock.',
-        alt: 'Reserved for a portrait photograph of a port loading operation',
+        note: 'Two men in blue shirts shaking hands at a window, a yacht on the water behind them. Stock photograph, shown until the group’s own portrait is shot.',
+        alt: 'Two men shaking hands at a window with a yacht on the water behind them. Stock photograph.',
+        src: 'img/about-handshake.webp',
+        focal: '50% 40%',
       },
     },
     sectorsLabel: 'The sectors',
@@ -44,8 +48,10 @@ export const home = {
         variant: 'media-start',
         frame: {
           ratio: '4/3',
-          note: 'A vessel at anchor, taken from the water or the quay, so the scale of the hull reads.',
-          alt: 'Reserved for a photograph of a chartered vessel',
+          note: 'A container terminal with an aircraft overhead. Stock photograph, shown until a chartered vessel is shot.',
+          alt: 'Container stacks, gantry cranes and a container ship, with an aircraft above. Stock photograph.',
+          src: 'img/shipping-terminal.webp',
+          focal: '50% 50%',
         },
       },
       {
@@ -63,8 +69,10 @@ export const home = {
         variant: 'media-end',
         frame: {
           ratio: '3/2',
-          note: 'A wellhead or a plant at work, in daylight — equipment in service, not a stock rig silhouette.',
-          alt: 'Reserved for a photograph of energy equipment in service',
+          note: 'Two engineers walking between solar panels and a wind turbine. Stock photograph, shown until the group’s own energy work is shot.',
+          alt: 'Two engineers in hard hats and high-visibility vests walking a solar and wind site. Stock photograph.',
+          src: 'img/energy-site.webp',
+          focal: '50% 50%',
         },
       },
       {
@@ -82,9 +90,10 @@ export const home = {
         variant: 'wide',
         frame: {
           ratio: '21/9',
-          note: 'A site under construction, mid-build, with the group’s work visible in it.',
-        focal: '50% 55%',
-          alt: 'Reserved for a photograph of a project under construction',
+          note: 'A city skyline at night in long exposure. Stock photograph, shown until one of the group’s projects is shot.',
+          alt: 'A city skyline at night with light trails, in blue. Stock photograph.',
+          src: 'img/investment-skyline.webp',
+          focal: '50% 50%',
         },
       },
     ],
@@ -116,8 +125,11 @@ export const home = {
       cta: 'See the platform',
       frame: {
         ratio: '9/16',
-        note: 'Two phones in the hand, the app open on a scheduled trip — a real screen, not a mockup floating on a gradient.',
-        alt: 'Reserved for a photograph of the Rehladone app in use',
+        note: 'The Rehladone app on two phones: an Arabic sign-in screen and a trip search. Product mockup, not a photograph.',
+        alt: 'The Rehladone app on two phones, showing an Arabic sign-in screen and a list of searched trips.',
+        src: 'img/rehladone-mockup.webp',
+        focal: '50% 50%',
+        fit: 'contain',
       },
     },
     standard: {
@@ -137,8 +149,10 @@ export const home = {
         'Client references, certifications and the project record are being published as each is confirmed — not filled in with something plausible in the meantime.',
       frame: {
         ratio: '3/2',
-        note: 'The operations room or the yard office: where the commitments are actually tracked.',
-        alt: 'Reserved for a photograph of an operations room',
+        note: 'A director at the window of an office above the city. Stock photograph, shown until the group’s own room is shot.',
+        alt: 'A man standing at a floor-to-ceiling window above a city, papers and glasses on the desk behind him. Stock photograph.',
+        src: 'img/standard-office.webp',
+        focal: '50% 50%',
       },
     },
     close: {
@@ -164,8 +178,10 @@ export const home = {
     ],
     heroFrame: {
       ratio: '21/9',
-      note: 'سفينة حمولات مشروع على الرصيف في الإسكندرية — من عمليات المجموعة نفسها، عند الفجر، بزاوية منخفضة.',
-      alt: 'موضع محجوز لصورة سفينة شحن على الرصيف',
+      note: 'مضخة حقل تعمل تحت سماء مفتوحة. صورة جاهزة تُعرض حتى تتوفر صورة المجموعة الخاصة بالحقل.',
+      alt: 'مضخة حقل صفراء تعمل تحت سماء زرقاء صافية. صورة جاهزة.',
+      src: 'img/hero-platform.webp',
+      focal: '50% 45%',
     },
     about: {
       label: 'المجموعة',
@@ -176,8 +192,10 @@ export const home = {
         'والعمل تنفّذه شركتان مرخّصتان. إي بي آي للنقل والخدمات اللوجستية في القاهرة تنقل البضائع وتستأجر السفن وتدير عقود شحن لقطاع النفط والغاز. وإي بي آي سمارت للاستثمار في دبي تحمل وتستثمر في المقاولات والبنية التحتية والتقنية. أما التقنية والاتصالات فتُقدَّم كقدرة مشتركة بين الشركتين لا كشركة منفصلة.',
       frame: {
         ratio: '3/4',
-        note: 'صورة رأسية: عملية تحميل على الرصيف، بأشخاص ومعدات في الإطار، لا رصيف فارغ.',
-        alt: 'موضع محجوز لصورة رأسية لعملية تحميل في ميناء',
+        note: 'رجلان بقميصين أزرقين يتصافحان عند نافذة، ويخت في الماء خلفهما. صورة جاهزة تُعرض حتى تتوفر صورة المجموعة الخاصة.',
+        alt: 'رجلان يتصافحان عند نافذة يظهر خلفها يخت في الماء. صورة جاهزة.',
+        src: 'img/about-handshake.webp',
+        focal: '50% 40%',
       },
     },
     sectorsLabel: 'القطاعات',
@@ -191,8 +209,10 @@ export const home = {
         variant: 'media-start',
         frame: {
           ratio: '4/3',
-          note: 'سفينة في المرسى، مصوّرة من الماء أو من الرصيف، ليقرأ حجم البدن.',
-          alt: 'موضع محجوز لصورة سفينة مستأجرة',
+          note: 'محطة حاويات وطائرة فوقها. صورة جاهزة تُعرض حتى تتوفر صورة سفينة مستأجرة.',
+          alt: 'حاويات مكوّمة وأوناش جسر وسفينة حاويات، وطائرة في السماء. صورة جاهزة.',
+          src: 'img/shipping-terminal.webp',
+          focal: '50% 50%',
         },
       },
       {
@@ -210,8 +230,10 @@ export const home = {
         variant: 'media-end',
         frame: {
           ratio: '3/2',
-          note: 'رأس بئر أو محطة في العمل، في ضوء النهار — معدة في الخدمة، لا ظلّ برج جاهز.',
-          alt: 'موضع محجوز لصورة معدات طاقة في الخدمة',
+          note: 'مهندسان يسيران بين ألواح شمسية وتوربينة رياح. صورة جاهزة تُعرض حتى تتوفر صورة أعمال الطاقة للمجموعة.',
+          alt: 'مهندسان بخوذتين وستّرتين عاكستين يسيران في موقع شمسي وريحي. صورة جاهزة.',
+          src: 'img/energy-site.webp',
+          focal: '50% 50%',
         },
       },
       {
@@ -229,8 +251,10 @@ export const home = {
         variant: 'wide',
         frame: {
           ratio: '21/9',
-          note: 'موقع تحت الإنشاء، في منتصف العمل، ويظهر فيه عمل المجموعة.',
-          alt: 'موضع محجوز لصورة مشروع تحت الإنشاء',
+          note: 'أفق مدينة ليلًا في تعريض طويل. صورة جاهزة تُعرض حتى تتوفر صورة أحد مشروعات المجموعة.',
+          alt: 'أفق مدينة ليلًا بخطوط ضوء زرقاء. صورة جاهزة.',
+          src: 'img/investment-skyline.webp',
+          focal: '50% 50%',
         },
       },
     ],
@@ -262,8 +286,11 @@ export const home = {
       cta: 'شاهد المنصة',
       frame: {
         ratio: '9/16',
-        note: 'هاتفان في اليد، والتطبيق مفتوح على رحلة مجدولة — شاشة حقيقية، لا نموذج معلّق على خلفية متدرجة.',
-        alt: 'موضع محجوز لصورة تطبيق رحلادون أثناء الاستخدام',
+        note: 'تطبيق رحلادون على هاتفين: شاشة تسجيل دخول بالعربية وقائمة رحلات بحث عنها المستخدم. نموذج عرض للمنتج، لا صورة فوتوغرافية.',
+        alt: 'تطبيق رحلادون على هاتفين، يعرض شاشة تسجيل دخول بالعربية وقائمة رحلات.',
+        src: 'img/rehladone-mockup.webp',
+        focal: '50% 50%',
+        fit: 'contain',
       },
     },
     standard: {
@@ -283,8 +310,10 @@ export const home = {
         'مراجع العملاء والشهادات وسجل المشروعات تُنشر كل واحدة عند تأكيدها — ولا تُملأ في الأثناء بشيء معقول.',
       frame: {
         ratio: '3/2',
-        note: 'غرفة العمليات أو مكتب الساحة: حيث تُتابع الالتزامات فعلًا.',
-        alt: 'موضع محجوز لصورة غرفة عمليات',
+        note: 'مدير عند نافذة مكتب يطل على المدينة. صورة جاهزة تُعرض حتى تتوفر صورة المكان الخاص بالمجموعة.',
+        alt: 'رجل يقف عند نافذة تمتد من الأرض إلى السقف تطل على مدينة، وأوراق ونظارة على المكتب خلفه. صورة جاهزة.',
+        src: 'img/standard-office.webp',
+        focal: '50% 50%',
       },
     },
     close: {

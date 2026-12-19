@@ -145,11 +145,13 @@ const entityOf = (hrefValue: string) =>
       <figure class="media" data-reveal>
         <ImageFrame
           ratio={block.ratio ?? '16/9'}
-          note={block.placeholder}
+          note={block.src ? undefined : block.placeholder}
           alt={block.alt}
           cut={block.side === 'start' ? 'start' : 'end'}
           label={t.placeholder}
-          focal="50% 60%"
+          focal={block.focal ?? '50% 60%'}
+          src={block.src}
+          fit={block.fit}
         />
         <figcaption>{block.caption}</figcaption>
       </figure>

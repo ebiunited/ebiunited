@@ -197,8 +197,10 @@ export const core: Page[] = [
       'Transport and logistics from Cairo, with ship chartering built around individual projects and long experience in shipping contracts for the oil and gas industry.',
     blocks: [      {
         type: 'media',
-        caption: 'The Cairo operation: chartering, road transport, and the port work that sits between them.',
-        alt: 'Reserved for a photograph of the Cairo operation',
+        caption: 'Container stacks under gantry cranes, a vessel alongside. Stock photograph, shown until the Cairo operation is shot.',
+        alt: 'Container stacks under gantry cranes with a container vessel alongside. Stock photograph.',
+        src: 'img/transport-terminal.webp',
+        focal: '50% 60%',
         placeholder:
           'A vessel alongside at Alexandria with cargo handling in frame, or the yard at the Cairo office with trucks loading — daylight, wide, the group’s own equipment.',
         ratio: '16/9',
@@ -266,8 +268,10 @@ export const core: Page[] = [
       'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',
     blocks: [      {
         type: 'media',
-        caption: 'The Dubai side: holding and investment, and the construction and infrastructure it sits behind.',
-        alt: 'Reserved for a photograph of the Dubai operation',
+        caption: 'Hands holding a phone beneath a world map. Stock photograph, shown until one of the group’s projects is shot.',
+        alt: 'Hands holding a phone beneath a glowing world map. Stock photograph.',
+        src: 'img/investments-globe.webp',
+        focal: '50% 60%',
         placeholder:
           'A site under construction in Dubai with the group’s work visible in frame, or the office with the project record open on the table — daylight, wide, no stock imagery.',
         ratio: '16/9',

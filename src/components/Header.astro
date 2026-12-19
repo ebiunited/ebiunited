@@ -72,22 +72,34 @@ const isCurrent = (h: string) => h === here;
 </header>
 
 <script>
-  // The bar is part of the hero at the top of the page and lifts into a fixed
-  // surface once the page moves. Same end states with reduced motion; only the
-  // animation is dropped.
+  // The bar belongs to the hero until the page has scrolled past half of it,
+  // then takes a surface. The threshold is measured, never hard-coded: the hero
+  // is a different height at 390 and 1440 and in each language.
   const header = document.querySelector('.site-header');
+  const hero = document.querySelector('.hero, .phero');
   if (header) {
     let stuck = false;
+    let threshold = 1;
+    const measure = () => {
+      threshold = hero ? Math.round(hero.getBoundingClientRect().height / 2) : 1;
+    };
     const apply = () => {
-      const next = window.scrollY > 6;
+      const next = window.scrollY > threshold;
       if (next !== stuck) {
         stuck = next;
         header.classList.toggle('is-stuck', stuck);
       }
     };
+    measure();
     apply();
     addEventListener('scroll', () => requestAnimationFrame(apply), { passive: true });
-    addEventListener('resize', apply, { passive: true });
+    addEventListener('resize', () => { measure(); apply(); }, { passive: true });
+    if (hero && 'ResizeObserver' in window) {
+      new ResizeObserver(() => { measure(); apply(); }).observe(hero);
+    }
+    // A theme change while scrolled must repaint the surface at once: the
+    // surface colour is a theme token, so the class state is all that matters.
+    addEventListener('pageshow', () => { measure(); apply(); });
   }
 </script>
 

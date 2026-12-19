@@ -98,7 +98,7 @@ export const core: Page[] = [
       {
         type: 'cta',
         heading: 'Start with the company that fits the work.',
-        text: 'For shipping, transport and logistics, the Cairo office. For investment and holding activity, Dubai. Either route reaches the group.',
+        text: 'Transportation and logistics for shipping, chartering and freight. Smart investment for holding and investment activity. Either route reaches the group.',
         primary: { label: 'Contact the group', href: '/contact' },
         secondary: { label: 'See the evidence', href: '/evidence' },
       },
@@ -118,7 +118,7 @@ export const core: Page[] = [
         heading: 'How the group is built',
         paragraphs: [
           'There are two layers, and keeping them apart is deliberate. The brand layer is EBI UNITED: one name, one place to start a conversation. The legal layer is the two companies that hold the licences, sign the contracts and appear on invoices and customs papers.',
-          'That structure protects what each company has already built. The Egyptian company carries its registration and its local standing; the Dubai company carries its licence and its holding activity. Neither has to be renamed for the group to be understood.',
+          'That structure protects what each company has already built. Transportation and logistics carries its registration and its local standing in Egypt; smart investment carries its licence and its holding activity in the UAE. Neither has to be renamed for the group to be understood.',
           'The group’s stated scope covers shipping, logistics, transportation, oil and energy, technology and financial services.',
         ],
       },      {
@@ -127,8 +127,8 @@ export const core: Page[] = [
         items: [
           { label: 'Group brand', value: 'EBI UNITED' },
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
-          { label: 'Egypt', value: 'E B I for Transportation and Logistics Services', note: 'Cairo' },
-          { label: 'United Arab Emirates', value: 'E B I Smart Investment L.L.C', note: 'Dubai, licence 944507' },
+          { label: 'Egypt', value: 'Transportation and Logistics', note: 'Licensed in Cairo' },
+          { label: 'United Arab Emirates', value: 'Smart Investment', note: 'Licensed in Dubai, licence 944507' },
           { label: 'Shared capability', value: 'Technology and communications' },
         ],
       },      {
@@ -203,7 +203,7 @@ export const core: Page[] = [
         provenance: 'Stock photograph, shown until a chartered vessel is shot.',
         focal: '50% 60%',
         placeholder:
-          'A vessel alongside at Alexandria with cargo handling in frame, or the yard at the Cairo office with trucks loading — daylight, wide, the group’s own equipment.',
+          'A vessel alongside at Alexandria with cargo handling in frame, or the yard with trucks loading — daylight, wide, the group’s own equipment.',
         ratio: '16/9',
       },      {
         type: 'prose',
@@ -253,7 +253,7 @@ export const core: Page[] = [
         type: 'cta',
         heading: 'Shipping or moving something?',
         text: 'Send the cargo, the route and the date. The answer comes back with a vessel and a price, or with the reason it cannot be done.',
-        primary: { label: 'Contact the Cairo office', href: '/contact' },
+        primary: { label: 'Contact Transportation and Logistics', href: '/contact' },
         secondary: { label: 'Shipping and chartering', href: '/sectors/shipping' },
       },
     ],
@@ -324,7 +324,7 @@ export const core: Page[] = [
         type: 'cta',
         heading: 'A project that needs a partner?',
         text: 'Send the outline: what it is, where it sits, what is already committed and what is missing.',
-        primary: { label: 'Contact the Dubai office', href: '/contact' },
+        primary: { label: 'Contact Smart Investment', href: '/contact' },
         secondary: { label: 'Project investment', href: '/sectors/investment' },
       },
     ],

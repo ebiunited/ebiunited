@@ -95,7 +95,7 @@ const cairo = contact.egypt;
         </div>
 
         <p class="routing" id="cf-routing" aria-live="polite">
-          {labels.routing}: <strong data-office>{ar ? 'مكتب القاهرة' : 'the Cairo office'}</strong>
+          {labels.routing}: <strong data-office>{ar ? 'النقل والخدمات اللوجستية' : 'Transportation and Logistics'}</strong>
         </p>
 
         <div class="form-actions">
@@ -121,16 +121,17 @@ const cairo = contact.egypt;
     const ar = document.documentElement.lang === 'ar';
 
     const routes: Record<string, { office: string; company: string }> = {
-      transport: { office: ar ? 'مكتب القاهرة' : 'the Cairo office', company: ar ? 'النقل والخدمات اللوجستية' : 'Transportation and Logistics' },
-      energy: { office: ar ? 'مكتب القاهرة' : 'the Cairo office', company: ar ? 'الطاقة' : 'Energy' },
-      technology: { office: ar ? 'مكتب دبي' : 'the Dubai office', company: ar ? 'التقنية' : 'Technology' },
-      investment: { office: ar ? 'مكتب دبي' : 'the Dubai office', company: ar ? 'الاستثمار' : 'Investment' },
-      careers: { office: ar ? 'حسب الشركة التي تناسب التخصص' : 'the company that fits the discipline', company: ar ? 'الوظائف' : 'Careers' },
-      other: { office: ar ? 'المجموعة، دبي' : 'the group, Dubai', company: ar ? 'استفسار' : 'Enquiry' },
+      shipping: { office: ar ? 'النقل والخدمات اللوجستية' : 'Transportation and Logistics', company: ar ? 'الشحن' : 'Shipping' },
+      transport: { office: ar ? 'النقل والخدمات اللوجستية' : 'Transportation and Logistics', company: ar ? 'النقل والخدمات اللوجستية' : 'Transportation and Logistics' },
+      energy: { office: ar ? 'النقل والخدمات اللوجستية' : 'Transportation and Logistics', company: ar ? 'الطاقة' : 'Energy' },
+      technology: { office: ar ? 'المجموعة' : 'the group', company: ar ? 'التقنية' : 'Technology' },
+      investment: { office: ar ? 'الاستثمار الذكي' : 'Smart Investment', company: ar ? 'الاستثمار' : 'Investment' },
+      careers: { office: ar ? 'حسب القطاع الذي يناسب التخصص' : 'the field that fits the discipline', company: ar ? 'الوظائف' : 'Careers' },
+      other: { office: ar ? 'المجموعة' : 'the group', company: ar ? 'استفسار' : 'Enquiry' },
     };
 
     const update = () => {
-      const key = topics?.value || 'shipping';
+      const key = topics?.value || 'transport';
       const route = routes[key] ?? routes.other;
       if (office) office.textContent = route.office;
       form.dataset.route = route.company;

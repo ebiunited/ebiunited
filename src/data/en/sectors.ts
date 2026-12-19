@@ -195,7 +195,7 @@ export const sectors: Page[] = [
     slug: 'sectors/investment',
     title: 'Project investment',
     description:
-      'Project investment from Dubai: holding and investment in construction, infrastructure and technology ventures.',
+      'Project investment: holding and investment in construction, infrastructure and technology ventures.',
     eyebrow: 'Sector',
     h1: 'Project investment',
     lede:
@@ -225,7 +225,7 @@ export const sectors: Page[] = [
         type: 'cta',
         heading: 'Bring a project',
         text: 'The outline first: what it is, where it sits, what is committed, what is missing.',
-        primary: { label: 'Contact the Dubai office', href: '/contact' },
+        primary: { label: 'Contact Smart Investment', href: '/contact' },
         secondary: { label: 'Project investment', href: '/sectors/investment' },
       },
     ],
@@ -286,8 +286,8 @@ export const sectors: Page[] = [
         type: 'facts',
         heading: 'Verifiable now',
         items: [
-          { label: 'Egypt', value: 'E B I for Transportation and Logistics Services', note: 'Cairo' },
-          { label: 'United Arab Emirates', value: 'E B I Smart Investment L.L.C', note: 'Dubai licence 944507' },
+          { label: 'Egypt', value: 'Transportation and Logistics', note: 'Licensed in Cairo' },
+          { label: 'United Arab Emirates', value: 'Smart Investment', note: 'Licensed in Dubai, licence 944507' },
           { label: 'Group brand', value: 'EBI UNITED' },
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
         ],
@@ -305,7 +305,7 @@ export const sectors: Page[] = [
           { title: 'Client references', text: 'Names and projects, with each client’s written agreement.' },
           { title: 'Certifications', text: 'ISO and sector certifications, with certificate numbers and issuing bodies.' },
           { title: 'Project record', text: 'Selected contracts with dates, scope and outcome.' },
-          { title: 'Egyptian registration', text: 'The commercial registration number and tax registration for the Cairo company.' },
+          { title: 'Egyptian registration', text: 'The commercial registration number and tax registration for the Egyptian company.' },
           { title: 'Leadership', text: 'Board and management names, once the group decides to publish them.' },
         ],
       },      {
@@ -363,7 +363,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'Enquiries',
         paragraphs: [
-          'Institutional enquiries, partnership proposals and due-diligence requests go to the Dubai office and are routed from there. Documents that cannot be published — licences, registration certificates, references — are provided directly under an NDA where one is needed.',
+          'Institutional enquiries, partnership proposals and due-diligence requests go to the group and are routed from there. Documents that cannot be published — licences, registration certificates, references — are provided directly under an NDA where one is needed.',
         ],
       },
       {
@@ -379,7 +379,7 @@ export const sectors: Page[] = [
     slug: 'contact',
     title: 'Contact EBI UNITED — Cairo and Dubai',
     description:
-      'Contact EBI UNITED: the Cairo office for transport, shipping and logistics, and the Dubai office for investment and group enquiries.',
+      'Contact EBI UNITED: transportation and logistics for shipping, chartering and freight, smart investment for investment and group enquiries.',
     eyebrow: 'Contact',
     h1: 'Two offices, one route in.',
     lede:
@@ -391,12 +391,12 @@ export const sectors: Page[] = [
         columns: 2,
         items: [
           {
-            title: 'Dubai — holding and investment',
+            title: 'Dubai office',
             text: 'Investment, holding activity and group enquiries.\n+971 55 724 3353\ninfo@ebicompany.com',
             tag: 'United Arab Emirates',
           },
           {
-            title: 'Cairo — shipping and transport',
+            title: 'Cairo office',
             text: 'Shipping, chartering, transport and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo\n+20 115 085 9031',
             tag: 'Egypt',
           },
@@ -414,7 +414,7 @@ export const sectors: Page[] = [
         type: 'form',
         heading: 'Send an enquiry',
         intro:
-          'Pick the topic and the message is addressed to the company that handles it — Cairo for shipping, transport and energy; Dubai for investment, technology and group enquiries.',
+          'Pick the topic and the message is addressed to the field that handles it — transportation and logistics for shipping, transport and energy; smart investment for investment, technology and group enquiries.',
         note:
           'This form composes the message in your own email app and sends it from your address. Nothing is stored on this site, which is why it works without a server or a third-party form service. A form that posts directly to the group can replace it later without changing this page.',
       },

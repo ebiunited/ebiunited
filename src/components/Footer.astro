@@ -13,6 +13,13 @@ const year = new Date().getFullYear();
 const groups: { title: string; links: { label: string; href: string }[] }[] = [
   { title: locale === 'ar' ? 'المجموعة' : 'Group', links: n.group },
   { title: locale === 'ar' ? 'المعلومات' : 'Information', links: n.company },
+  {
+    title: locale === 'ar' ? 'الشركات' : 'Companies',
+    links: [
+      { label: locale === 'ar' ? 'إي بي آي للنقل والخدمات اللوجستية' : 'EBI Transport & Logistics', href: href('/transport-logistics', locale) },
+      { label: locale === 'ar' ? 'إي بي آي سمارت للاستثمار' : 'EBI Smart Investments', href: href('/smart-investments', locale) },
+    ],
+  },
 ];
 ---
 

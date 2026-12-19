@@ -6,7 +6,7 @@ export const home = {
     eyebrow: 'Egypt · United Arab Emirates',
     h1: ['One group.', 'Four sectors.', 'United for Growth.'],
     lede:
-      'EBI UNITED is the group brand for two licensed companies, one in Cairo and one in Dubai, that move goods, build projects and invest under one accountable standard.',
+      'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE, that move goods, build projects and invest under one accountable standard.',
     cta: 'Start a conversation',
     cta2: 'See the evidence',
     facts: [
@@ -25,7 +25,7 @@ export const home = {
     },
     about: {
       label: 'The group',
-      h2: 'A group of two licensed companies, working from Cairo and Dubai.',
+      h2: 'A group of two licensed companies, working from Egypt and the UAE.',
       p1:
         'Easy Business Interactions has worked since 2020 across business services and solutions: intelligent platforms and applications, marine services, and strategic project investment.',
       p2:
@@ -173,8 +173,8 @@ export const home = {
       p2:
         'The legal names stay where they belong, on contracts, invoices, licences and customs papers. EBI UNITED sits above them, so a client, a bank or a ministry meets one identity and can follow it to the company that signs.',
       evidence: [
-        { k: 'Egypt', v: 'E B I for Transportation and Logistics Services, Cairo' },
-        { k: 'United Arab Emirates', v: 'E B I Smart Investment L.L.C, licence 944507' },
+        { k: 'Egypt', v: 'Transportation and Logistics, licensed in Cairo' },
+        { k: 'United Arab Emirates', v: 'Smart Investment, licence 944507' },
         { k: 'Group brand', v: 'EBI UNITED' },
         { k: 'Founded', v: '2020' },
       ],
@@ -191,7 +191,7 @@ export const home = {
     },
     close: {
       h2: ['Start with the company', 'that fits the work.'],
-      text: 'For shipping, transport and logistics, the Cairo office. For investment and holding activity, Dubai. Either route reaches the group.',
+      text: 'Transportation and logistics for shipping, chartering and freight. Smart investment for holding and investment activity. Either route reaches the group.',
       cta: 'Contact the group',
       phone: '+971 55 724 3353',
       email: 'info@ebicompany.com',
@@ -201,7 +201,7 @@ export const home = {
     eyebrow: 'مصر · الإمارات العربية المتحدة',
     h1: ['مجموعة واحدة.', 'أربعة قطاعات.', 'متحدون من أجل النمو.'],
     lede:
-      'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في القاهرة وأخرى في دبي، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
+      'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في مصر وأخرى في الإمارات، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
     cta: 'ابدأ حديثًا',
     cta2: 'الأدلة',
     facts: [
@@ -220,7 +220,7 @@ export const home = {
     },
     about: {
       label: 'المجموعة',
-      h2: 'مجموعة من شركتين مرخّصتين، تعملان من القاهرة ودبي.',
+      h2: 'مجموعة من شركتين مرخّصتين، تعملان من مصر والإمارات.',
       p1:
         'تعمل إيزي بزنس إنتراكشنز منذ 2020 في خدمات وحلول الأعمال: منصات وتطبيقات ذكية، وخدمات بحرية، واستثمار مشروعات استراتيجية.',
       p2:
@@ -368,8 +368,8 @@ export const home = {
       p2:
         'الأسماء القانونية تبقى في مواضعها: على العقود والفواتير والتراخيص وأوراق الجمارك. وإي بي آي يونايتد تعلوها، فيقابل العميل أو البنك أو الجهة الحكومية هوية واحدة يستطيع تتبّعها إلى الشركة التي توقّع.',
       evidence: [
-        { k: 'مصر', v: 'E B I for Transportation and Logistics Services، القاهرة' },
-        { k: 'الإمارات', v: 'E B I Smart Investment L.L.C، رخصة 944507' },
+        { k: 'مصر', v: 'النقل والخدمات اللوجستية، مرخّص في القاهرة' },
+        { k: 'الإمارات', v: 'الاستثمار الذكي، رخصة 944507' },
         { k: 'العلامة الجامعة', v: 'إي بي آي يونايتد' },
         { k: 'التأسيس', v: '2020' },
       ],
@@ -386,7 +386,7 @@ export const home = {
     },
     close: {
       h2: ['ابدأ من الشركة', 'التي تناسب العمل.'],
-      text: 'للشحن والنقل والخدمات اللوجستية: مكتب القاهرة. للاستثمار والأنشطة القابضة: دبي. وأي مسار منهما يصل إلى المجموعة.',
+      text: 'للشحن والنقل والخدمات اللوجستية: النقل والخدمات اللوجستية. للاستثمار والأنشطة القابضة: الاستثمار الذكي. وأي مسار منهما يصل إلى المجموعة.',
       cta: 'تواصل مع المجموعة',
       phone: '+971 55 724 3353',
       email: 'info@ebicompany.com',

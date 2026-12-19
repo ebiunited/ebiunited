@@ -22,7 +22,7 @@ export const more: Page[] = [
       {
         type: 'notice',
         tone: 'pending',
-        text: 'No notes have been published yet. The first ones are being written by the Cairo and Dubai teams; nothing is being posted to fill the page in the meantime.',
+        text: 'No notes have been published yet. The first ones are being written by the group’s teams; nothing is being posted to fill the page in the meantime.',
       },
       {
         type: 'list',
@@ -62,7 +62,7 @@ export const more: Page[] = [
         heading: 'Sending an application anyway',
         paragraphs: [
           'Speculative applications are read. Send a CV and two lines on what you have done that is relevant to the work — a route you ran, a plant you maintained, a system you shipped — to info@ebicompany.com, and put the role or discipline in the subject line.',
-          'Applications go to the office that would employ you: Cairo for shipping, transport and logistics, Dubai for holding and investment. Say which one in your message.',
+          'Applications go to the field that would employ you: transportation and logistics for shipping, transport and freight, smart investment for holding and investment. Say which in your message.',
         ],
       },
       {

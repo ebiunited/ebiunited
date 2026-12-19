@@ -6,7 +6,7 @@ export const home = {
     eyebrow: 'United for Growth',
     h1: ['One group.', 'Four sectors.', 'United for Growth.'],
     lede:
-      'EBI UNITED charters vessels and moves cargo, builds and maintains energy and power infrastructure, runs digital platforms of its own, and funds construction, infrastructure and technology ventures.',
+      'EBI UNITED charters vessels and moves cargo, builds and maintains power plants and energy infrastructure, runs its own digital platforms, and funds construction, infrastructure and technology ventures.',
     cta: 'Start a conversation',
     cta2: 'See the evidence',
     facts: [
@@ -26,9 +26,9 @@ export const home = {
       label: 'The group',
       h2: 'Vessels, power plants, platforms and projects, run to one standard.',
       p1:
-        'The work starts with the vessel. Ships are chartered for individual projects and chosen to fit the task, and the transportation and shipping contracts that move oil and gas cargo are handled alongside them.',
+        'The group moves goods: ships chartered for individual projects and chosen to fit the task, and the shipping contracts that carry oil and gas cargo.',
       p2:
-        'It also builds and maintains power plants and energy infrastructure, supplies artificial lift, completion tools and oilfield chemicals, and runs reservoir studies and recovery projects. Where the work needs a platform of its own, the group builds one, and it funds the construction, infrastructure and technology ventures around it.',
+        'It also builds and maintains power plants and energy infrastructure, supplies artificial lift, completion tools and oilfield chemicals, and runs reservoir studies and recovery projects. Where the work needs a platform, the group builds one, and it funds the construction, infrastructure and technology ventures around it.',
       frame: {
         ratio: '3/4',
         note: 'Two men in blue shirts shaking hands at a window, a yacht on the water behind them.',
@@ -198,7 +198,7 @@ export const home = {
     eyebrow: 'متّحدون للنمو',
     h1: ['مجموعة واحدة.', 'أربعة قطاعات.', 'متحدون من أجل النمو.'],
     lede:
-      'تستأجر إي بي آي يونايتد السفن وتنقل البضائع، وتبني محطات الطاقة والبنية التحتية وتصونها، وتطوّر منصات رقمية خاصة بها، وتُموّل مشروعات التشييد والبنية التحتية والتقنية.',
+      'تستأجر السفن وتنقل البضائع، وتبني محطات الطاقة والبنية التحتية وتصونها، وتدير منصاتها الرقمية، وتُموّل مشروعات التشييد والبنية التحتية والتقنية.',
     cta: 'ابدأ حديثًا',
     cta2: 'الأدلة',
     facts: [
@@ -218,9 +218,9 @@ export const home = {
       label: 'المجموعة',
       h2: 'سفن ومحطات ومنصات ومشروعات، بمعيار واحد.',
       p1:
-        'يبدأ العمل بالسفينة. تُستأجر السفن لكل مشروع على حدة وتُختار بما يناسب المهمة، وتُدار إلى جانبها عقود النقل والشحن التي تتحرك بموجبها شحنات النفط والغاز.',
+        'تنقل المجموعة البضائع: سفن تُستأجر لكل مشروع على حدة وتُختار بما يناسب المهمة، وعقود شحن تنقل شحنات النفط والغاز.',
       p2:
-        'وتبني المجموعة محطات الطاقة والبنية التحتية وتصونها، وتورّد أنظمة الرفع الاصطناعي وأدوات الإكمال وكيماويات الحقول، وتُعدّ دراسات المكامن ومشروعات الاستخلاص المعزّز. وحيث يحتاج العمل منصة خاصة به، تبنيها المجموعة، وتُموّل مشروعات التشييد والبنية التحتية والتقنية المحيطة به.',
+        'وتبني المجموعة محطات الطاقة والبنية التحتية وتصونها، وتورّد أنظمة الرفع الاصطناعي وأدوات الإكمال وكيماويات الحقول، وتُعدّ دراسات المكامن ومشروعات الاستخلاص المعزّز. وحيث يحتاج العمل منصة، تبنيها المجموعة، وتُموّل مشروعات التشييد والبنية التحتية والتقنية المحيطة بها.',
       frame: {
         ratio: '3/4',
         note: 'رجلان بقميصين أزرقين يتصافحان عند نافذة، ويخت في الماء خلفهما.',

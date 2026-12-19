@@ -70,11 +70,12 @@ export function initMotion(): void {
       onEnter: (batch) => {
         batch.forEach((plate) => {
           const img = plate.querySelector('.frame-img');
-          gsap.fromTo(plate, { clipPath: 'inset(0 0 0 0)' }, { clipPath: 'inset(0 0 0 0)', duration: 0.01 });
+          // Never touch clip-path here: the plate's chamfer is the design, and an
+          // inline inset() would square the photograph off.
           if (img) {
             gsap.fromTo(img, { scale: 1.04 }, { scale: 1, duration: REVEAL, ease: EASE, clearProps: 'transform' });
           }
-          gsap.fromTo(plate, { autoAlpha: 0.001 }, { autoAlpha: 1, duration: REVEAL * 0.6, ease: EASE });
+          gsap.fromTo(plate, { autoAlpha: 0.001 }, { autoAlpha: 1, duration: REVEAL * 0.6, ease: EASE, clearProps: 'opacity,visibility' });
         });
       },
     });

@@ -6,12 +6,12 @@ export const home = {
     eyebrow: 'United for Growth',
     h1: ['One group.', 'Four sectors.', 'United for Growth.'],
     lede:
-      'EBI UNITED is the group brand for two licensed companies that move goods, build projects and invest under one accountable standard.',
+      'EBI UNITED charters vessels and moves cargo, builds and maintains energy and power infrastructure, runs digital platforms of its own, and invests in the projects that follow.',
     cta: 'Start a conversation',
     cta2: 'See the evidence',
     facts: [
       { k: 'Founded', v: '2020' },
-      { k: 'Operating companies', v: 'Two' },
+      { k: 'Platform', v: 'Rehladone' },
       { k: 'Group brand', v: 'EBI UNITED' },
     ],
     heroFrame: {
@@ -24,11 +24,11 @@ export const home = {
     },
     about: {
       label: 'The group',
-      h2: 'A group of two licensed companies, held to one standard.',
+      h2: 'Vessels, power plants, platforms and projects, run to one standard.',
       p1:
-        'EBI UNITED has worked since 2020 across business services and solutions: intelligent platforms and applications, marine services, and strategic project investment.',
+        'The work starts at the port. Vessels are chartered for individual projects, cargo moves under shipping contracts for oil and gas, and road transport is coordinated between port, warehouse and site.',
       p2:
-        'Two licensed companies do the work. Transportation and logistics moves goods, charters vessels and handles shipping contracts for the oil and gas industry. Smart investment holds positions in construction, infrastructure and technology. Technology and communications are shared across both rather than held in a company of their own.',
+        'It also builds and maintains power plants and energy infrastructure, supplies artificial lift, completion tools and oilfield chemicals, and runs reservoir studies and recovery projects. Behind that work sit the group’s own platforms, Rehladone among them, and its investment in construction, infrastructure and technology.',
       frame: {
         ratio: '3/4',
         note: 'Two men in blue shirts shaking hands at a window, a yacht on the water behind them.',
@@ -198,12 +198,12 @@ export const home = {
     eyebrow: 'متّحدون للنمو',
     h1: ['مجموعة واحدة.', 'أربعة قطاعات.', 'متحدون من أجل النمو.'],
     lede:
-      'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
+      'تستأجر إي بي آي يونايتد السفن وتنقل البضائع، وتبني محطات الطاقة والبنية التحتية وتصونها، وتطوّر منصات رقمية خاصة بها، وتستثمر في المشروعات التي تقوم عليها.',
     cta: 'ابدأ حديثًا',
     cta2: 'الأدلة',
     facts: [
       { k: 'التأسيس', v: '2020' },
-      { k: 'الشركات التشغيلية', v: 'شركتان' },
+      { k: 'المنصة', v: 'رحلادون' },
       { k: 'العلامة الجامعة', v: 'إي بي آي يونايتد' },
     ],
     heroFrame: {
@@ -216,11 +216,11 @@ export const home = {
     },
     about: {
       label: 'المجموعة',
-      h2: 'مجموعة من شركتين مرخّصتين، بمعيار واحد.',
+      h2: 'سفن ومحطات ومنصات ومشروعات، بمعيار واحد.',
       p1:
-        'تعمل إي بي آي يونايتد منذ 2020 في خدمات وحلول الأعمال: منصات وتطبيقات ذكية، وخدمات بحرية، واستثمار مشروعات استراتيجية.',
+        'يبدأ العمل من الميناء. تُستأجر السفينة لكل مشروع على حدة، وتُشحن البضائع بموجب عقود نقل للنفط والغاز، ويُنسَّق النقل البري بين الميناء والمخزن والموقع.',
       p2:
-        'والعمل تنفّذه شركتان مرخّصتان. النقل والخدمات اللوجستية ينقل البضائع ويستأجر السفن ويدير عقود الشحن لقطاع النفط والغاز. والاستثمار الذكي يحمل مراكز قابضة في المقاولات والبنية التحتية والتقنية. أما التقنية والاتصالات فمشتركة بين الشركتين لا شركة قائمة بذاتها.',
+        'ويمتد العمل إلى بناء محطات الطاقة والبنية التحتية وصيانتها، وتوريد أنظمة الرفع الاصطناعي وأدوات الإكمال وكيماويات الحقول، وإعداد دراسات المكامن ومشروعات الاستخلاص المعزّز. وخلف ذلك كلّه منصات المجموعة، ومنها رحلادون، واستثمارها في التشييد والبنية التحتية والتقنية.',
       frame: {
         ratio: '3/4',
         note: 'رجلان بقميصين أزرقين يتصافحان عند نافذة، ويخت في الماء خلفهما.',

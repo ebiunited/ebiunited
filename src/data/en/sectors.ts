@@ -208,7 +208,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'Where this sits',
         paragraphs: [
-          'These lines belong to the group’s energy division. The profile does not say which of the two licensed companies contracts them, which certifications the division holds, or where the work has been delivered — so that is on the evidence page as an open item, not filled in here.',
+          'These lines belong to the group’s energy division. The profile does not say which of the group’s companies contracts them, which certifications the division holds, or where the work has been delivered — so that is on the evidence page as an open item, not filled in here.',
         ],
       },      {
         type: 'cta',
@@ -314,7 +314,7 @@ export const sectors: Page[] = [
     slug: 'evidence',
     title: 'Evidence — licences, entities and what can be verified',
     description:
-      'What EBI UNITED can evidence today: the two licensed companies, the Dubai licence number, the offices, and what is still to be published.',
+      'What EBI UNITED can evidence today: the companies, the Dubai licence number, the offices, and what is still to be published.',
     eyebrow: 'Evidence',
     h1: 'What can be checked today.',
     lede:
@@ -393,7 +393,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'The structure in one paragraph',
         paragraphs: [
-          'EBI UNITED is the group brand. Operating activity sits in two licensed companies. Transportation and logistics covers shipping, transport and freight; smart investment covers holding and investment activity. Technology and communications are delivered as a shared capability across both rather than as a separate legal entity.',
+          'EBI UNITED is the group brand. The operating work sits in the companies named on the group page: transportation and logistics covers shipping, transport and freight; smart investment covers holding and investment activity. Technology and communications are delivered as a shared capability across both rather than as a separate entity.',
         ],
       },
       {

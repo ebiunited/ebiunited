@@ -5,7 +5,7 @@ export const core: Page[] = [
     slug: '',
     title: 'EBI UNITED — transport, energy and investment in Egypt and the UAE',
     description:
-      'EBI UNITED is the group brand for two licensed companies: shipping and logistics, transport, energy, technology and investment.',
+      'EBI UNITED coordinates shipping, logistics, transport, energy, technology and investment as one group, under one standard of delivery.',
     eyebrow: 'United for Growth',
     h1: 'One group. Four sectors. United for Growth.',
     lede:
@@ -52,7 +52,7 @@ export const core: Page[] = [
         type: 'entities',
         heading: 'Companies',
         intro:
-          'EBI UNITED is the group brand. The work is done by two licensed companies, each carrying its own field.',
+          'EBI UNITED is the group brand. Each company below runs its own field and answers for its own contracts.',
         items: [
           {
             name: 'EBI Transport & Logistics',
@@ -389,7 +389,7 @@ export const core: Page[] = [
         heading: 'The division',
         paragraphs: [
           'Technology and communications is described in the profile as building digital platforms for individuals and organisations, to streamline how they operate and to serve the community. The stated emphasis is user-centric design and environmentally responsible implementation, with social impact and operational efficiency treated as the same goal rather than a trade-off.',
-          'The division is delivered across both licensed companies rather than as a separate entity, which is why it appears on this site as a capability and not as a company.',
+          'The division is delivered across both companies rather than as a separate entity, which is why it appears on this site as a capability and not as a company.',
         ],
       },      {
         type: 'cta',

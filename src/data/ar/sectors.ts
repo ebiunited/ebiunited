@@ -9,7 +9,16 @@ export const sectors: Page[] = [
     eyebrow: 'القطاعات',
     h1: 'أربعة قطاعات تعمل كمجموعة واحدة.',
     lede: 'تعمل المجموعة حيث تتحرك البضائع والطاقة ورأس المال. وكل قطاع أدناه يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'أكوام الحاويات والأرصفة من الأعلى، وقناة مائية بينها.',
+        alt: 'منظر جوي لمحطة حاويات مع أكوام من الحاويات وقناة مائية.',
+        src: 'img/port-terminal-aerial.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 50%',
+        ratio: '16/9',
+        placeholder: 'محطة تُناول فيها بضائع المجموعة.',
+      },
       {
         type: 'sectors',
         items: [
@@ -46,6 +55,16 @@ export const sectors: Page[] = [
     lede:
       'سفينة تُختار للحمولة، والمسافة بين الميناء والموقع تبقى قصيرة. الاستئجار والنقل البري والمستندات التي تسمح لكليهما بالحركة.',
     blocks: [
+      {
+        type: 'media',
+        caption: 'شاحنات مصطفّة بين أكوام الحاويات في ساحة شحن.',
+        alt: 'شاحنات وأكوام حاويات في ساحة شحن تظهر في خلفيتها رافعة جسرية.',
+        src: 'img/trucks-yard.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 55%',
+        ratio: '16/9',
+        placeholder: 'سفينة استأجرتها المجموعة على الرصيف.',
+      },
       {
         type: 'prose',
         heading: 'ما يُدار',
@@ -126,6 +145,15 @@ export const sectors: Page[] = [
     h1: 'الطاقة: النفط والغاز والكهرباء.',
     lede: 'عمل تقني على مدى عمر الحقل — من الدراسة التي تحدد أين يُحفر، إلى الكيماويات التي تحافظ على التدفق، إلى المحطة التي تحوّله إلى كهرباء.',
     blocks: [      {
+        type: 'media',
+        caption: 'مهندس بقبعة سلامة إلى جانب مقاطع أنابيب مغلّفة في موقع.',
+        alt: 'مهندس بقبعة سلامة بيضاء يقف إلى جانب مقاطع أنابيب كبيرة مغلّفة في موقع.',
+        src: 'img/pipeline-inspection.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 40%',
+        ratio: '4/3',
+        placeholder: 'موقع يُنفَّذ فيه عمل المجموعة في الطاقة.',
+      },      {
         type: 'prose',
         heading: 'شطران من العملية نفسها',
         paragraphs: [
@@ -198,6 +226,15 @@ export const sectors: Page[] = [
     h1: 'استثمار المشروعات',
     lede: 'رأس مال وهيكل وقدرة تشغيلية من المجموعة نفسها، لمشروعات في المقاولات والبنية التحتية والتقنية.',
     blocks: [      {
+        type: 'media',
+        caption: 'أبراج زجاجية تُرى من مستوى الشارع إلى الأعلى.',
+        alt: 'أبراج مكاتب زجاجية مصوّرة من الشارع بالنظر إلى واجهاتها.',
+        src: 'img/glass-towers.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 45%',
+        ratio: '4/3',
+        placeholder: 'مبنى استثمرت فيه المجموعة.',
+      },      {
         type: 'prose',
         heading: 'المنهج',
         paragraphs: [
@@ -336,7 +373,16 @@ export const sectors: Page[] = [
     eyebrow: 'المستثمرون',
     h1: 'علاقات المستثمرين',
     lede: 'كيف تُبنى المجموعة، وفيما تستثمر، ومن تتحدث معه بشأن مركز أو شراكة أو مشروع.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'أبراج ورافعة إنشاء فوق حيّ مالي.',
+        alt: 'أبراج زجاجية ورافعة إنشاء تظهر فوق حيّ مالي في المدينة.',
+        src: 'img/financial-district.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 45%',
+        ratio: '16/9',
+        placeholder: 'أرقام المجموعة نفسها، معروضة حيث يمكن للمستثمر التحقق منها.',
+      },
       {
         type: 'prose',
         heading: 'الهيكل في فقرة',
@@ -377,7 +423,16 @@ export const sectors: Page[] = [
     eyebrow: 'تواصل',
     h1: 'مكتبان، ومسار واحد للدخول.',
     lede: 'أخبرنا بأي شركة يخصّها استفسارك، أو أرسله إلى المجموعة ويُوجَّه.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'مكتب استقبال في مدخل مكتبي فارغ ومضيء.',
+        alt: 'استقبال مكتبي فارغ فيه مكتب خشبي وفواصل زجاجية.',
+        src: 'img/office-reception.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 55%',
+        ratio: '3/2',
+        placeholder: 'استقبال المجموعة بعد نشر العنوان.',
+      },
       {
         type: 'cards',
         heading: 'المكاتب',

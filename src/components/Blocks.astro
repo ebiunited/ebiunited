@@ -384,6 +384,9 @@ const entityOf = (hrefValue: string) =>
 
   /* Media */
   .media { margin: clamp(1.5rem, 3vw, 2.5rem) 0 0; }
+  /* A page's own photograph runs the full measure: the frame's usual height cap
+     would shrink it to a narrow band beside empty space. */
+  .media :global(.frame-plate) { max-block-size: none; }
   .media figcaption { margin-block-start: 0.85rem; font-size: 0.8125rem; color: var(--ink-muted); max-inline-size: 60ch; }
 
   /* Quote */

@@ -111,6 +111,14 @@ export const home = {
         line: 'Platforms, applications and automation built for operators — including the group’s own.',
         href: '/technology',
         variant: 'offset',
+        frame: {
+          ratio: '3/2',
+          note: 'An operator with a headset at a desk of screens.',
+          alt: 'A person wearing a headset working at a control desk lit by monitors.',
+          src: 'img/control-room.webp',
+          provenance: 'Stock photograph, shown until one of the group’s own systems is shot.',
+          focal: '45% 55%',
+        },
       },
       {
         n: '04',
@@ -303,6 +311,14 @@ export const home = {
         line: 'منصات وتطبيقات وأتمتة تُبنى للمشغّلين — ومنها ما تبنيها المجموعة لنفسها.',
         href: '/technology',
         variant: 'offset',
+        frame: {
+          ratio: '3/2',
+          note: 'مشغّلة بسمّاعة رأس أمام مكتب من الشاشات.',
+          alt: 'شخص يضع سمّاعة رأس ويعمل أمام مكتب تحكم تضيئه الشاشات.',
+          src: 'img/control-room.webp',
+          provenance: 'Stock photograph, shown until one of the group’s own systems is shot.',
+          focal: '45% 55%',
+        },
       },
       {
         n: '04',

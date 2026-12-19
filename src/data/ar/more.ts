@@ -51,7 +51,16 @@ export const more: Page[] = [
     h1: 'اعمل حيث تتحرك البضاعة فعلًا.',
     lede:
       'تعمل المجموعة في مصر والإمارات، في الشحن والخدمات اللوجستية وخدمات الطاقة والتقنية والمالية. وتُعلن الوظائف هنا عند فتحها.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'زملاء يتحدثون حول طاولة في مكتب بجدران زجاجية.',
+        alt: 'مجموعة من الزملاء يتحدثون حول طاولة في مكتب زجاجي الجدران.',
+        src: 'img/office-team-meeting.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '82% 50%',
+        ratio: '3/2',
+        placeholder: 'العاملون في أحد مكاتب المجموعة.',
+      },
       {
         type: 'notice',
         tone: 'pending',
@@ -93,7 +102,16 @@ export const more: Page[] = [
     h1: 'السجل، كما يُجمَّع الآن.',
     lede:
       'كل صف في هذه الصفحة موضع سيشغله عمل حقيقي: العميل، والقطاع، والبلد، والسنة، وما نفّذته المجموعة. وإلى أن يوافق العميل على ذكر اسمه، يقول الصف ذلك بدل أن يختلق اسمًا.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'عمّال ورافعة شوكية بين أرفف محمّلة في مخزن.',
+        alt: 'عمّال مخزن ورافعة شوكية تنقل منصّات بين أرفف محمّلة.',
+        src: 'img/warehouse-team.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 50%',
+        ratio: '3/2',
+        placeholder: 'بضائع عميل تمرّ في مخزن تديره المجموعة.',
+      },
       {
         type: 'prose',
         heading: 'ما سيحفظه السجل',

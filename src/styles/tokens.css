@@ -52,6 +52,10 @@
 
 /* Arabic runs smaller and looser, per the identity's bilingual rules. */
 html[lang='ar'] {
+  /* In Arabic every stack resolves to the Arabic face, so a component that asks
+     for the display or sans family cannot fall back to a Latin-only font. */
+  --font-sans: 'IBM Plex Sans Arabic', 'Manrope', system-ui, sans-serif;
+  --font-display: 'IBM Plex Sans Arabic', 'Manrope', system-ui, sans-serif;
   --step-0: clamp(0.9375rem, 0.91rem + 0.14vw, 1rem);
   --step-1: clamp(1.0625rem, 1.01rem + 0.26vw, 1.1875rem);
   --step-2: clamp(1.25rem, 1.15rem + 0.5vw, 1.5625rem);
@@ -95,3 +99,59 @@ html[data-theme='dark'] {
   --accent-text: #d5b575;
   --on-accent: #101c30;
 }
+
+/* Latin runs inside an Arabic page — phone numbers, legal names, the language
+   switch — keep the Latin face and are never drawn in the Arabic one. */
+html[lang='ar'] [dir='ltr'],
+html[lang='ar'] .latin { font-family: 'Manrope', system-ui, sans-serif; }
+
+/* Company pages: the entity's own colour world, light and dark.
+   Structure, type and the site chrome stay the site's; surfaces, rules,
+   accents, buttons, frame tints and links take the company's colour.
+   Contrast, measured: #256b63 on white 6.25, white on #256b63 6.25,
+   #7cc0b6 on #0e2b2a 8.18, #101c30 on #7cc0b6 8.18,
+   #8a4e27 on white 6.56, white on #8a4e27 6.56, #e3ab80 on #2a1a12 8.1. */
+.page-theme--egypt {
+  --accent: #7cc0b6;
+  --accent-text: #256b63;
+  --on-accent: #101c30;
+  --surface-alt: #eef4f2;
+  --line: #d3e2df;
+  --surface-inverse: #0e2b2a;
+  --entity: #2f7d74;
+}
+html[data-theme='dark'] .page-theme--egypt {
+  --surface: #0c1e21;
+  --surface-alt: #112a2d;
+  --surface-inverse: #081719;
+  --line: rgba(124, 192, 182, 0.22);
+  --accent: #7cc0b6;
+  --accent-text: #7cc0b6;
+}
+
+.page-theme--uae {
+  --accent: #e3ab80;
+  --accent-text: #8a4e27;
+  --on-accent: #101c30;
+  --surface-alt: #f8f0e9;
+  --line: #e8d8c9;
+  --surface-inverse: #2a1a12;
+  --entity: #b06a3b;
+}
+html[data-theme='dark'] .page-theme--uae {
+  --surface: #1d1410;
+  --surface-alt: #271b15;
+  --surface-inverse: #150e0a;
+  --line: rgba(227, 171, 128, 0.22);
+  --accent: #e3ab80;
+  --accent-text: #e3ab80;
+}
+
+/* Inside a company's world the gold call-to-action becomes the company's own
+   fill, and the marks that sit on the dark band lighten with it. */
+.page-theme .button--gold { background: var(--accent-text); color: #ffffff; }
+.page-theme .button--gold:hover { filter: brightness(1.12); }
+html[data-theme='dark'] .page-theme .button--gold { background: var(--accent); color: var(--on-accent); }
+.page-theme .phero .eyebrow,
+.page-theme .dark .eyebrow { color: var(--accent); }
+.page-theme .notice--pending .notice-tag { color: var(--accent-text); }

@@ -47,6 +47,16 @@ html[lang='ar'] h4 {
   letter-spacing: 0;
 }
 
+/* Form controls do not inherit the page face on their own: without this a
+   button, input or select falls back to the browser's default (Arial), which
+   is what made the Arabic submit button draw in a fallback face. */
+button, input, select, textarea, optgroup {
+  font: inherit;
+  font-family: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
 p { margin: 0; }
 p + p { margin-top: 0.9em; }
 

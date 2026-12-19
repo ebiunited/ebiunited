@@ -132,6 +132,8 @@ export type Block =
 export interface Page {
   /** '' for the home page, otherwise the path without a leading slash. */
   slug: string;
+  /** A company page carries that company's colour world across the whole page. */
+  theme?: 'egypt' | 'uae';
   /** <title> and og:title. */
   title: string;
   /** Meta description, 110–165 characters. */

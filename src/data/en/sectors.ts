@@ -10,7 +10,16 @@ export const sectors: Page[] = [
     h1: 'Four sectors, working as one group.',
     lede:
       'The group works where goods, energy and capital move. Each sector below says what is actually done, and where to go next.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'Container stacks and berths seen from above, a channel between them.',
+        alt: 'An aerial view of a container terminal with stacked containers and a water channel.',
+        src: 'img/port-terminal-aerial.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 50%',
+        ratio: '16/9',
+        placeholder: 'A terminal where the group’s own cargo is handled.',
+      },
       {
         type: 'sectors',
         items: [
@@ -47,6 +56,16 @@ export const sectors: Page[] = [
     lede:
       'A vessel chosen for the cargo, and the distance between the port and the site kept short. Chartering, road transport and the paperwork that lets both move.',
     blocks: [
+      {
+        type: 'media',
+        caption: 'Trucks queued between container stacks in a freight yard.',
+        alt: 'Trucks and container stacks in a freight yard, with a gantry crane in the distance.',
+        src: 'img/trucks-yard.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 55%',
+        ratio: '16/9',
+        placeholder: 'A vessel the group has chartered, at berth.',
+      },
       {
         type: 'prose',
         heading: 'What is handled',
@@ -128,6 +147,15 @@ export const sectors: Page[] = [
     lede:
       'Technical work across the field life — from the study that decides where to drill, to the chemicals that keep the flow going, to the plant that turns it into power.',
     blocks: [      {
+        type: 'media',
+        caption: 'An engineer in a hard hat beside coated pipe sections on a site.',
+        alt: 'An engineer in a white hard hat standing beside large coated pipe sections on a site.',
+        src: 'img/pipeline-inspection.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 40%',
+        ratio: '4/3',
+        placeholder: 'A site where the group’s energy work is delivered.',
+      },      {
         type: 'prose',
         heading: 'Two halves of the same operation',
         paragraphs: [
@@ -201,6 +229,15 @@ export const sectors: Page[] = [
     lede:
       'Capital, structure and the group’s own operating capability, brought to ventures in construction, infrastructure and technology.',
     blocks: [      {
+        type: 'media',
+        caption: 'Glass towers seen from street level, looking up.',
+        alt: 'Glass office towers photographed from street level, looking up at their facades.',
+        src: 'img/glass-towers.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 45%',
+        ratio: '4/3',
+        placeholder: 'A building the group has invested in.',
+      },      {
         type: 'prose',
         heading: 'The approach',
         paragraphs: [
@@ -342,7 +379,16 @@ export const sectors: Page[] = [
     h1: 'Investor relations',
     lede:
       'How the group is structured, what it invests in, and who to speak to about a position, a partnership or a project.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'Towers and a construction crane over a financial district.',
+        alt: 'Glass towers and a construction crane seen over a city financial district.',
+        src: 'img/financial-district.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 45%',
+        ratio: '16/9',
+        placeholder: 'The group’s own figures, presented where an investor can check them.',
+      },
       {
         type: 'prose',
         heading: 'The structure in one paragraph',
@@ -384,7 +430,16 @@ export const sectors: Page[] = [
     h1: 'Two offices, one route in.',
     lede:
       'Tell us which company the enquiry belongs to, or send it to the group and it will be routed.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'A reception desk in an empty, light office entrance.',
+        alt: 'An empty office reception with a wooden desk and glass partitions.',
+        src: 'img/office-reception.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 55%',
+        ratio: '3/2',
+        placeholder: 'The group’s reception, once the address is published.',
+      },
       {
         type: 'cards',
         heading: 'Offices',

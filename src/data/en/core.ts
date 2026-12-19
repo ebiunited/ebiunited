@@ -112,7 +112,16 @@ export const core: Page[] = [
     h1: 'A group brand over two licensed companies.',
     lede:
       'EBI UNITED is the group brand for two licensed companies, with technology and communications delivered as a shared capability across both.',
-    blocks: [      {
+    blocks: [            {
+        type: 'media',
+        caption: 'A team around a boardroom table, city windows behind them.',
+        alt: 'Five colleagues at a boardroom table with a city view behind them.',
+        src: 'img/boardroom-meeting.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 28%',
+        ratio: '16/9',
+      },
+      {
         type: 'prose',
         heading: 'How the group is built',
         paragraphs: [
@@ -183,6 +192,7 @@ export const core: Page[] = [
   },
   {
     slug: 'transport-logistics',
+    theme: 'egypt',
     title: 'EBI Transport & Logistics — Egypt',
     description:
       'EBI Transport & Logistics, Cairo: ship chartering for individual projects, transport and shipping contracts for oil and gas, and logistics services across Egypt.',
@@ -192,9 +202,9 @@ export const core: Page[] = [
       'Transport and logistics from Cairo, with ship chartering built around individual projects and long experience in shipping contracts for the oil and gas industry.',
     blocks: [      {
         type: 'media',
-        caption: 'Container stacks under gantry cranes, a vessel alongside.',
+        caption: 'A container ship alongside, cranes ranged along the quay.',
         alt: 'Container stacks under gantry cranes with a container vessel alongside.',
-        src: 'img/transport-terminal.webp',
+        src: 'img/container-ship-berth.webp',
         provenance: 'Stock photograph, shown until a chartered vessel is shot.',
         focal: '50% 60%',
         placeholder:
@@ -255,6 +265,7 @@ export const core: Page[] = [
   },
   {
     slug: 'smart-investments',
+    theme: 'uae',
     title: 'EBI Smart Investments — Dubai',
     description:
       'EBI Smart Investments, Dubai: holding and investment activity across construction, infrastructure and technology. Licence 944507.',
@@ -264,9 +275,9 @@ export const core: Page[] = [
       'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',
     blocks: [      {
         type: 'media',
-        caption: 'A city skyline at night, towers lit and traffic running along the water.',
-        alt: 'A city skyline at night with lit towers and traffic trails along the waterfront.',
-        src: 'img/investments-skyline.webp',
+        caption: 'Glass towers and a construction crane over a financial district.',
+        alt: 'Glass towers and a construction crane seen over a city financial district.',
+        src: 'img/financial-district.webp',
         provenance: 'Stock photograph, shown until one of the group’s projects is shot.',
         focal: '50% 60%',
         placeholder:
@@ -333,7 +344,16 @@ export const core: Page[] = [
     h1: 'Technology and communications',
     lede:
       'Platforms, applications and systems built for operators. This is the group’s digital capability, not a separate company.',
-    blocks: [      {
+    blocks: [            {
+        type: 'media',
+        caption: 'An operator with a headset at a desk of screens.',
+        alt: 'A person wearing a headset working at a control desk lit by monitors.',
+        src: 'img/control-room.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '45% 55%',
+        ratio: '16/9',
+      },
+      {
         type: 'prose',
         heading: 'Built to run operations, not to demo',
         paragraphs: [

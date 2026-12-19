@@ -109,7 +109,16 @@ export const core: Page[] = [
     h1: 'علامة جامعة تعلو شركتين مرخّصتين.',
     lede:
       'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، والتقنية والاتصالات قدرة مشتركة بينهما.',
-    blocks: [      {
+    blocks: [            {
+        type: 'media',
+        caption: 'فريق حول طاولة اجتماع، ونوافذ المدينة خلفهم.',
+        alt: 'خمسة زملاء حول طاولة اجتماع تظهر خلفهم نوافذ المدينة.',
+        src: 'img/boardroom-meeting.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 28%',
+        ratio: '16/9',
+      },
+      {
         type: 'prose',
         heading: 'كيف بُنيت المجموعة',
         paragraphs: [
@@ -180,6 +189,7 @@ export const core: Page[] = [
   },
   {
     slug: 'transport-logistics',
+    theme: 'egypt',
     title: 'إي بي آي للنقل والخدمات اللوجستية — مصر',
     description:
       'إي بي آي للنقل والخدمات اللوجستية، القاهرة: استئجار سفن لكل مشروع، وعقود نقل وشحن للنفط والغاز، وخدمات لوجستية في مصر.',
@@ -189,9 +199,9 @@ export const core: Page[] = [
       'نقل ولوجستيات من القاهرة، مع استئجار سفن يُبنى على كل مشروع على حدة، وخبرة ممتدة في عقود الشحن لقطاع النفط والغاز.',
     blocks: [      {
         type: 'media',
-        caption: 'حاويات مكوّمة تحت أوناش جسر وسفينة على الرصيف.',
+        caption: 'سفينة حاويات على الرصيف، والرافعات مصطفّة على الحوض.',
         alt: 'حاويات مكوّمة تحت أوناش جسر وسفينة حاويات على الرصيف.',
-        src: 'img/transport-terminal.webp',
+        src: 'img/container-ship-berth.webp',
         provenance: 'صورة جاهزة تُعرض حتى تتوفر صورة سفينة مستأجرة.',
         focal: '50% 60%',
         placeholder:
@@ -252,6 +262,7 @@ export const core: Page[] = [
   },
   {
     slug: 'smart-investments',
+    theme: 'uae',
     title: 'إي بي آي سمارت للاستثمار — دبي',
     description:
       'إي بي آي سمارت للاستثمار، دبي: أنشطة قابضة واستثمارية في المقاولات والبنية التحتية والتقنية. رخصة 944507.',
@@ -260,9 +271,9 @@ export const core: Page[] = [
     lede: 'أنشطة قابضة واستثمارية من دبي، في المقاولات والبنية التحتية والتقنية، إلى جانب الشركات التشغيلية للمجموعة.',
     blocks: [      {
         type: 'media',
-        caption: 'أفق مدينة ليلًا، أبراجها مضاءة والحركة تجري على الواجهة المائية.',
-        alt: 'أفق مدينة في الليل بأبراج مضاءة ومسارات حركة على الواجهة المائية.',
-        src: 'img/investments-skyline.webp',
+        caption: 'أبراج زجاجية ورافعة إنشاء فوق حيّ مالي.',
+        alt: 'أبراج زجاجية ورافعة إنشاء تظهر فوق حيّ مالي في المدينة.',
+        src: 'img/financial-district.webp',
         provenance: 'صورة جاهزة تُعرض حتى تتوفر صورة أحد مشروعات المجموعة.',
         focal: '50% 60%',
         placeholder:
@@ -328,7 +339,16 @@ export const core: Page[] = [
     eyebrow: 'قدرة مشتركة',
     h1: 'التقنية والاتصالات',
     lede: 'منصات وتطبيقات وأنظمة تُبنى للمشغّلين. وهذه قدرة رقمية للمجموعة، لا شركة منفصلة.',
-    blocks: [      {
+    blocks: [            {
+        type: 'media',
+        caption: 'مشغّلة بسمّاعة رأس أمام مكتب من الشاشات.',
+        alt: 'شخص يضع سمّاعة رأس ويعمل أمام مكتب تحكم تضيئه الشاشات.',
+        src: 'img/control-room.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '45% 55%',
+        ratio: '16/9',
+      },
+      {
         type: 'prose',
         heading: 'تُبنى لتشغيل العمليات، لا للعرض',
         paragraphs: [

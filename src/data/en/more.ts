@@ -51,7 +51,16 @@ export const more: Page[] = [
     h1: 'Work where the cargo actually moves.',
     lede:
       'The group hires in Egypt and the UAE, across shipping and logistics, energy services, technology and finance. Openings are posted here as they open.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'Colleagues talking around a table in a glass-walled office.',
+        alt: 'A group of people talking around a table in a glass-walled office.',
+        src: 'img/office-team-meeting.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '82% 50%',
+        ratio: '3/2',
+        placeholder: 'People at work in one of the group’s offices.',
+      },
       {
         type: 'notice',
         tone: 'pending',
@@ -93,7 +102,16 @@ export const more: Page[] = [
     h1: 'The record, as it is being assembled.',
     lede:
       'Every row on this page is a place a real engagement will sit: the client, the sector, the country, the year and what the group did. Until a client agrees to be named, the row says so rather than inventing one.',
-    blocks: [
+    blocks: [      {
+        type: 'media',
+        caption: 'Workers and a forklift between loaded racks in a warehouse.',
+        alt: 'Warehouse workers and a forklift moving pallets between loaded racks.',
+        src: 'img/warehouse-team.webp',
+        provenance: 'Stock photograph, shown until the group’s own photograph is shot.',
+        focal: '50% 50%',
+        ratio: '3/2',
+        placeholder: 'A client’s cargo moving through a warehouse the group runs.',
+      },
       {
         type: 'prose',
         heading: 'What the record will hold',

@@ -258,7 +258,9 @@ const MARKS = [0, 1, 2, 3, 4, 5];
   .sector--type-only .sector-inner { grid-template-columns: clamp(3rem, 6vw, 6rem) minmax(0, 1fr); }
   .sector--type-only .sector-body h3 { font-size: clamp(1.75rem, 5.2vw, 4.25rem); }
   .sector--offset .sector-inner { grid-template-columns: clamp(3rem, 6vw, 6rem) minmax(0, 1fr); }
-  .sector--offset .sector-body { margin-inline-start: clamp(0rem, 18vw, 22rem); }
+  .sector--offset .sector-body { grid-column: 2; grid-row: 1; margin-inline-start: clamp(0rem, 18vw, 22rem); }
+  .sector--offset .sector-frame { grid-column: 2; grid-row: 2; margin-block-start: clamp(1.5rem, 3vw, 2.5rem); }
+  .sector--offset .sector-frame :global(.frame-plate) { max-block-size: 24rem; }
   .sector--wide .sector-inner { grid-template-columns: clamp(3rem, 6vw, 6rem) minmax(0, 1fr); }
   .sector--wide .sector-frame { grid-column: 2; margin-block-start: clamp(1.5rem, 3vw, 2.5rem); }
   .sector--wide .sector-frame :global(.frame-plate) { max-block-size: 18rem; }

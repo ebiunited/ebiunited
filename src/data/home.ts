@@ -83,6 +83,7 @@ export const home = {
         frame: {
           ratio: '21/9',
           note: 'A site under construction, mid-build, with the group’s work visible in it.',
+        focal: '50% 55%',
           alt: 'Reserved for a photograph of a project under construction',
         },
       },

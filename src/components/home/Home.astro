@@ -32,7 +32,7 @@ const ar = locale === 'ar';
       </dl>
     </div>
     <div class="wrap wrap--wide hero-frame">
-      <ImageFrame ratio={c.heroFrame.ratio} note={c.heroFrame.note} alt={c.heroFrame.alt} cut="both" />
+      <ImageFrame ratio={c.heroFrame.ratio} note={c.heroFrame.note} alt={c.heroFrame.alt} cut="both" focal="50% 55%" />
     </div>
   </section>
 
@@ -46,7 +46,7 @@ const ar = locale === 'ar';
         <a class="text-link" href={href('/group', locale)}>{ar ? 'المجموعة' : 'The group'}<span aria-hidden="true">→</span></a>
       </div>
       <div class="about-frame">
-        <ImageFrame ratio={c.about.frame.ratio} note={c.about.frame.note} alt={c.about.frame.alt} cut="start" />
+        <ImageFrame ratio={c.about.frame.ratio} note={c.about.frame.note} alt={c.about.frame.alt} cut="start" focal="50% 35%" />
       </div>
     </div>
   </section>
@@ -70,7 +70,7 @@ const ar = locale === 'ar';
             </div>
             {s.frame && (
               <div class="sector-frame">
-                <ImageFrame ratio={s.frame.ratio} note={s.frame.note} alt={s.frame.alt} cut="end" />
+                <ImageFrame ratio={s.frame.ratio} note={s.frame.note} alt={s.frame.alt} cut="end" focal={s.frame.focal ?? '50% 50%'} />
               </div>
             )}
           </div>
@@ -106,7 +106,7 @@ const ar = locale === 'ar';
         <a class="btn btn--solid" href={href(c.platform.href, locale)}>{c.platform.cta}</a>
       </div>
       <div class="platform-frame">
-        <ImageFrame ratio={c.platform.frame.ratio} note={c.platform.frame.note} alt={c.platform.frame.alt} cut="end" />
+        <ImageFrame ratio={c.platform.frame.ratio} note={c.platform.frame.note} alt={c.platform.frame.alt} cut="end" focal="50% 35%" />
       </div>
     </div>
   </section>
@@ -186,6 +186,7 @@ const ar = locale === 'ar';
   .facts dd { margin: 0.45rem 0 0; font-family: var(--font-display); font-size: clamp(0.95rem, 1.5vw, 1.25rem); color: var(--ink-inverse); font-variant-numeric: tabular-nums; }
   html[lang='ar'] .facts dd { font-family: var(--font-arabic); }
   .hero-frame { margin-block-start: clamp(2rem, 5vw, 3.5rem); }
+  .hero-frame :global(figure.frame .frame-caption), .platform-frame :global(figure.frame .frame-caption) { color: var(--ink-inverse-muted); }
   .hero-frame :global(.frame-plate) { max-block-size: 26rem; }
 
   .about { padding-block: clamp(3.5rem, 8vw, 7rem); }
@@ -290,7 +291,8 @@ const ar = locale === 'ar';
     .platform-frame { justify-self: start; }
     .sector--media-start .sector-inner,
     .sector--media-end .sector-inner { grid-template-columns: clamp(2.5rem, 8vw, 4rem) minmax(0, 1fr); }
-    .sector--media-start .sector-frame, .sector--media-end .sector-frame { grid-column: 2; order: 0; margin-block-start: 1.5rem; }
+    .sector--media-start .sector-frame, .sector--media-end .sector-frame { grid-column: 2; grid-row: auto; order: 0; margin-block-start: 1.5rem; inline-size: 100%; }
+    .sector--media-start .sector-body, .sector--media-end .sector-body { grid-column: 2; grid-row: auto; }
     .sector--offset .sector-body { margin-inline-start: 0; }
     .facts { grid-template-columns: 1fr 1fr; gap: 1rem 0; }
   }

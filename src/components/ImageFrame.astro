@@ -7,18 +7,28 @@ interface Props {
   alt: string;
   cut?: 'start' | 'end' | 'both' | 'none';
   label?: string;
+  /** The photograph itself. When absent the slot stays a reserved frame. */
+  src?: string;
+  /** object-position for the crop, e.g. '50% 55%'. */
+  focal?: string;
 }
-const { ratio, note, alt, cut = 'end', label = 'Reserved' } = Astro.props;
+const { ratio, note, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%' } = Astro.props;
 const [w, h] = ratio.split('/').map(Number);
 ---
 
-<figure class:list={['frame', `frame--${cut}`]} style={`--ar:${w} / ${h}`}>
-  <div class="frame-plate" role="img" aria-label={alt}>
-    <span class="frame-diagonal" aria-hidden="true"></span>
-    <span class="frame-watermark" aria-hidden="true"><Mark title="" /></span>
-    <span class="frame-label">{label}</span>
-    <p class="frame-note">{note}</p>
+<figure class:list={['frame', `frame--${cut}`]} style={`--ar:${w} / ${h}; --focal:${focal}`}>
+  <div class:list={['frame-plate', src && 'frame-plate--filled']} role={src ? undefined : 'img'} aria-label={src ? undefined : alt}>
+    {src ? (
+      <img class="frame-img" src={src} alt={alt} loading="lazy" decoding="async" />
+    ) : (
+      <>
+        <span class="frame-diagonal" aria-hidden="true"></span>
+        <span class="frame-watermark" aria-hidden="true"><Mark title="" /></span>
+        <span class="frame-label">{label}</span>
+      </>
+    )}
   </div>
+  <figcaption class="frame-caption">{note}</figcaption>
 </figure>
 
 <style>
@@ -89,10 +99,21 @@ const [w, h] = ratio.split('/').map(Number);
     color: var(--accent-text);
   }
   html[lang='ar'] .frame-label { letter-spacing: 0; font-size: 0.8125rem; }
-  .frame-note {
-    margin: 0;
+  .frame-plate--filled { padding: 0; border: 0; background: none; }
+  .frame-img {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    object-position: var(--focal, 50% 50%);
+    display: block;
+  }
+  .frame-caption {
+    margin-block-start: 0.75rem;
     font-size: 0.8125rem;
     line-height: 1.5;
+    color: var(--ink-muted);
     max-inline-size: 52ch;
   }
 </style>

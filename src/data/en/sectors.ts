@@ -3,7 +3,7 @@ import type { Page } from '../types';
 export const sectors: Page[] = [
   {
     slug: 'sectors',
-    title: 'Sectors — transportation and logistics, energy, technology, investment',
+    title: 'Sectors — logistics, energy, technology, investment',
     description:
       'The four areas EBI UNITED works in: transportation and logistics, energy, technology and communications, and project investment.',
     eyebrow: 'Sectors',
@@ -141,7 +141,7 @@ export const sectors: Page[] = [
     slug: 'sectors/energy',
     title: 'Energy — oil, gas and power services',
     description:
-      'Energy services from EBI UNITED: field development and reservoir studies, improved and enhanced oil recovery, equipment supply, EPCC and maintenance, oilfield chemicals, power generation and digital automation.',
+      'Energy services from EBI UNITED: field development, enhanced oil recovery, equipment supply, EPCC and maintenance, oilfield chemicals and power generation.',
     eyebrow: 'Sector',
     h1: 'Energy: oil, gas and power.',
     lede:

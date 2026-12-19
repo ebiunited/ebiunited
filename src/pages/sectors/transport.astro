@@ -1,5 +1,8 @@
 ---
-import { href } from '../../lib/url';
+import { absolute, absoluteAsset, href } from '../../lib/url';
+const en = absolute('sectors/transportation', 'en');
+const ar = absolute('sectors/transportation', 'ar');
+const og = absoluteAsset('og/en-home.jpg');
 const target = href('sectors/transportation');
 ---
 <!doctype html>
@@ -9,6 +12,20 @@ const target = href('sectors/transportation');
     <title>Transport and logistics has moved</title>
     <link rel="canonical" href={target} />
     <meta name="robots" content="noindex" />
+    <meta name="description" content="This page has moved to transportation and logistics." />
+    <meta property="og:title" content="Transport and logistics has moved" />
+    <meta property="og:description" content="This page has moved to transportation and logistics." />
+    <link rel="alternate" hreflang="en" href={en} />
+    <link rel="alternate" hreflang="ar" href={ar} />
+    <link rel="alternate" hreflang="x-default" href={en} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Transport and logistics has moved" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={og} />
+    <meta name="twitter:image:alt" content="Transport and logistics has moved" />
     <meta http-equiv="refresh" content={`0; url=${target}`} />
   </head>
   <body>

@@ -21,6 +21,12 @@ export function absolute(path: string, locale: Locale = 'en'): string {
   return site + href(path, locale);
 }
 
+/** Full URL for a file (sitemap, feed, image): no trailing slash. */
+export function absoluteFile(path: string): string {
+  const site = import.meta.env.SITE.replace(/\/$/, '');
+  return site + asset(path);
+}
+
 export function otherLocale(locale: Locale): Locale {
   return locale === 'ar' ? 'en' : 'ar';
 }

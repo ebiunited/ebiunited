@@ -3,6 +3,8 @@ import { slugs } from '../data/index';
 import { absolute } from '../lib/url';
 
 export const GET: APIRoute = () => {
+  // Build date: every page is regenerated together, so this is honest.
+  const lastmod = new Date().toISOString().slice(0, 10);
   const urls = slugs
     .map((slug) => {
       const en = absolute(slug, 'en');
@@ -16,8 +18,9 @@ export const GET: APIRoute = () => {
         .map(
           (loc, i) => `  <url>
     <loc>${loc}</loc>
+    <lastmod>${lastmod}</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>${i === 0 ? '1.0' : '0.9'}</priority>
+    <priority>${i === 0 ? '1.0' : '0.8'}</priority>
 ${alternates}
   </url>`,
         )

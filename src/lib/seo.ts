@@ -1,5 +1,5 @@
 import type { Locale, Page } from '../data/types';
-import { absolute, asset, href } from './url';
+import { absolute, absoluteAsset, asset, href } from './url';
 import { legalName, site } from '../data/site';
 
 const ORG_ID = (locale: Locale) => absolute('/', locale) + '#organization';
@@ -12,7 +12,13 @@ export function organizationSchema(locale: Locale) {
     name: site.groupName[locale],
     legalName: legalName(locale),
     url: absolute('/', locale),
-    logo: asset('brand/ebi-mark-navy.svg'),
+    logo: {
+      '@type': 'ImageObject',
+      url: absoluteAsset('brand/ebi-mark-navy.svg'),
+      width: 512,
+      height: 512,
+    },
+    image: absoluteAsset('brand/icon-512.png'),
     foundingDate: String(site.foundedYear),
     description:
       locale === 'ar'
@@ -43,7 +49,12 @@ export function breadcrumbSchema(page: Page, locale: Locale) {
   if (page.slug) {
     items.push({ '@type': 'ListItem', position: 2, name: page.h1, item: absolute(page.slug, locale) });
   }
-  return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items };
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': absolute(page.slug, locale) + '#breadcrumb',
+    itemListElement: items,
+  };
 }
 
 export function alternates(page: Page) {
@@ -55,3 +66,99 @@ export function alternates(page: Page) {
 }
 
 export { href };
+
+/* ---------------------------------------------------------------- *
+ * Site-level graph
+ *
+ * Every page carries the same three nodes — WebSite, Organization and
+ * the page itself — linked by @id so a crawler reads one graph, not
+ * three unrelated fragments. Origin comes from the build config only.
+ * ---------------------------------------------------------------- */
+
+const SITE_ID = (locale: Locale) => absolute('/', locale) + '#website';
+
+export function websiteSchema(locale: Locale) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': SITE_ID(locale),
+    url: absolute('/', locale),
+    name: site.groupName[locale],
+    alternateName: site.groupNameLong[locale],
+    inLanguage: locale,
+    publisher: { '@id': ORG_ID(locale) },
+  };
+}
+
+/** Schema.org page type, by where the page sits in the site. */
+function pageType(slug: string): string {
+  if (slug === 'contact') return 'ContactPage';
+  if (slug === 'group') return 'AboutPage';
+  if (slug === 'sectors' || slug.startsWith('sectors/')) return 'CollectionPage';
+  if (slug.startsWith('legal/')) return 'WebPage';
+  if (slug === 'transport-logistics' || slug === 'smart-investments') return 'AboutPage';
+  return 'WebPage';
+}
+
+export function webPageSchema(page: Page, locale: Locale, image: string) {
+  const url = absolute(page.slug, locale);
+  return {
+    '@context': 'https://schema.org',
+    '@type': pageType(page.slug),
+    '@id': url + '#webpage',
+    url,
+    name: page.title,
+    headline: page.h1,
+    description: page.description,
+    inLanguage: locale,
+    isPartOf: { '@id': SITE_ID(locale) },
+    about: { '@id': ORG_ID(locale) },
+    primaryImageOfPage: { '@type': 'ImageObject', url: image, width: 1200, height: 630 },
+    ...(page.slug ? { breadcrumb: { '@id': url + '#breadcrumb' } } : {}),
+    ...(page.noindex ? { isAccessibleForFree: true } : {}),
+  };
+}
+
+/**
+ * The operating company behind a company page, as a node of the graph.
+ * Facts come from the page's own record — nothing is added here.
+ */
+export function companySchema(
+  page: Page,
+  locale: Locale,
+  facts: { legalName?: string; city: string; country: string; countryCode: string; identifier?: string },
+) {
+  const url = absolute(page.slug, locale);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': url + '#organization',
+    name: page.h1,
+    ...(facts.legalName ? { legalName: facts.legalName } : {}),
+    url,
+    parentOrganization: { '@id': ORG_ID(locale) },
+    ...(facts.identifier
+      ? {
+          identifier: {
+            '@type': 'PropertyValue',
+            name: locale === 'ar' ? 'رقم الرخصة' : 'Licence number',
+            value: facts.identifier,
+          },
+        }
+      : {}),
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: facts.city,
+      addressCountry: facts.countryCode,
+    },
+    areaServed: [{ '@type': 'Country', name: facts.country }],
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'business enquiries',
+        email: 'info@ebicompany.com',
+        availableLanguage: ['en', 'ar'],
+      },
+    ],
+  };
+}

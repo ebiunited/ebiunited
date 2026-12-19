@@ -73,3 +73,58 @@ off as the group's own operation.
   1.55, no letter-spacing. Layout uses logical properties so RTL mirrors.
 - Motion: short fades and small translations on scroll only, and
   `prefers-reduced-motion` turns all of it off.
+
+## Domain, canonical URLs and search
+
+The origin lives in exactly one place: the environment read by
+`astro.config.mjs`.
+
+| Variable | Default | Meaning |
+| --- | --- | --- |
+| `SITE_URL` | `https://tariq-assistant.github.io` | Scheme and host, no trailing slash, no path |
+| `BASE_PATH` | `/ebi-united` | Path the site is served from; `/` for a domain root |
+
+Everything absolute — canonical, `hreflang`, Open Graph, Twitter, JSON-LD,
+`sitemap.xml`, `robots.txt` — is derived from those two at build time by
+`src/lib/url.ts`. Nothing is written into the content or hard-coded in a
+component. Moving to `ebiunited.com` is therefore one edit in the deploy
+workflow:
+
+```yaml
+env:
+  SITE_URL: https://ebiunited.com
+  BASE_PATH: /
+```
+
+then a rebuild. No page, file or tag needs touching.
+
+### What ships for search engines and link previews
+
+- Per page: `<title>`, meta description, canonical, `hreflang` en / ar /
+  x-default, `robots` (`index, follow, max-image-preview:large`; `noindex,
+  follow` on the error page and the redirect stubs).
+- Open Graph and Twitter card on every page, with a per-page 1200×630 card,
+  its type, dimensions and alt text, plus `og:locale` and `og:see_also` to the
+  other language. This is what WhatsApp, Telegram, iMessage, Slack, LinkedIn,
+  Facebook, X and Discord read.
+- One JSON-LD graph per page: `WebSite`, `Organization` (logo, contact),
+  the page itself (`WebPage` / `AboutPage` / `CollectionPage` / `ContactPage`),
+  `BreadcrumbList`, and on the two company pages a second `Organization`
+  node for the operating company, linked to the group by `parentOrganization`.
+- `sitemap.xml` with both languages, `xhtml:link` alternates and `lastmod`;
+  `robots.txt` pointing at it; `site.webmanifest` with maskable icons.
+- `favicon.ico`, SVG mark, 180px Apple touch icon.
+
+### Preview cards
+
+`gen-og.mjs` renders one card per page per language from the built HTML into
+`public/og/`, at 1200×630 JPEG. It reads the title, eyebrow and `h1` from
+`dist/`, so a copy change reaches the card on the next run:
+
+```bash
+npm run build && node gen-og.mjs && npm run build
+```
+
+The layout checks for the file at build time and falls back to the site card
+with a console warning if a page has none, so a new page cannot ship a broken
+preview.

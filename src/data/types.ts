@@ -83,6 +83,8 @@ export interface MediaBlock {
   src?: string;
   focal?: string;
   fit?: 'cover' | 'contain';
+  /** Recorded fact about the image (stock, supplied mockup) kept out of the reader's view. */
+  provenance?: string;
   ratio?: '16/9' | '4/3' | '1/1' | '3/2';
   side?: 'start' | 'end';
 }

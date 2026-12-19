@@ -197,9 +197,10 @@ export const core: Page[] = [
       'Transport and logistics from Cairo, with ship chartering built around individual projects and long experience in shipping contracts for the oil and gas industry.',
     blocks: [      {
         type: 'media',
-        caption: 'Container stacks under gantry cranes, a vessel alongside. Stock photograph, shown until the Cairo operation is shot.',
-        alt: 'Container stacks under gantry cranes with a container vessel alongside. Stock photograph.',
+        caption: 'Container stacks under gantry cranes, a vessel alongside.',
+        alt: 'Container stacks under gantry cranes with a container vessel alongside.',
         src: 'img/transport-terminal.webp',
+        provenance: 'Stock photograph, shown until a chartered vessel is shot.',
         focal: '50% 60%',
         placeholder:
           'A vessel alongside at Alexandria with cargo handling in frame, or the yard at the Cairo office with trucks loading — daylight, wide, the group’s own equipment.',
@@ -268,9 +269,10 @@ export const core: Page[] = [
       'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',
     blocks: [      {
         type: 'media',
-        caption: 'Hands holding a phone beneath a world map. Stock photograph, shown until one of the group’s projects is shot.',
-        alt: 'Hands holding a phone beneath a glowing world map. Stock photograph.',
-        src: 'img/investments-globe.webp',
+        caption: 'A city skyline at night, towers lit and traffic running along the water.',
+        alt: 'A city skyline at night with lit towers and traffic trails along the waterfront.',
+        src: 'img/investments-skyline.webp',
+        provenance: 'Stock photograph, shown until one of the group’s projects is shot.',
         focal: '50% 60%',
         placeholder:
           'A site under construction in Dubai with the group’s work visible in frame, or the office with the project record open on the table — daylight, wide, no stock imagery.',

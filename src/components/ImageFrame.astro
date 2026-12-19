@@ -14,12 +14,14 @@ interface Props {
   focal?: string;
   /** How the photograph fills its box: 'cover' crops it, 'contain' shows it whole. */
   fit?: 'cover' | 'contain';
+  /** Where the image came from, for the tracker. Written as a data attribute, never shown. */
+  provenance?: string;
 }
-const { ratio, note, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%', fit = 'cover' } = Astro.props;
+const { ratio, note, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%', fit = 'cover', provenance } = Astro.props;
 const [w, h] = ratio.split('/').map(Number);
 ---
 
-<figure class:list={['frame', `frame--${cut}`]} style={`--ar:${w} / ${h}; --focal:${focal}; --fit:${fit}`}>
+<figure class:list={['frame', `frame--${cut}`]} data-provenance={provenance} style={`--ar:${w} / ${h}; --focal:${focal}; --fit:${fit}`}>
   <div class:list={['frame-plate', src && 'frame-plate--filled']} role={src ? undefined : 'img'} aria-label={src ? undefined : alt}>
     {src ? (
       <img class="frame-img" src={asset(src)} alt={alt} loading="lazy" decoding="async" />

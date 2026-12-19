@@ -3,16 +3,15 @@ import type { Locale } from './types';
 /** The home page: complete content, composed section by section. */
 export const home = {
   en: {
-    eyebrow: 'Egypt · United Arab Emirates',
+    eyebrow: 'United for Growth',
     h1: ['One group.', 'Four sectors.', 'United for Growth.'],
     lede:
-      'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE, that move goods, build projects and invest under one accountable standard.',
+      'EBI UNITED is the group brand for two licensed companies that move goods, build projects and invest under one accountable standard.',
     cta: 'Start a conversation',
     cta2: 'See the evidence',
     facts: [
       { k: 'Founded', v: '2020' },
       { k: 'Operating companies', v: 'Two' },
-      { k: 'Countries', v: 'Egypt · UAE' },
       { k: 'Group brand', v: 'EBI UNITED' },
     ],
     heroFrame: {
@@ -25,11 +24,11 @@ export const home = {
     },
     about: {
       label: 'The group',
-      h2: 'A group of two licensed companies, working from Egypt and the UAE.',
+      h2: 'A group of two licensed companies, held to one standard.',
       p1:
-        'Easy Business Interactions has worked since 2020 across business services and solutions: intelligent platforms and applications, marine services, and strategic project investment.',
+        'EBI UNITED has worked since 2020 across business services and solutions: intelligent platforms and applications, marine services, and strategic project investment.',
       p2:
-        'Two licensed companies do the work, one in Egypt and one in the United Arab Emirates. Shipping and transport run from Egypt: goods moved, vessels chartered, shipping contracts handled for the oil and gas industry. Investment runs from the UAE: holding positions in construction, infrastructure and technology. Technology and communications are shared across both rather than held in a company of their own.',
+        'Two licensed companies do the work. Transportation and logistics moves goods, charters vessels and handles shipping contracts for the oil and gas industry. Smart investment holds positions in construction, infrastructure and technology. Technology and communications are shared across both rather than held in a company of their own.',
       frame: {
         ratio: '3/4',
         note: 'Two men in blue shirts shaking hands at a window, a yacht on the water behind them.',
@@ -196,16 +195,15 @@ export const home = {
     },
   },
   ar: {
-    eyebrow: 'مصر · الإمارات العربية المتحدة',
+    eyebrow: 'متّحدون للنمو',
     h1: ['مجموعة واحدة.', 'أربعة قطاعات.', 'متحدون من أجل النمو.'],
     lede:
-      'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في مصر وأخرى في الإمارات، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
+      'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
     cta: 'ابدأ حديثًا',
     cta2: 'الأدلة',
     facts: [
       { k: 'التأسيس', v: '2020' },
       { k: 'الشركات التشغيلية', v: 'شركتان' },
-      { k: 'البلدان', v: 'مصر · الإمارات' },
       { k: 'العلامة الجامعة', v: 'إي بي آي يونايتد' },
     ],
     heroFrame: {
@@ -218,11 +216,11 @@ export const home = {
     },
     about: {
       label: 'المجموعة',
-      h2: 'مجموعة من شركتين مرخّصتين، تعملان من مصر والإمارات.',
+      h2: 'مجموعة من شركتين مرخّصتين، بمعيار واحد.',
       p1:
-        'تعمل إيزي بزنس إنتراكشنز منذ 2020 في خدمات وحلول الأعمال: منصات وتطبيقات ذكية، وخدمات بحرية، واستثمار مشروعات استراتيجية.',
+        'تعمل إي بي آي يونايتد منذ 2020 في خدمات وحلول الأعمال: منصات وتطبيقات ذكية، وخدمات بحرية، واستثمار مشروعات استراتيجية.',
       p2:
-        'والعمل تنفّذه شركتان مرخّصتان، واحدة في مصر وأخرى في الإمارات العربية المتحدة. الشحن والنقل من مصر: بضائع تُنقل، وسفن تُستأجر، وعقود شحن تُدار لقطاع النفط والغاز. والاستثمار من الإمارات: مراكز قابضة في المقاولات والبنية التحتية والتقنية. أما التقنية والاتصالات فمشتركة بين الشركتين لا شركة قائمة بذاتها.',
+        'والعمل تنفّذه شركتان مرخّصتان. النقل والخدمات اللوجستية ينقل البضائع ويستأجر السفن ويدير عقود الشحن لقطاع النفط والغاز. والاستثمار الذكي يحمل مراكز قابضة في المقاولات والبنية التحتية والتقنية. أما التقنية والاتصالات فمشتركة بين الشركتين لا شركة قائمة بذاتها.',
       frame: {
         ratio: '3/4',
         note: 'رجلان بقميصين أزرقين يتصافحان عند نافذة، ويخت في الماء خلفهما.',

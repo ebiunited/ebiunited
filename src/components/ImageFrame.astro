@@ -104,10 +104,16 @@ const [w, h] = ratio.split('/').map(Number);
     color: var(--accent-text);
   }
   html[lang='ar'] .frame-label { letter-spacing: 0; font-size: 0.8125rem; }
-  .frame-plate--filled { padding: 0; border: 0; background: none; }
-  .frame-img {
-    position: absolute;
-    inset: 0;
+  .frame-plate--filled {
+    padding: clamp(0.4rem, 1vw, 0.7rem);
+    border: 1px solid var(--line);
+    background: var(--surface-alt);
+    justify-content: stretch;
+  }
+  .frame-plate--filled .frame-img {
+    position: static;
+    flex: 1 1 auto;
+    min-block-size: 0;
     inline-size: 100%;
     block-size: 100%;
     object-fit: var(--fit, cover);

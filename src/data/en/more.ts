@@ -46,7 +46,7 @@ export const more: Page[] = [
     slug: 'careers',
     title: 'Careers at EBI UNITED',
     description:
-      'Working at EBI UNITED: the two operating companies in Egypt and the UAE, what they hire for, and how to send an application when nothing is advertised.',
+      'Working at EBI UNITED: the two operating companies, what they hire for, and how to send an application when nothing is advertised.',
     eyebrow: 'Careers',
     h1: 'Work where the cargo actually moves.',
     lede:

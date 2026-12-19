@@ -5,8 +5,8 @@ export const core: Page[] = [
     slug: '',
     title: 'EBI UNITED — transport, energy and investment in Egypt and the UAE',
     description:
-      'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE: shipping and logistics, transport, energy, technology and investment.',
-    eyebrow: 'Egypt · United Arab Emirates',
+      'EBI UNITED is the group brand for two licensed companies: shipping and logistics, transport, energy, technology and investment.',
+    eyebrow: 'United for Growth',
     h1: 'One group. Four sectors. United for Growth.',
     lede:
       'Shipping, logistics, transportation, energy, technology and financial services, delivered under one accountable standard across Egypt and the UAE.',
@@ -52,7 +52,7 @@ export const core: Page[] = [
         type: 'entities',
         heading: 'Companies',
         intro:
-          'EBI UNITED is the group brand. The work is done by two licensed companies, one in each country.',
+          'EBI UNITED is the group brand. The work is done by two licensed companies, each carrying its own field.',
         items: [
           {
             name: 'EBI Transport & Logistics',
@@ -86,7 +86,6 @@ export const core: Page[] = [
         items: [
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
           { label: 'Operating companies', value: 'Two' },
-          { label: 'Countries', value: 'Egypt · United Arab Emirates' },
           { label: 'Group brand', value: 'EBI UNITED' },
         ],
       },
@@ -108,11 +107,11 @@ export const core: Page[] = [
     slug: 'group',
     title: 'The group — structure, companies and governance',
     description:
-      'How EBI UNITED is organised: one group brand, two licensed operating companies in Egypt and the UAE, and technology delivered as a shared capability.',
+      'How EBI UNITED is organised: one group brand, two licensed operating companies, and technology delivered as a shared capability.',
     eyebrow: 'The group',
     h1: 'A group brand over two licensed companies.',
     lede:
-      'EBI UNITED is the group brand for two licensed companies, one in Egypt and one in the UAE, with technology and communications delivered as a shared capability across both.',
+      'EBI UNITED is the group brand for two licensed companies, with technology and communications delivered as a shared capability across both.',
     blocks: [      {
         type: 'prose',
         heading: 'How the group is built',
@@ -163,7 +162,7 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'In the group’s own words',
         paragraphs: [
-          'Easy Business Interactions works on business services and solutions: intelligent platforms, applications, marine services, and strategic project investment. Since its founding in 2020 the stated aim has been to answer the needs of contemporary markets with electronic solutions and smart systems, and to keep sustainable practice at the front of its operations.',
+          'The group describes itself as working on business services and solutions: intelligent platforms, applications, marine services, and strategic project investment. Since its founding in 2020 the stated aim has been to answer the needs of contemporary markets with electronic solutions and smart systems, and to keep sustainable practice at the front of its operations.',
           'That is the description the group gives of itself. It does not put numbers behind it: no headcount, no revenue, no fleet size, no client list. Those are listed as open items on the evidence page rather than estimated here.',
         ],
       },      {

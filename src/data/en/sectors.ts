@@ -344,7 +344,7 @@ export const sectors: Page[] = [
           { label: 'Document', value: 'Company profile, 2026', note: 'Nine pages.' },
           { label: 'Sections', value: 'About, mission and vision, services, Rehladone, contact' },
           { label: 'Contact route', value: '+971 55 724 3353', note: 'info@ebicompany.com' },
-          { label: 'Website', value: 'www.ebicompany.com' },
+          { label: 'Website', value: 'ebiunited.com' },
         ],
       },      {
         type: 'cta',

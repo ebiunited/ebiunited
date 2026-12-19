@@ -45,8 +45,8 @@ export const contact = {
     lines: { en: ['Dubai, United Arab Emirates'], ar: ['دبي، الإمارات العربية المتحدة'] },
     phone: '+971 55 724 3353',
     email: 'info@ebicompany.com',
-    website: 'www.ebicompany.com',
-    websiteUrl: 'https://www.ebicompany.com',
+    website: 'ebiunited.com',
+    websiteUrl: 'https://ebiunited.com',
   },
   egypt: {
     label: { en: 'Cairo office', ar: 'مكتب القاهرة' },

@@ -337,7 +337,7 @@ export const sectors: Page[] = [
           { label: 'المستند', value: 'الملف التعريفي للشركة، 2026', note: 'تسع صفحات.' },
           { label: 'الأقسام', value: 'التعريف، الرسالة والرؤية، الخدمات، رحلادون، التواصل' },
           { label: 'مسار التواصل', value: '+971 55 724 3353', note: 'info@ebicompany.com' },
-          { label: 'الموقع', value: 'www.ebicompany.com' },
+          { label: 'الموقع', value: 'ebiunited.com' },
         ],
       },      {
         type: 'cta',

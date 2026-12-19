@@ -39,6 +39,34 @@ export const home = {
         focal: '50% 40%',
       },
     },
+    responsible: {
+      label: 'Responsibility',
+      name: 'Ahmed Ali',
+      role: 'The person responsible',
+      line:
+        'A group is only as good as the person who answers for it. Ahmed Ali carries that answer: when a vessel is late, a site is waiting, or a number does not add up, the call reaches him and it is answered.',
+      portrait: {
+        ratio: '3/4',
+        label: 'Portrait to come',
+        alt: 'A portrait of Ahmed Ali, the person responsible for the group.',
+        provenance: 'Placeholder frame: awaiting a photograph of Ahmed Ali.',
+      },
+    },
+    clients: {
+      label: 'Clients',
+      h2: 'The record is being assembled.',
+      line:
+        'Who the group has worked for, in which sector and country. Names, years and scope are published as each client agrees to be named, so the columns are here before the entries are.',
+      link: 'Clients and work',
+      href: '/clients',
+      entries: [
+        { sector: 'Energy', country: 'Egypt' },
+        { sector: 'Transportation and logistics', country: 'Egypt' },
+        { sector: 'Energy', country: 'United Arab Emirates' },
+        { sector: 'Project investment', country: 'United Arab Emirates' },
+        { sector: 'Technology and communications', country: 'Egypt' },
+      ],
+    },
     sectorsLabel: 'The sectors',
     sectorsIntro: 'Four sectors and one platform. Each one says what is actually done, and where to go next.',
     sectors: [
@@ -199,6 +227,34 @@ export const home = {
         provenance: 'Stock photograph, shown until the group’s own portrait is shot.',
         focal: '50% 40%',
       },
+    },
+    responsible: {
+      label: 'المسؤولية',
+      name: 'أحمد علي',
+      role: 'الشخص المسؤول',
+      line:
+        'المجموعة بقدر من يجيب عنها. أحمد علي يحمل هذه الإجابة: حين تتأخر سفينة، أو ينتظر موقع، أو لا يستقيم رقم، يصل الاتصال إليه ويُجاب عنه.',
+      portrait: {
+        ratio: '3/4',
+        label: 'الصورة قريبًا',
+        alt: 'صورة أحمد علي، الشخص المسؤول عن المجموعة.',
+        provenance: 'إطار مؤقت: في انتظار صورة لأحمد علي.',
+      },
+    },
+    clients: {
+      label: 'العملاء',
+      h2: 'السجل قيد الإعداد.',
+      line:
+        'من عملت له المجموعة، وفي أي قطاع وبلد. تُنشر الأسماء والسنوات ونطاق العمل حين يوافق كل عميل على ذكر اسمه، فالأعمدة موجودة قبل أن تُملأ.',
+      link: 'العملاء والأعمال',
+      href: '/clients',
+      entries: [
+        { sector: 'الطاقة', country: 'مصر' },
+        { sector: 'النقل والخدمات اللوجستية', country: 'مصر' },
+        { sector: 'الطاقة', country: 'الإمارات العربية المتحدة' },
+        { sector: 'استثمار المشروعات', country: 'الإمارات العربية المتحدة' },
+        { sector: 'التقنية والاتصالات', country: 'مصر' },
+      ],
     },
     sectorsLabel: 'القطاعات',
     sectorsIntro: 'أربعة قطاعات ومنصة واحدة. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',

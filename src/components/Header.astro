@@ -71,15 +71,55 @@ const isCurrent = (h: string) => h === here;
   </div>
 </header>
 
+<script>
+  // The bar is part of the hero at the top of the page and lifts into a fixed
+  // surface once the page moves. Same end states with reduced motion; only the
+  // animation is dropped.
+  const header = document.querySelector('.site-header');
+  if (header) {
+    let stuck = false;
+    const apply = () => {
+      const next = window.scrollY > 6;
+      if (next !== stuck) {
+        stuck = next;
+        header.classList.toggle('is-stuck', stuck);
+      }
+    };
+    apply();
+    addEventListener('scroll', () => requestAnimationFrame(apply), { passive: true });
+    addEventListener('resize', apply, { passive: true });
+  }
+</script>
+
 <style>
   .site-header {
-    position: sticky;
+    position: fixed;
     inset-block-start: 0;
+    inset-inline: 0;
     z-index: 50;
-    background: color-mix(in srgb, var(--surface) 92%, transparent);
-    backdrop-filter: saturate(140%) blur(10px);
-    border-block-end: 1px solid var(--line);
+    --header-ink: var(--ink-inverse);
+    --header-line: var(--line-inverse);
+    color: var(--header-ink);
+    background: transparent;
+    backdrop-filter: saturate(100%) blur(0px);
+    border-block-end: 1px solid transparent;
+    box-shadow: 0 0 0 0 rgba(16, 28, 48, 0);
+    transition:
+      background 260ms var(--ease),
+      border-color 260ms var(--ease),
+      box-shadow 260ms var(--ease),
+      backdrop-filter 260ms var(--ease),
+      color 260ms var(--ease);
   }
+  .site-header.is-stuck {
+    --header-ink: var(--ink);
+    --header-line: var(--line);
+    background: var(--header-surface);
+    border-block-end-color: var(--line);
+    box-shadow: 0 1px 24px rgba(16, 28, 48, 0.07);
+    backdrop-filter: saturate(140%) blur(14px);
+  }
+  html.reduced-motion .site-header { transition: none; }
   .header-inner {
     display: flex;
     align-items: center;
@@ -91,17 +131,19 @@ const isCurrent = (h: string) => h === here;
     align-items: center;
     gap: 0.75rem;
     text-decoration: none;
-    color: var(--ink);
+    color: var(--header-ink);
     flex: none;
+    transition: color 260ms var(--ease);
   }
-  :global(.brand-mark) { inline-size: clamp(84px, 9vw, 104px); block-size: auto; color: var(--ink); }
+  :global(.brand-mark) { inline-size: clamp(84px, 9vw, 104px); block-size: auto; color: var(--header-ink); transition: color 260ms var(--ease); }
   .brand-lockup { display: flex; flex-direction: column; gap: 0.15em; }
   .brand-tagline {
     font-size: 0.6875rem;
     line-height: 1.2;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--ink-muted);
+    color: var(--header-ink);
+    opacity: 0.72;
   }
   html[lang='ar'] .brand-tagline { letter-spacing: 0; font-size: 0.75rem; }
   .brand-name {
@@ -129,8 +171,9 @@ const isCurrent = (h: string) => h === here;
     font-size: 0.9375rem;
     font-weight: 500;
     text-decoration: none;
-    color: var(--ink);
+    color: var(--header-ink);
     padding-block: 0.35rem;
+    transition: color 260ms var(--ease);
     position: relative;
   }
   .primary a::after {
@@ -139,7 +182,7 @@ const isCurrent = (h: string) => h === here;
     inset-inline: 0;
     inset-block-end: 0;
     block-size: 1px;
-    background: var(--ink);
+    background: currentColor;
     transform: scaleX(0);
     transform-origin: inline-start;
     transition: transform 220ms var(--ease);
@@ -152,12 +195,12 @@ const isCurrent = (h: string) => h === here;
     font-size: 0.875rem;
     font-weight: 600;
     text-decoration: none;
-    color: var(--ink);
-    border: 1px solid var(--line);
+    color: var(--header-ink);
+    border: 1px solid var(--header-line);
     padding: 0.4rem 0.7rem;
     transition: border-color 180ms var(--ease), background 180ms var(--ease);
   }
-  .lang:hover { border-color: var(--ink); }
+  .lang:hover { border-color: var(--header-ink); }
   html[lang='ar'] .lang { font-family: var(--font-sans); }
 
   .menu-toggle {
@@ -165,18 +208,18 @@ const isCurrent = (h: string) => h === here;
     align-items: center;
     gap: 0.5rem;
     background: none;
-    border: 1px solid var(--line);
-    color: var(--ink);
+    border: 1px solid var(--header-line);
+    color: var(--header-ink);
     font: inherit;
     font-size: 0.875rem;
     padding: 0.45rem 0.7rem;
     cursor: pointer;
   }
   .menu-bars { display: grid; gap: 3px; }
-  .menu-bars i { display: block; inline-size: 14px; block-size: 1px; background: var(--ink); }
+  .menu-bars i { display: block; inline-size: 14px; block-size: 1px; background: currentColor; }
 
-  .theme-toggle { inline-size: 2rem; block-size: 2rem; display: grid; place-items: center; background: none; border: 1px solid var(--line); color: var(--ink); cursor: pointer; }
-  .theme-toggle:hover { border-color: var(--accent-text); }
+  .theme-toggle { inline-size: 2rem; block-size: 2rem; display: grid; place-items: center; background: none; border: 1px solid var(--header-line); color: var(--header-ink); cursor: pointer; }
+  .theme-toggle:hover { border-color: var(--header-ink); }
   .theme-icon { inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; border: 1px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
   :global(html[data-theme='dark']) .theme-icon { background: currentColor; }
 
@@ -202,6 +245,12 @@ const isCurrent = (h: string) => h === here;
   @media (max-width: 960px) {
     .primary { display: none; }
     .menu-toggle { display: inline-flex; }
+  }
+  @media (max-width: 620px) {
+    .brand-tagline { display: none; }
+    :global(.brand-mark) { inline-size: 62px; }
+    .header-inner { min-block-size: 64px; gap: 0.75rem; }
+    .header-tools { gap: 0.5rem; }
   }
   @media (min-width: 961px) {
     .mobile-menu { display: none !important; }

@@ -84,4 +84,46 @@ export const more: Page[] = [
       },
     ],
   },
+  {
+    slug: 'clients',
+    title: 'Clients and work',
+    description:
+      'Who the group has worked for, by sector and country, with the scope of the work. Names are published as each client agrees to be named.',
+    eyebrow: 'Clients',
+    h1: 'The record, as it is being assembled.',
+    lede:
+      'Every row on this page is a place a real engagement will sit: the client, the sector, the country, the year and what the group did. Until a client agrees to be named, the row says so rather than inventing one.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'What the record will hold',
+        paragraphs: [
+          'Five facts per engagement: who the client is, which sector the work sat in, the country it was delivered in, the year, and the scope in a sentence. That is enough for someone deciding whether the group has done their kind of work before, and it is the least a client should expect a supplier to be able to prove.',
+          'Nothing is listed here that the group cannot put a document behind. Where a client has asked not to be named, the row will say that rather than describing the work in a way that identifies them anyway.',
+        ],
+      },
+      {
+        type: 'list',
+        heading: 'The shape of the record',
+        items: [
+          { title: 'Energy — Egypt', text: 'Client, year and scope to be confirmed.' },
+          { title: 'Transportation and logistics — Egypt', text: 'Client, year and scope to be confirmed.' },
+          { title: 'Energy — United Arab Emirates', text: 'Client, year and scope to be confirmed.' },
+          { title: 'Project investment — United Arab Emirates', text: 'Client, year and scope to be confirmed.' },
+          { title: 'Technology and communications — Egypt', text: 'Client, year and scope to be confirmed.' },
+        ],
+      },
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'No engagement is published here yet. The rows above are the structure, not a claim: they will carry names, years and scope as the group confirms each one in writing.',
+      },
+      {
+        type: 'cta',
+        heading: 'Work with the group',
+        text: 'Tell us what the work is and where it sits. You will get an answer from the person responsible for it.',
+        primary: { label: 'Contact', href: '/contact' },
+      },
+    ],
+  },
 ];

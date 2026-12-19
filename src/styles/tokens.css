@@ -72,7 +72,7 @@ html[lang='ar'] {
   --ink-inverse: #ffffff;
   --ink-inverse-muted: rgba(255, 255, 255, 0.78);
   --line: #e2dccf;
-  --header-surface: rgba(247, 245, 240, 0.88);
+  --header-surface: rgba(247, 245, 240, 0.97);
   --header-h: 76px;
   --line-inverse: rgba(255, 255, 255, 0.16);
   --accent: #d5b575;
@@ -89,7 +89,7 @@ html[data-theme='dark'] {
   --ink-inverse: #ffffff;
   --ink-inverse-muted: rgba(255, 255, 255, 0.72);
   --line: rgba(255, 255, 255, 0.14);
-  --header-surface: rgba(15, 27, 46, 0.86);
+  --header-surface: rgba(15, 27, 46, 0.95);
   --line-inverse: rgba(255, 255, 255, 0.16);
   --accent: #d5b575;
   --accent-text: #d5b575;

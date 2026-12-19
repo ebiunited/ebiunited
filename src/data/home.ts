@@ -56,7 +56,7 @@ export const home = {
       label: 'Clients',
       h2: 'The record is being assembled.',
       line:
-        'Who the group has worked for, in which sector and country. Names, years and scope are published as each client agrees to be named, so the columns are here before the entries are.',
+        'Who the group has worked for, in which sector and country. Each mark appears as that client agrees to be named, so the band starts empty and fills.',
       link: 'Clients and work',
       href: '/clients',
       entries: [
@@ -245,7 +245,7 @@ export const home = {
       label: 'العملاء',
       h2: 'السجل قيد الإعداد.',
       line:
-        'من عملت له المجموعة، وفي أي قطاع وبلد. تُنشر الأسماء والسنوات ونطاق العمل حين يوافق كل عميل على ذكر اسمه، فالأعمدة موجودة قبل أن تُملأ.',
+        'من عملت له المجموعة، وفي أي قطاع وبلد. يظهر كل شعار حين يوافق صاحبه على ذكر اسمه، فيبدأ الشريط فارغًا ثم يمتلئ.',
       link: 'العملاء والأعمال',
       href: '/clients',
       entries: [

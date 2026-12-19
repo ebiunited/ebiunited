@@ -118,7 +118,7 @@ export const core: Page[] = [
         heading: 'How the group is built',
         paragraphs: [
           'There are two layers, and keeping them apart is deliberate. The brand layer is EBI UNITED: one name, one place to start a conversation. The legal layer is the two companies that hold the licences, sign the contracts and appear on invoices and customs papers.',
-          'That structure protects what each company has already built. Transportation and logistics carries its registration and its local standing in Egypt; smart investment carries its licence and its holding activity in the UAE. Neither has to be renamed for the group to be understood.',
+          'That structure protects what each company has already built. Transportation and logistics carries its commercial registration; smart investment carries its holding licence. Neither has to be renamed for the group to be understood. Neither has to be renamed for the group to be understood.',
           'The group’s stated scope covers shipping, logistics, transportation, oil and energy, technology and financial services.',
         ],
       },      {
@@ -127,8 +127,8 @@ export const core: Page[] = [
         items: [
           { label: 'Group brand', value: 'EBI UNITED' },
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
-          { label: 'Egypt', value: 'Transportation and Logistics', note: 'Licensed in Cairo' },
-          { label: 'United Arab Emirates', value: 'Smart Investment', note: 'Licensed in Dubai, licence 944507' },
+          { label: 'Egypt', value: 'Transportation and Logistics' },
+          { label: 'United Arab Emirates', value: 'Smart Investment' },
           { label: 'Shared capability', value: 'Technology and communications' },
         ],
       },      {
@@ -138,18 +138,14 @@ export const core: Page[] = [
           {
             name: 'EBI Transport & Logistics',
             legalName: 'E B I for Transportation and Logistics Services',
-            location: 'Cairo, Egypt',
             text: 'Transport, shipping and logistics services, including ship chartering and oil and gas shipping contracts.',
             href: '/transport-logistics',
-            meta: 'Egypt',
           },
           {
             name: 'EBI Smart Investments',
             legalName: 'E B I Smart Investment L.L.C',
-            location: 'Dubai, United Arab Emirates',
             text: 'Holding and investment activity across construction, infrastructure and technology.',
             href: '/smart-investments',
-            meta: 'Licence 944507',
           },
         ],
       },      {

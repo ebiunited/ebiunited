@@ -134,16 +134,14 @@ export const home = {
       {
         name: 'EBI Transport & Logistics',
         legal: 'E B I for Transportation and Logistics Services',
-        place: 'Cairo, Egypt',
-        scope: 'Licensed in Egypt. Shipping, transport and logistics, including ship chartering and oil and gas shipping contracts.',
+        scope: 'Shipping, transport and logistics, including ship chartering and oil and gas shipping contracts.',
         href: '/transport-logistics',
         entity: 'egypt',
       },
       {
         name: 'EBI Smart Investments',
         legal: 'E B I Smart Investment L.L.C',
-        place: 'Dubai, United Arab Emirates · licence 944507',
-        scope: 'Licensed in Dubai for holding and subsidiary management in trade, transport, contracting and finance.',
+        scope: 'Holding and subsidiary management in trade, transport, contracting and finance.',
         href: '/smart-investments',
         entity: 'uae',
       },
@@ -173,8 +171,8 @@ export const home = {
       p2:
         'The legal names stay where they belong, on contracts, invoices, licences and customs papers. EBI UNITED sits above them, so a client, a bank or a ministry meets one identity and can follow it to the company that signs.',
       evidence: [
-        { k: 'Egypt', v: 'Transportation and Logistics, licensed in Cairo' },
-        { k: 'United Arab Emirates', v: 'Smart Investment, licence 944507' },
+        { k: 'Egypt', v: 'Transportation and Logistics' },
+        { k: 'United Arab Emirates', v: 'Smart Investment' },
         { k: 'Group brand', v: 'EBI UNITED' },
         { k: 'Founded', v: '2020' },
       ],
@@ -329,16 +327,14 @@ export const home = {
       {
         name: 'إي بي آي للنقل والخدمات اللوجستية',
         legal: 'E B I for Transportation and Logistics Services',
-        place: 'القاهرة، مصر',
-        scope: 'مرخّصة في مصر. الشحن والنقل والخدمات اللوجستية، ومنها استئجار السفن وعقود شحن النفط والغاز.',
+        scope: 'الشحن والنقل والخدمات اللوجستية، ومنها استئجار السفن وعقود شحن النفط والغاز.',
         href: '/transport-logistics',
         entity: 'egypt',
       },
       {
         name: 'إي بي آي سمارت للاستثمار',
         legal: 'E B I Smart Investment L.L.C',
-        place: 'دبي، الإمارات العربية المتحدة · رخصة 944507',
-        scope: 'مرخّصة في دبي لأنشطة القابضة وإدارة الشركات التابعة في التجارة والنقل والمقاولات والتمويل.',
+        scope: 'الأنشطة القابضة وإدارة الشركات التابعة في التجارة والنقل والمقاولات والتمويل.',
         href: '/smart-investments',
         entity: 'uae',
       },
@@ -368,8 +364,8 @@ export const home = {
       p2:
         'الأسماء القانونية تبقى في مواضعها: على العقود والفواتير والتراخيص وأوراق الجمارك. وإي بي آي يونايتد تعلوها، فيقابل العميل أو البنك أو الجهة الحكومية هوية واحدة يستطيع تتبّعها إلى الشركة التي توقّع.',
       evidence: [
-        { k: 'مصر', v: 'النقل والخدمات اللوجستية، مرخّص في القاهرة' },
-        { k: 'الإمارات', v: 'الاستثمار الذكي، رخصة 944507' },
+        { k: 'مصر', v: 'النقل والخدمات اللوجستية' },
+        { k: 'الإمارات', v: 'الاستثمار الذكي' },
         { k: 'العلامة الجامعة', v: 'إي بي آي يونايتد' },
         { k: 'التأسيس', v: '2020' },
       ],

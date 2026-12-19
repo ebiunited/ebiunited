@@ -106,7 +106,7 @@ const entityOf = (hrefValue: string) =>
               <h3>{item.name}</h3>
               {item.meta && <span class="entity-meta">{item.meta}</span>}
             </div>
-            <p class="entity-location">{item.location}</p>
+            {item.location && <p class="entity-location">{item.location}</p>}
             <p class="entity-text">{item.text}</p>
             {item.legalName && <p class="entity-legal" dir="ltr">{item.legalName}</p>}
             <span class="entity-arrow" aria-hidden="true">→</span>

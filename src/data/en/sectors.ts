@@ -286,8 +286,8 @@ export const sectors: Page[] = [
         type: 'facts',
         heading: 'Verifiable now',
         items: [
-          { label: 'Egypt', value: 'Transportation and Logistics', note: 'Licensed in Cairo' },
-          { label: 'United Arab Emirates', value: 'Smart Investment', note: 'Licensed in Dubai, licence 944507' },
+          { label: 'Egypt', value: 'Transportation and Logistics' },
+          { label: 'United Arab Emirates', value: 'Smart Investment' },
           { label: 'Group brand', value: 'EBI UNITED' },
           { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
         ],
@@ -347,7 +347,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'The structure in one paragraph',
         paragraphs: [
-          'EBI UNITED is the group brand. Operating activity sits in two licensed companies, one in Egypt and one in Dubai. Shipping, transport and logistics run from Egypt; holding and investment run from Dubai. Technology and communications are delivered as a shared capability across both rather than as a separate legal entity.',
+          'EBI UNITED is the group brand. Operating activity sits in two licensed companies. Transportation and logistics covers shipping, transport and freight; smart investment covers holding and investment activity. Technology and communications are delivered as a shared capability across both rather than as a separate legal entity.',
         ],
       },
       {

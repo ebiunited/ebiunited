@@ -111,25 +111,7 @@ const ar = locale === 'ar';
     </div>
   </section>
 
-  <section class="standard">
-    <div class="wrap standard-grid">
-      <div class="standard-text">
-        <p class="label">{c.standard.label}</p>
-        <h2>{c.standard.h2}</h2>
-        <p>{c.standard.p1}</p>
-        <p>{c.standard.p2}</p>
-      </div>
-      <div class="standard-side">
-        <dl class="evidence">
-          {c.standard.evidence.map((e) => <div><dt>{e.k}</dt><dd>{e.v}</dd></div>)}
-        </dl>
-        <p class="evidence-note">{c.standard.note}</p>
-      </div>
-    </div>
-    <div class="wrap wrap--wide standard-frame">
-      <ImageFrame ratio={c.standard.frame.ratio} note={c.standard.frame.note} alt={c.standard.frame.alt} cut="start" focal={c.standard.frame.focal} src={c.standard.frame.src} provenance={c.standard.frame.provenance} />
-    </div>
-  </section>
+
 
   <section class="close">
     <div class="wrap close-grid">

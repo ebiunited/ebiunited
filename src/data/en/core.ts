@@ -7,7 +7,7 @@ export const core: Page[] = [
     description:
       'EBI UNITED is the group brand for EBI Transport & Logistics in Egypt and EBI Smart Investments in the UAE: shipping, logistics, transport, energy, technology and financial services.',
     eyebrow: 'Egypt · United Arab Emirates',
-    h1: 'One group. Five sectors. One standard.',
+    h1: 'One group. Four sectors. United for Growth.',
     lede:
       'Shipping, logistics, transportation, energy, technology and financial services, delivered under one accountable standard across Egypt and the UAE.',
     blocks: [
@@ -117,7 +117,7 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'How the group is built',
         paragraphs: [
-          'There are two layers, and keeping them apart is deliberate. The brand layer is EBI UNITED: one name, one standard, one place to start a conversation. The legal layer is the two companies that hold the licences, sign the contracts and appear on invoices and customs papers.',
+          'There are two layers, and keeping them apart is deliberate. The brand layer is EBI UNITED: one name, one place to start a conversation. The legal layer is the two companies that hold the licences, sign the contracts and appear on invoices and customs papers.',
           'That structure protects what each company has already built. The Egyptian company carries its registration and its local standing; the Dubai company carries its licence and its holding activity. Neither has to be renamed for the group to be understood.',
           'The group’s stated scope covers shipping, logistics, transportation, oil and energy, technology and financial services.',
         ],

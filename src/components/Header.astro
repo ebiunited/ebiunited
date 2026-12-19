@@ -19,7 +19,10 @@ const isCurrent = (h: string) => h === here;
   <div class="wrap wrap--wide header-inner">
     <a class="brand" href={href('/', locale)} aria-label={`${site.groupName[locale]} — ${t.home}`}>
       <Mark class="brand-mark" title={site.groupName[locale]} />
-      <span class="brand-name">{site.groupName[locale]}</span>
+      <span class="brand-lockup">
+        <span class="brand-name">{site.groupName[locale]}</span>
+        <span class="brand-tagline">{site.tagline[locale]}</span>
+      </span>
     </a>
 
     <nav class="primary" aria-label={t.menu}>
@@ -92,6 +95,15 @@ const isCurrent = (h: string) => h === here;
     flex: none;
   }
   :global(.brand-mark) { inline-size: clamp(84px, 9vw, 104px); block-size: auto; color: var(--ink); }
+  .brand-lockup { display: flex; flex-direction: column; gap: 0.15em; }
+  .brand-tagline {
+    font-size: 0.6875rem;
+    line-height: 1.2;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  html[lang='ar'] .brand-tagline { letter-spacing: 0; font-size: 0.75rem; }
   .brand-name {
     font-family: var(--font-display);
     font-size: 0.8125rem;

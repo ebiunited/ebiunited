@@ -12,7 +12,6 @@ const labels = ar
       name: 'الاسم', company: 'الشركة', email: 'البريد الإلكتروني', topic: 'الموضوع', message: 'الرسالة',
       required: 'مطلوب', send: 'افتح الرسالة في بريدك', routing: 'تصل هذه الرسالة إلى',
       topics: {
-        shipping: 'الشحن واستئجار السفن',
         transport: 'النقل والخدمات اللوجستية',
         energy: 'الطاقة',
         technology: 'التقنية والاتصالات',
@@ -29,8 +28,7 @@ const labels = ar
       name: 'Name', company: 'Company', email: 'Email', topic: 'Topic', message: 'Message',
       required: 'required', send: 'Open the message in your email', routing: 'This goes to',
       topics: {
-        shipping: 'Shipping and chartering',
-        transport: 'Transport and logistics',
+        transport: 'Transportation and logistics',
         energy: 'Energy',
         technology: 'Technology and communications',
         investment: 'Investment and projects',
@@ -123,7 +121,6 @@ const cairo = contact.egypt;
     const ar = document.documentElement.lang === 'ar';
 
     const routes: Record<string, { office: string; company: string }> = {
-      shipping: { office: ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo', company: ar ? 'النقل والخدمات اللوجستية' : 'Transport & Logistics' },
       transport: { office: ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo', company: ar ? 'النقل والخدمات اللوجستية' : 'Transport & Logistics' },
       energy: { office: ar ? 'إي بي آي للنقل والخدمات اللوجستية، القاهرة' : 'EBI Transport & Logistics, Cairo', company: ar ? 'الطاقة' : 'Energy' },
       technology: { office: ar ? 'إي بي آي سمارت للاستثمار، دبي' : 'EBI Smart Investments, Dubai', company: ar ? 'التقنية' : 'Technology' },

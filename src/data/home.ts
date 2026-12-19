@@ -4,7 +4,7 @@ import type { Locale } from './types';
 export const home = {
   en: {
     eyebrow: 'Egypt · United Arab Emirates',
-    h1: ['One group.', 'Five sectors.', 'One standard.'],
+    h1: ['One group.', 'Four sectors.', 'United for Growth.'],
     lede:
       'EBI UNITED is the group brand for two licensed companies, one in Cairo and one in Dubai, that move goods, build projects and invest under one accountable standard.',
     cta: 'Start a conversation',
@@ -40,13 +40,13 @@ export const home = {
       },
     },
     sectorsLabel: 'The sectors',
-    sectorsIntro: 'Five sectors and one platform. Each one says what is actually done, and where to go next.',
+    sectorsIntro: 'Four sectors and one platform. Each one says what is actually done, and where to go next.',
     sectors: [
       {
         n: '01',
-        name: 'Shipping and chartering',
-        line: 'Vessel chartering shaped around a single project — the cargo, the route, the port and the timing decide the ship.',
-        href: '/sectors/shipping',
+        name: 'Transportation and logistics',
+        line: 'Ship chartering and road transport, coordinated between port, warehouse and site — the cargo, the route and the receiving window decide how it moves.',
+        href: '/sectors/transportation',
         variant: 'media-start',
         frame: {
           ratio: '4/3',
@@ -59,13 +59,6 @@ export const home = {
       },
       {
         n: '02',
-        name: 'Transport and logistics',
-        line: 'Road transport and logistics coordination between port, warehouse and site, with the paperwork that lets cargo move.',
-        href: '/sectors/transport',
-        variant: 'type-only',
-      },
-      {
-        n: '03',
         name: 'Energy',
         line: 'Field and reservoir studies, recovery projects, equipment supply, EPCC and maintenance — for oil, gas and power.',
         href: '/sectors/energy',
@@ -80,14 +73,14 @@ export const home = {
         },
       },
       {
-        n: '04',
+        n: '03',
         name: 'Technology and communications',
         line: 'Platforms, applications and automation built for operators — including the group’s own.',
         href: '/technology',
         variant: 'offset',
       },
       {
-        n: '05',
+        n: '04',
         name: 'Project investment',
         line: 'Capital and development for construction, infrastructure and technology ventures, alongside an operator.',
         href: '/sectors/investment',
@@ -172,7 +165,7 @@ export const home = {
   },
   ar: {
     eyebrow: 'مصر · الإمارات العربية المتحدة',
-    h1: ['مجموعة واحدة.', 'خمسة قطاعات.', 'معيار واحد.'],
+    h1: ['مجموعة واحدة.', 'أربعة قطاعات.', 'متحدون من أجل النمو.'],
     lede:
       'إي بي آي يونايتد هي العلامة الجامعة لشركتين مرخّصتين، واحدة في القاهرة وأخرى في دبي، تنقلان البضائع وتنفّذان المشروعات وتستثمران بمعيار واحد للمساءلة.',
     cta: 'ابدأ حديثًا',
@@ -208,13 +201,13 @@ export const home = {
       },
     },
     sectorsLabel: 'القطاعات',
-    sectorsIntro: 'خمسة قطاعات ومنصة واحدة. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
+    sectorsIntro: 'أربعة قطاعات ومنصة واحدة. كل واحد منها يقول ما يُنفَّذ فعلًا، وأين تذهب بعد ذلك.',
     sectors: [
       {
         n: '01',
-        name: 'الشحن واستئجار السفن',
-        line: 'استئجار سفن يُبنى على كل مشروع على حدة — الحمولة وخط السير والميناء والموعد هي التي تحدد السفينة.',
-        href: '/sectors/shipping',
+        name: 'النقل والخدمات اللوجستية',
+        line: 'استئجار سفن ونقل بري، منسَّق بين الميناء والمستودع والموقع — الحمولة وخط السير وموعد الاستلام هي التي تحدد كيف تتحرك.',
+        href: '/sectors/transportation',
         variant: 'media-start',
         frame: {
           ratio: '4/3',
@@ -227,13 +220,6 @@ export const home = {
       },
       {
         n: '02',
-        name: 'النقل والخدمات اللوجستية',
-        line: 'نقل بري وتنسيق لوجستي بين الميناء والمستودع والموقع، مع الأوراق التي تسمح للبضاعة بالتحرك.',
-        href: '/sectors/transport',
-        variant: 'type-only',
-      },
-      {
-        n: '03',
         name: 'الطاقة',
         line: 'دراسات الحقول والمكامن، ومشروعات الاستخلاص، وتوريد المعدات، والهندسة والصيانة — للنفط والغاز والكهرباء.',
         href: '/sectors/energy',
@@ -248,14 +234,14 @@ export const home = {
         },
       },
       {
-        n: '04',
+        n: '03',
         name: 'التقنية والاتصالات',
         line: 'منصات وتطبيقات وأتمتة تُبنى للمشغّلين — ومنها ما تبنيها المجموعة لنفسها.',
         href: '/technology',
         variant: 'offset',
       },
       {
-        n: '05',
+        n: '04',
         name: 'استثمار المشروعات',
         line: 'رأس مال وتطوير في المقاولات والبنية التحتية والتقنية، بالشراكة مع مشغّل.',
         href: '/sectors/investment',

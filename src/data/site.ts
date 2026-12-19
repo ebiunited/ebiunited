@@ -30,8 +30,8 @@ export const site = {
     ar: 'مجموعة إي بي آي يونايتد',
   },
   tagline: {
-    en: 'Transport, energy and investment. Egypt and the UAE.',
-    ar: 'نقل وطاقة واستثمار. من مصر والإمارات.',
+    en: 'United for Growth',
+    ar: 'متحدون من أجل النمو',
   },
   foundedYear: 2020,
   locales: ['en', 'ar'] as Locale[],

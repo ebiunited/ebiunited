@@ -3,26 +3,21 @@ import type { Page } from '../types';
 export const sectors: Page[] = [
   {
     slug: 'sectors',
-    title: 'Sectors — shipping, transport, energy, technology, investment',
+    title: 'Sectors — transportation and logistics, energy, technology, investment',
     description:
-      'The six areas EBI UNITED works in: shipping and chartering, transport and logistics, energy, technology and communications, project investment, and the Rehladone platform.',
+      'The four areas EBI UNITED works in: transportation and logistics, energy, technology and communications, and project investment.',
     eyebrow: 'Sectors',
-    h1: 'Five sectors, one operating standard.',
+    h1: 'Four sectors, working as one group.',
     lede:
-      'The group works where goods, energy and capital move. Each sector below says what is actually done, and by which company.',
+      'The group works where goods, energy and capital move. Each sector below says what is actually done, and where to go next.',
     blocks: [
       {
         type: 'sectors',
         items: [
           {
-            title: 'Shipping and chartering',
-            text: 'Vessel chartering for individual projects, with oil and gas shipping contracts as the core.',
-            href: '/sectors/shipping',
-          },
-          {
-            title: 'Transport and logistics',
-            text: 'Road transport and logistics coordination between port, warehouse and site.',
-            href: '/sectors/transport',
+            title: 'Transportation and logistics',
+            text: 'Ship chartering and road transport, coordinated between port, warehouse and site, with the documents that let cargo move.',
+            href: '/sectors/transportation',
           },
           {
             title: 'Energy',
@@ -39,32 +34,58 @@ export const sectors: Page[] = [
             text: 'Holding and investment in construction, infrastructure and technology.',
             href: '/sectors/investment',
           },
-          {
-            title: 'Rehladone',
-            text: 'A scheduled shared-transport platform for passengers and drivers.',
-            href: '/rehladone',
-          },
         ],
       },
     ],
-  },
-  {
-    slug: 'sectors/shipping',
-    title: 'Shipping and chartering',
+  },  {
+    slug: 'sectors/transportation',
+    title: 'Transportation and logistics',
     description:
-      'Ship chartering for individual projects and shipping contracts for the oil and gas industry, handled by EBI Transport & Logistics from Cairo.',
+      'Ship chartering, road transport and logistics coordination: moving goods and equipment between port, warehouse and site, with the documents handled.',
     eyebrow: 'Sector',
-    h1: 'Shipping and chartering',
+    h1: 'Transportation and logistics',
     lede:
-      'A vessel chosen for the cargo, not the other way round. Chartering is handled project by project, including the terms and the documents that let the cargo sail.',
-    blocks: [      {
+      'A vessel chosen for the cargo, and the distance between the port and the site kept short. Chartering, road transport and the paperwork that lets both move.',
+    blocks: [
+      {
+        type: 'prose',
+        heading: 'What is handled',
+        paragraphs: [
+          'Transport is arranged around the delivery date rather than the departure date: what has to be on site, when the site can receive it, and which documents the gate will ask for.',
+          'Logistics coordination covers what sits between the two: handling at the port, storage, sequencing of deliveries so that a site is not holding what it cannot yet install, and the paperwork that travels with the cargo.',
+        ],
+      },
+      {
+        type: 'cards',
+        heading: 'Services',
+        columns: 3,
+        items: [
+          { title: 'Road transport', text: 'Movement of goods and equipment, planned to the receiving window.' },
+          { title: 'Port handling', text: 'Collection, clearance coordination and staging before onward movement.' },
+          { title: 'Delivery sequencing', text: 'Getting material to site in the order the work needs it, not all at once.' },
+        ],
+      },
+      {
+        type: 'notice',
+        tone: 'pending',
+        text: 'Vehicle count, fleet types and warehouse capacity are not published yet. They will be added with figures the company confirms, not estimates.',
+      },
+      {
+        type: 'prose',
+        heading: 'The chartering and contract side',
+        paragraphs: [
+          'The group’s transport and logistics work runs on two things. Ship chartering is customised for individual projects, so each task gets the vessel it actually needs rather than the nearest available one. Alongside it sit transportation and shipping contracts for the oil and gas industry, where the group’s stated priorities are efficiency and reliability, and where a missed sailing is a stopped operation.',
+        ],
+      },
+      {
         type: 'prose',
         heading: 'How a charter is put together',
         paragraphs: [
           'Every enquiry starts with four facts: what is moving, from where to where, when it has to arrive, and what the cargo needs on board. Those four decide the vessel class, the route and the laycan before anyone discusses a rate.',
           'From there the work is the contract: the charter party, the loading and discharge terms, the documents the port will ask for, and the person who answers the phone when a berth moves by two days.',
         ],
-      },      {
+      },
+      {
         type: 'list',
         heading: 'Where the experience sits',
         items: [
@@ -81,62 +102,19 @@ export const sectors: Page[] = [
             text: 'The same movement done again, with the terms already agreed and the documents on file.',
           },
         ],
-      },      {
+      },
+      {
         type: 'prose',
         heading: 'What a charter is for',
         paragraphs: [
           'Chartering is offered project by project: the cargo, the route, the port and the timing decide the vessel, not a fixed schedule deciding what can be carried. The same division holds transportation and shipping contracts for the oil and gas industry, which is where most of the group’s shipping experience sits.',
         ],
-      },      {
-        type: 'cta',
-        heading: 'Charter enquiry',
-        text: 'Send the cargo, the ports and the dates. You get a vessel and a price, or a straight answer about why it will not work.',
-        primary: { label: 'Contact the Cairo office', href: '/contact' },
-        secondary: { label: 'Transport & Logistics', href: '/transport-logistics' },
       },
-    ],
-  },
-  {
-    slug: 'sectors/transport',
-    title: 'Transport and logistics',
-    description:
-      'Road transport and logistics coordination in Egypt: moving goods and equipment between port, warehouse and site, with the paperwork handled.',
-    eyebrow: 'Sector',
-    h1: 'Transport and logistics',
-    lede:
-      'The distance between the port and the site is where schedules are lost. This is the part of the group that keeps that distance short.',
-    blocks: [      {
-        type: 'prose',
-        heading: 'What is handled',
-        paragraphs: [
-          'Transport is arranged around the delivery date rather than the departure date: what has to be on site, when the site can receive it, and which documents the gate will ask for.',
-          'Logistics coordination covers what sits between the two: handling at the port, storage, sequencing of deliveries so that a site is not holding what it cannot yet install, and the paperwork that travels with the cargo.',
-        ],
-      },      {
-        type: 'cards',
-        heading: 'Services',
-        columns: 3,
-        items: [
-          { title: 'Road transport', text: 'Movement of goods and equipment, planned to the receiving window.' },
-          { title: 'Port handling', text: 'Collection, clearance coordination and staging before onward movement.' },
-          { title: 'Delivery sequencing', text: 'Getting material to site in the order the work needs it, not all at once.' },
-        ],
-      },      {
-        type: 'notice',
-        tone: 'pending',
-        text: 'Vehicle count, fleet types and warehouse capacity are not published yet. They will be added with figures the company confirms, not estimates.',
-      },      {
-        type: 'prose',
-        heading: 'The chartering and contract side',
-        paragraphs: [
-          'The group’s transport and logistics work runs on two things. Ship chartering is customised for individual projects, so each task gets the vessel it actually needs rather than the nearest available one. Alongside it sit transportation and shipping contracts for the oil and gas industry, where the group’s stated priorities are efficiency and reliability, and where a missed sailing is a stopped operation.',
-        ],
-      },      {
+      {
         type: 'cta',
         heading: 'Move something',
-        text: 'Tell us what is moving and where it has to be.',
+        text: 'Tell us what is moving, where it has to be, and when the site can receive it.',
         primary: { label: 'Contact', href: '/contact' },
-        secondary: { label: 'Shipping and chartering', href: '/sectors/shipping' },
       },
     ],
   },
@@ -334,7 +312,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'The document this site is built from',
         paragraphs: [
-          'The copy here comes from the group’s 2026 company profile: the about text, the mission and vision, the five service areas, the Rehladone platform, and the Dubai contact details. It is the only public document the group has given us to work from.',
+          'The copy here comes from the group’s 2026 company profile: the about text, the mission and vision, the service areas, the Rehladone platform, and the Dubai contact details. It is the only public document the group has given us to work from.',
           'That sets the boundary. A claim that is in the document appears on this site. A claim that is not in it does not, however ordinary it would be for a company to make it — and where a page needs a figure the document does not carry, the page says so rather than filling the gap.',
         ],
       },      {

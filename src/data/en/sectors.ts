@@ -273,6 +273,13 @@ export const sectors: Page[] = [
     description:
       'Rehladone is a shared-transport platform connecting passengers and drivers on scheduled trips, built and operated by the EBI group.',
     eyebrow: 'Platform',
+    theme: 'rehladone',
+    heroLogo: { src: '/img/rehladone-logo.png', alt: 'Rehladone' },
+    heroImage: {
+      src: '/img/rehladone-road.jpg',
+      alt: 'Aerial view of a mountain road with a dashed centre line and a single car on it.',
+      focal: '50% 45%',
+    },
     h1: 'Rehladone',
     lede:
       'A shared-transport platform built around scheduled trips: cheaper for the passenger, worthwhile for the driver, and predictable for both.',
@@ -283,6 +290,16 @@ export const sectors: Page[] = [
           'Most ride-hailing is priced by the minute and decided at the last moment. Rehladone works the other way: trips are scheduled in advance, seats are shared, and the price is set before anyone gets in the car.',
           'That suits the daily journey — the commute, the university run, the regular hospital visit — better than a meter does. The passenger knows the cost and the departure time. The driver knows the route and the load before starting.',
         ],
+      },      {
+        type: 'media',
+        caption: 'The Rehladone app: the trip search and the sign-in screen.',
+        alt: 'Two phones showing the Rehladone app: the trip search screen and the sign-in screen.',
+        placeholder: 'App screens',
+        src: '/img/rehladone-app.png',
+        ratio: '3/4',
+        fit: 'contain',
+        ground: 'sand',
+        provenance: 'App mockup supplied for this page.',
       },      {
         type: 'list',
         heading: 'What the platform does',

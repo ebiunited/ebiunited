@@ -87,8 +87,10 @@ export interface MediaBlock {
   fit?: 'cover' | 'contain';
   /** Recorded fact about the image (stock, supplied mockup) kept out of the reader's view. */
   provenance?: string;
-  ratio?: '16/9' | '4/3' | '1/1' | '3/2';
+  ratio?: '16/9' | '4/3' | '1/1' | '3/2' | '3/4';
   side?: 'start' | 'end';
+  /** The band the photograph sits on. */
+  ground?: 'white' | 'sand' | 'dark';
 }
 
 export interface QuoteBlock {
@@ -136,8 +138,8 @@ export type Block =
 export interface Page {
   /** '' for the home page, otherwise the path without a leading slash. */
   slug: string;
-  /** A company page carries that company's colour world across the whole page. */
-  theme?: 'egypt' | 'uae';
+  /** A company or product page carries its own colour world across the whole page. */
+  theme?: 'egypt' | 'uae' | 'rehladone';
   /** <title> and og:title. */
   title: string;
   /** Meta description, 110–165 characters. */
@@ -145,6 +147,10 @@ export interface Page {
   eyebrow?: string;
   h1: string;
   lede?: string;
+  /** A product page shows its own mark at the top of the hero. */
+  heroLogo?: { src: string; alt: string };
+  /** A photograph set beside the hero's words, cropped to a portrait column. */
+  heroImage?: { src: string; alt: string; focal?: string };
   blocks: Block[];
   /** Legal pages only. */
   updated?: string;

@@ -147,6 +147,89 @@ html[data-theme='dark'] .page-theme--uae {
   --accent-text: #e3ab80;
 }
 
+/* Rehladone: the app is monochrome — black, grey, white — so its page is too.
+   No gold and no entity colour. Contrast, measured: #2b2d31 on #ffffff 13.4,
+   #55575c on #ffffff 7.4, #f5f5f2 on #0e0e10 17.1, #ffffff on #2b2d31 13.4,
+   #0e0e10 on #f5f5f2 17.1. */
+.page-theme--rehladone {
+  --accent: #e9e9e5;
+  --accent-text: #2b2d31;
+  --on-accent: #ffffff;
+  --surface: #ffffff;
+  --surface-alt: #f2f2ef;
+  --surface-inverse: #0e0e10;
+  --ink: #14151a;
+  --ink-muted: #55575c;
+  --line: #dededa;
+  --entity: #2b2d31;
+}
+html[data-theme='dark'] .page-theme--rehladone {
+  --surface: #0e0e10;
+  --surface-alt: #1b1c1f;
+  --surface-inverse: #000000;
+  --ink: #f5f5f2;
+  --ink-muted: rgba(255, 255, 255, 0.72);
+  --line: rgba(255, 255, 255, 0.16);
+  --accent: #f5f5f2;
+  --accent-text: #f5f5f2;
+  --on-accent: #0e0e10;
+}
+
+/* The road's dashed centre line, used as the page's rule: the eyebrow's dash,
+   the index rows, the aside and the pending notice. */
+.page-theme--rehladone .eyebrow::before {
+  inline-size: 2.5rem;
+  block-size: 2px;
+  background: repeating-linear-gradient(to right, currentColor 0 7px, transparent 7px 13px);
+}
+.page-theme.page-theme--rehladone .numbered li,
+.page-theme.page-theme--rehladone .sector-index li {
+  border-block-start: 1px dashed var(--line);
+}
+.page-theme.page-theme--rehladone .numbered li:last-child,
+.page-theme.page-theme--rehladone .sector-index li:last-child {
+  border-block-end: 1px dashed var(--line);
+}
+.page-theme.page-theme--rehladone .aside,
+.page-theme.page-theme--rehladone .notice {
+  border-inline-start: 2px dashed var(--accent);
+}
+
+/* The product shot sits on the light band with the centre line running behind
+   it: the dashes show through the mockup's transparent gaps. */
+.page-theme--rehladone .media {
+  position: relative;
+  isolation: isolate;
+  max-inline-size: 30rem;
+  margin-inline: auto;
+}
+.page-theme--rehladone section:has(> .wrap > .media) { padding-block: clamp(2rem, 4.5vw, 4rem); }
+.page-theme--rehladone .media::before {
+  content: '';
+  position: absolute;
+  inset-inline: -45%;
+  inset-block-start: 63%;
+  block-size: 2px;
+  background: repeating-linear-gradient(to right, var(--ink) 0 22px, transparent 22px 46px);
+  opacity: 0.34;
+}
+/* On the dark page the app's own screens are dark too: lift the band and put a
+   soft light behind the phones so their edges read. */
+html[data-theme='dark'] .page-theme--rehladone .media::after {
+  content: '';
+  position: absolute;
+  inset: 4% -12% 6%;
+  z-index: -1;
+  background: radial-gradient(58% 46% at 50% 48%, rgba(255, 255, 255, 0.16), transparent 72%);
+}
+html[data-theme='dark'] .page-theme--rehladone .media img {
+  filter: drop-shadow(0 0 34px rgba(255, 255, 255, 0.12));
+}
+
+/* A white button on the dark band: the page's ink is the fill, not a grey. */
+.page-theme--rehladone .dark .button--gold { background: #f5f5f2; color: #0e0e10; }
+.page-theme--rehladone .dark .button--gold:hover { filter: brightness(0.93); }
+
 /* Inside a company's world the gold call-to-action becomes the company's own
    fill, and the marks that sit on the dark band lighten with it. */
 .page-theme .button--gold { background: var(--accent-text); color: #ffffff; }

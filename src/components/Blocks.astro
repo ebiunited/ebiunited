@@ -14,7 +14,8 @@ const ground: Record<string, string> = {
   cta: 'dark',
   quote: 'sand',
 };
-const cls = ground[block.type] ?? 'white';
+const cls =
+  (block.type === 'media' && block.ground) || ground[block.type] || 'white';
 const delay = (i: number) => `${Math.min(i * 70, 280)}ms`;
 const entityOf = (hrefValue: string) =>
   hrefValue.includes('transport') ? 'egypt' : hrefValue.includes('smart') ? 'uae' : 'group';

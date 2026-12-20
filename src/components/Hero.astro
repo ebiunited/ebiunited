@@ -1,19 +1,43 @@
 ---
 import type { Locale, Page } from '../data/types';
+import { asset } from '../lib/url';
 
 interface Props { locale: Locale; page: Page; }
 const { locale, page } = Astro.props;
 ---
 
-<section class="phero">
+<section class:list={['phero', page.theme && `phero--${page.theme}`, page.heroImage && 'phero--media']}>
   <div class="phero-geo" aria-hidden="true">
     <span class="phero-line"></span>
     <span class="phero-cut"></span>
   </div>
   <div class="wrap wrap--wide phero-inner">
-    {page.eyebrow && <p class="eyebrow" data-reveal>{page.eyebrow}</p>}
-    <h1 data-reveal style="--delay:80ms">{page.h1}</h1>
-    {page.lede && <p class="phero-lede" data-reveal style="--delay:150ms">{page.lede}</p>}
+    <div class="phero-copy">
+      {page.heroLogo && (
+        <img
+          class="phero-logo"
+          src={asset(page.heroLogo.src)}
+          alt={page.heroLogo.alt}
+          width="1200"
+          height="1021"
+          decoding="async"
+          data-reveal
+        />
+      )}
+      {page.eyebrow && <p class="eyebrow" data-reveal>{page.eyebrow}</p>}
+      <h1 data-reveal style="--delay:80ms">{page.h1}</h1>
+      {page.lede && <p class="phero-lede" data-reveal style="--delay:150ms">{page.lede}</p>}
+    </div>
+    {page.heroImage && (
+      <figure class="phero-photo" data-reveal style="--delay:220ms">
+        <img
+          src={asset(page.heroImage.src)}
+          alt={page.heroImage.alt}
+          style={`object-position:${page.heroImage.focal ?? '50% 50%'}`}
+          decoding="async"
+        />
+      </figure>
+    )}
   </div>
 </section>
 
@@ -70,5 +94,72 @@ const { locale, page } = Astro.props;
     inset-inline: 0;
     block-size: 3px;
     background: linear-gradient(to right, var(--accent), transparent 42%);
+  }
+
+  /* A product page leads with its own mark, then the words. */
+  .phero-logo {
+    display: block;
+    inline-size: clamp(8.5rem, 12vw, 12rem);
+    block-size: auto;
+    margin-block-end: clamp(1.75rem, 3.5vw, 2.75rem);
+  }
+
+  /* Two columns when the hero carries a photograph: words at the start,
+     the picture at the end, cut on the corner the mark cuts. */
+  .phero--media .phero-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.56fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: center;
+  }
+  .phero-photo { margin: 0; }
+  .phero-photo img {
+    display: block;
+    inline-size: 100%;
+    aspect-ratio: 2 / 3;
+    max-block-size: 30rem;
+    object-fit: cover;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, var(--cut-lg) 100%, 0 calc(100% - var(--cut-lg)));
+  }
+  [dir='rtl'] .phero-photo img {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut-lg)), calc(100% - var(--cut-lg)) 100%, 0 100%);
+  }
+
+  @media (max-width: 900px) {
+    .phero--media .phero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .phero-photo img { aspect-ratio: 3 / 2; max-block-size: 17rem; }
+  }
+
+  /* Rehladone: the mark is a ring and a road, so the hero's geometry is the
+     road's dashed centre line and a large open ring, not the group's chamfer. */
+  .phero--rehladone .phero-cut { display: none; }
+  .phero--rehladone .phero-line { display: none; }
+  /* The lane line runs beside the photograph, in the gap, in either direction. */
+  .phero--rehladone .phero-photo { position: relative; }
+  .phero--rehladone .phero-photo::before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: calc(100% + clamp(1rem, 2.6vw, 2.4rem));
+    inline-size: 2px;
+    background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.32) 0 16px, transparent 16px 36px);
+  }
+  .phero--rehladone .phero-geo::before {
+    content: '';
+    position: absolute;
+    inset-block-start: clamp(-18rem, -20vw, -11rem);
+    inset-inline-end: clamp(-14rem, -16vw, -9rem);
+    inline-size: clamp(20rem, 34vw, 34rem);
+    aspect-ratio: 1;
+    border: clamp(10px, 1.4vw, 18px) solid rgba(255, 255, 255, 0.055);
+    border-radius: 50%;
+  }
+  .phero--rehladone::after {
+    block-size: 3px;
+    background: repeating-linear-gradient(to right, rgba(255, 255, 255, 0.55) 0 28px, transparent 28px 56px);
+  }
+  .phero--rehladone .phero-photo img { max-block-size: 33rem; }
+  @media (max-width: 900px) {
+    .phero--rehladone .phero-photo::before { display: none; }
   }
 </style>

@@ -208,7 +208,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'Where this sits',
         paragraphs: [
-          'These lines belong to the group’s energy division. The profile does not say which of the group’s companies contracts them, which certifications the division holds, or where the work has been delivered — so that is on the evidence page as an open item, not filled in here.',
+          'These lines are the energy division’s own. The company that contracts them, the certifications the division holds and the sites where the work has been delivered are not published yet, and are not filled in here.',
         ],
       },      {
         type: 'cta',
@@ -295,6 +295,7 @@ export const sectors: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'The app store links, coverage cities and launch date are not published on this site yet. They will be added when the operating company confirms them.',
+        tbc: 'rehladone-launch',
       },      {
         type: 'prose',
         heading: 'As the profile describes it',
@@ -312,60 +313,76 @@ export const sectors: Page[] = [
   },
   {
     slug: 'evidence',
-    title: 'Evidence — licences, entities and what can be verified',
+    title: 'Evidence — the documents behind the words',
     description:
-      'What EBI UNITED can evidence today: the companies, the Dubai licence number, the offices, and what is still to be published.',
+      'The documents a partner, a lender or a procurement team can ask for, and where each one stands today: the Dubai licence, the Egyptian registration, certifications, references and the company profile.',
     eyebrow: 'Evidence',
-    h1: 'What can be checked today.',
+    h1: 'The documents behind the words.',
     lede:
-      'A group is trusted for what can be verified, not for what it says about itself. This page lists what is verifiable now, and what is still missing.',
+      'What can be checked today, and what is still being assembled. Each entry says what the document is and where it stands.',
     blocks: [      {
         type: 'facts',
-        heading: 'Verifiable now',
+        heading: 'On the record',
         items: [
+          { label: 'Group brand', value: 'EBI UNITED' },
+          { label: 'Founded', value: '2020' },
+          { label: 'Dubai licence', value: '944507', note: 'Dubai licence register.' },
           { label: 'Egypt', value: 'Transportation and Logistics' },
           { label: 'United Arab Emirates', value: 'Smart Investment' },
-          { label: 'Group brand', value: 'EBI UNITED' },
-          { label: 'Dubai licence', value: '944507', note: 'Dubai licence register.' },
-          { label: 'Founded', value: '2020', note: 'As recorded in the company profile.' },
         ],
-      },      {
-        type: 'prose',
-        heading: 'Still to be published',
-        paragraphs: [
-          'Three things would make this page what it should be, and none of them can be invented: the names of clients who have agreed to be named, the certifications the companies actually hold, and reference projects with a date and a scope.',
-          'They are listed below as open items rather than filled with something plausible. A visitor can tell the difference, and so can a procurement team.',
-        ],
-      },      {
+      },
+      {
         type: 'list',
-        heading: 'Open items',
+        heading: 'Documents',
         items: [
-          { title: 'Client references', text: 'Names and projects, with each client’s written agreement.' },
-          { title: 'Certifications', text: 'ISO and sector certifications, with certificate numbers and issuing bodies.' },
-          { title: 'Project record', text: 'Selected contracts with dates, scope and outcome.' },
-          { title: 'Egyptian registration', text: 'The commercial registration number and tax registration for the Egyptian company.' },
-          { title: 'Leadership', text: 'Board and management names, once the group decides to publish them.' },
+          {
+            title: 'Dubai licence — 944507',
+            text: 'Issued to EBI Smart Investment L.L.C for holding and investment activity. Verifiable today in the Dubai licence register.',
+          },
+          {
+            title: 'Egyptian commercial registration',
+            text: 'Issued to the Egyptian operating company. The registration number and issue date are being added.',
+            tbc: 'egypt-registration',
+          },
+          {
+            title: 'Egyptian tax registration',
+            text: 'The tax card for the Egyptian operating company, with its number. Being added.',
+            tbc: 'egypt-tax',
+          },
+          {
+            title: 'Certifications',
+            text: 'ISO and sector certificates, each with its number and issuing body. Being added as each one is confirmed.',
+            tbc: 'certifications',
+          },
+          {
+            title: 'Client references',
+            text: 'Named clients and projects, published only with the client’s written agreement. Being assembled.',
+            tbc: 'client-references',
+          },
+          {
+            title: 'Project record',
+            text: 'Selected contracts with the date, the scope and the outcome. Being assembled.',
+            tbc: 'project-record',
+          },
+          {
+            title: 'Company profile',
+            text: 'The 2026 profile in Arabic and English. The current edition is being rebuilt on the new identity and will be downloadable here.',
+            tbc: 'profile-pdf',
+          },
         ],
-      },      {
+      },
+      {
         type: 'prose',
-        heading: 'The document this site is built from',
+        heading: 'How this page works',
         paragraphs: [
-          'The copy here comes from the group’s 2026 company profile: the about text, the mission and vision, the service areas, the Rehladone platform, and the Dubai contact details. It is the only public document the group has given us to work from.',
-          'That sets the boundary. A claim that is in the document appears on this site. A claim that is not in it does not, however ordinary it would be for a company to make it — and where a page needs a figure the document does not carry, the page says so rather than filling the gap.',
+          'A document appears here once it exists and can be handed to someone who asks. Until then the entry says so, in the same place, rather than leaving a gap a reader has to interpret.',
+          'Nothing on this page is a claim about capability. It is a list of paper: what the group holds, who issued it, and what it says.',
         ],
-      },      {
-        type: 'facts',
-        heading: 'What the document covers',
-        items: [
-          { label: 'Document', value: 'Company profile, 2026', note: 'Nine pages.' },
-          { label: 'Sections', value: 'About, mission and vision, services, Rehladone, contact' },
-          { label: 'Contact route', value: '+971 55 724 3353', note: 'info@ebiunited.com' },
-          { label: 'Website', value: 'ebiunited.com' },
-        ],
-      },      {
+      },
+      {
         type: 'cta',
-        heading: 'Need a document we have not published?',
-        text: 'Licences, registration certificates and references can be provided directly for a tender or a due-diligence file.',
+        heading: 'Need a document for a tender?',
+        text: 'Licences, registration certificates, insurance and references can be sent directly, under confidentiality if the process requires it.',
         primary: { label: 'Request documents', href: '/contact' },
         secondary: { label: 'Investor information', href: '/investors' },
       },
@@ -375,11 +392,11 @@ export const sectors: Page[] = [
     slug: 'investors',
     title: 'Investor relations',
     description:
-      'Investor information for EBI UNITED: group structure, investment approach, and the route for institutional enquiries.',
+      'Investor information for EBI UNITED: what the group invests in, how decisions are taken, the documents available, and the route for institutional enquiries.',
     eyebrow: 'Investors',
     h1: 'Investor relations',
     lede:
-      'How the group is structured, what it invests in, and who to speak to about a position, a partnership or a project.',
+      'What the group invests in, how an investment is decided, and who to speak to about a position, a partnership or a project.',
     blocks: [      {
         type: 'media',
         caption: 'Towers and a construction crane over a financial district.',
@@ -391,19 +408,12 @@ export const sectors: Page[] = [
         placeholder: 'The group’s own figures, presented where an investor can check them.',
       },
       {
-        type: 'prose',
-        heading: 'The structure in one paragraph',
-        paragraphs: [
-          'EBI UNITED is the group brand. The operating work sits in the companies named on the group page: transportation and logistics covers freight and passenger transport by land, sea and air; smart investment covers holding and investment activity. Technology and communications are delivered as a shared capability across both rather than as a separate entity.',
-        ],
-      },
-      {
         type: 'cards',
         heading: 'For investors',
         columns: 2,
         items: [
-          { title: 'Group profile', text: 'The company profile document, in English and Arabic, is being rebuilt on the current identity and will be downloadable here.', pending: true },
-          { title: 'Governance', text: 'Board composition, decision rights and reporting lines will be published once the group confirms them.', pending: true },
+          { title: 'Group profile', text: 'The company profile document, in English and Arabic, is being rebuilt on the current identity and will be downloadable here.', pending: true, tbc: 'profile-pdf' },
+          { title: 'Governance', text: 'Board composition, decision rights and reporting lines will be published once the group confirms them.', pending: true, tbc: 'governance' },
         ],
       },
       {

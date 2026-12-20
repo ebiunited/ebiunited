@@ -167,6 +167,7 @@ export const core: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'Board and leadership names, and the group’s registered holding entity, are not published yet. Both are marked for confirmation before the site goes on a public domain.',
+        tbc: 'leadership',
       },      {
         type: 'prose',
         heading: 'In the group’s own words',
@@ -178,7 +179,7 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'Mission and vision',
         paragraphs: [
-          'The mission, as stated in the 2026 company profile: to deliver solutions across energy, technology and logistics, and through innovation and partnership to help clients reach operational excellence while contributing to sustainable and inclusive economic growth.',
+          'The mission: to deliver solutions across energy, technology and logistics, and through innovation and partnership to help clients reach operational excellence while contributing to sustainable and inclusive economic growth.',
           'The vision: to be a global authority in next-generation digital services and intelligent systems, with integrated solutions that drive social impact, economic growth and environmental responsibility across local and international markets.',
         ],
       },      {
@@ -248,6 +249,7 @@ export const core: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'Fleet details, vessel classes, annual tonnage and the Egyptian commercial registration number are not published here yet. They are the first items to add once the company confirms the figures — a number with no source behind it is worse than no number.',
+        tbc: 'transport-fleet',
       },      {
         type: 'prose',
         heading: 'The division’s own description',
@@ -320,11 +322,12 @@ export const core: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'The current portfolio is not published. Holdings will be listed here once the company decides which positions it is willing to name in public.',
+        tbc: 'investment-portfolio',
       },      {
         type: 'prose',
         heading: 'Investment activity',
         paragraphs: [
-          'The group invests in strategic projects across construction, infrastructure and technology, partnering with clients to fund and develop scalable ventures. The measure stated in the profile is sustainable growth and long-term impact.',
+          'The group invests in strategic projects across construction, infrastructure and technology, partnering with clients to fund and develop scalable ventures. The measure it sets itself is sustainable growth and long-term impact.',
         ],
       },      {
         type: 'cta',
@@ -388,7 +391,7 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'The division',
         paragraphs: [
-          'Technology and communications is described in the profile as building digital platforms for individuals and organisations, to streamline how they operate and to serve the community. The stated emphasis is user-centric design and environmentally responsible implementation, with social impact and operational efficiency treated as the same goal rather than a trade-off.',
+          'Technology and communications builds digital platforms for individuals and organisations, to simplify how they work and to serve the community around them. The work starts from the user and from an implementation that is responsible environmentally, treating social impact and operational efficiency as one goal rather than a trade-off.',
           'The division is delivered across both companies rather than as a separate entity, which is why it appears on this site as a capability and not as a company.',
         ],
       },      {

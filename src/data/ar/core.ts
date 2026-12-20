@@ -164,6 +164,7 @@ export const core: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'لم تُنشر بعد أسماء مجلس الإدارة والقيادة، ولا الكيان القابض المسجّل للمجموعة. وستُضاف هنا عند تأكيدها، قبل إطلاق الموقع على نطاقه.',
+        tbc: 'leadership',
       },      {
         type: 'prose',
         heading: 'بكلمات المجموعة نفسها',
@@ -245,6 +246,7 @@ export const core: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'لم تُنشر بعد تفاصيل الأسطول وأنواع السفن والحمولة السنوية ورقم السجل التجاري المصري. وهي أول ما يُضاف هنا بعد أن تؤكد الشركة أرقامها، لأن رقمًا بلا مصدر أسوأ من غياب الرقم.',
+        tbc: 'transport-fleet',
       },      {
         type: 'prose',
         heading: 'كما تصف الشركة عملها',
@@ -316,6 +318,7 @@ export const core: Page[] = [
         type: 'notice',
         tone: 'pending',
         text: 'لم تُنشر المحفظة الحالية بعد. وستُدرج الاستثمارات هنا حين تقرر الشركة أي المراكز تقبل تسميتها علنًا.',
+        tbc: 'investment-portfolio',
       },      {
         type: 'prose',
         heading: 'النشاط الاستثماري',

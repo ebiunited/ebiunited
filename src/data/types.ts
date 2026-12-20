@@ -26,7 +26,7 @@ export interface FactsBlock {
   type: 'facts';
   heading?: string;
   intro?: string;
-  items: { label: string; value: string; note?: string }[];
+  items: { label: string; value: string; note?: string; tbc?: string }[];
 }
 
 export interface CardsBlock {
@@ -41,6 +41,8 @@ export interface CardsBlock {
     tag?: string;
     /** Renders a small placeholder flag on the card. */
     pending?: boolean;
+    /** Placeholder key: the fact still needed before this card can be finished. */
+    tbc?: string;
   }[];
 }
 
@@ -48,7 +50,7 @@ export interface ListBlock {
   type: 'list';
   heading?: string;
   intro?: string;
-  items: { title: string; text?: string }[];
+  items: { title: string; text?: string; tbc?: string }[];
 }
 
 export interface EntitiesBlock {
@@ -99,6 +101,8 @@ export interface NoticeBlock {
   type: 'notice';
   text: string;
   tone?: 'pending' | 'info';
+  /** Placeholder key: the fact still needed before this notice can be removed. */
+  tbc?: string;
 }
 
 export interface CtaBlock {

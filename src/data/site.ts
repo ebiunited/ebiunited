@@ -49,16 +49,6 @@ export const contact = {
     website: 'ebiunited.com',
     websiteUrl: 'https://ebiunited.com',
   },
-  egypt: {
-    label: { en: 'Cairo office', ar: 'مكتب القاهرة' },
-    lines: {
-      en: ['49 Abbas El Akkad Street', 'Nasr City, Cairo, Egypt'],
-      ar: ['٤٩ شارع عباس العقاد', 'مدينة نصر، القاهرة، مصر'],
-    },
-    email: 'info@ebiunited.com',
-    /** Recorded in the public register cited in the December 2026 review. */
-    source: 'public-record',
-  },
 };
 
 /** Registry facts used on the entity pages. */

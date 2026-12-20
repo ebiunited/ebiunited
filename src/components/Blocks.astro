@@ -57,18 +57,22 @@ const entityOf = (hrefValue: string) =>
 {block.type === 'cards' && (
   <section class:list={['section', cls]}>
     <div class="wrap">
-      {block.heading && <h2 class="h2" data-reveal>{block.heading}</h2>}
-      {block.intro && <p class="lede" data-reveal>{block.intro}</p>}
-      <div class:list={['cards', `cards--${block.columns ?? 3}`]}>
-        {block.items.map((item, i) => (
-          <article class:list={['card', item.tag && /Egypt|مصر/.test(item.tag) ? 'card--egypt' : item.tag && /UAE|Emirates|الإمارات/.test(item.tag) ? 'card--uae' : '']} data-reveal style={`--delay:${delay(i)}`}>
-            {item.tag && <p class="card-tag">{item.tag}</p>}
-            <h3>{item.title}</h3>
-            {item.text.split('\n').map((line) => <p dir="auto">{line}</p>)}
-            {item.pending && <p class="card-pending">{t.pending}</p>}
-            {item.href && <a class="card-link" href={href(item.href, locale)}>{t.readMore}<span aria-hidden="true">→</span></a>}
-          </article>
-        ))}
+      <div class:list={['cards-block', block.items.length === 1 && 'split']}>
+        <div class="cards-head">
+          {block.heading && <h2 class="h2" data-reveal>{block.heading}</h2>}
+          {block.intro && <p class="lede" data-reveal>{block.intro}</p>}
+        </div>
+        <div class:list={['cards', `cards--${block.columns ?? 3}`, block.items.length === 1 && 'cards--single']}>
+          {block.items.map((item, i) => (
+            <article class:list={['card', item.tag && /Egypt|مصر/.test(item.tag) ? 'card--egypt' : item.tag && /UAE|Emirates|الإمارات/.test(item.tag) ? 'card--uae' : '']} data-reveal style={`--delay:${delay(i)}`}>
+              {item.tag && <p class="card-tag">{item.tag}</p>}
+              <h3>{item.title}</h3>
+              {item.text.split('\n').map((line) => <p dir="auto">{line}</p>)}
+              {item.pending && <p class="card-pending">{t.pending}</p>}
+              {item.href && <a class="card-link" href={href(item.href, locale)}>{t.readMore}<span aria-hidden="true">→</span></a>}
+            </article>
+          ))}
+        </div>
       </div>
     </div>
   </section>
@@ -264,6 +268,17 @@ const entityOf = (hrefValue: string) =>
   .cards--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .cards--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  /* A block with one card keeps the card's designed width and lets it stand alone. */
+  .cards--single { grid-template-columns: minmax(0, 1fr); }
+  /* A block carrying one card reads as a split section: heading at the left, the card in the text column. */
+  .cards-block.split {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(1.5rem, 5vw, 5rem);
+    align-items: start;
+  }
+  .cards-block.split .h2 { margin-block-end: 0; }
+  .cards-block.split .cards { margin-block-start: 0; }
   .card {
     display: flex;
     flex-direction: column;
@@ -436,7 +451,7 @@ const entityOf = (hrefValue: string) =>
   .cta-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: flex-end; }
 
   @media (max-width: 860px) {
-    .split, .cta { grid-template-columns: minmax(0, 1fr); }
+    .split, .cards-block.split, .cta { grid-template-columns: minmax(0, 1fr); }
     .entities { grid-template-columns: minmax(0, 1fr); }
     .cards--3, .cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .sector-index a { grid-template-columns: 2.5rem minmax(0, 1fr); grid-template-areas: 'num title' '. text'; row-gap: 0.5rem; }

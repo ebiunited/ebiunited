@@ -434,11 +434,11 @@ export const sectors: Page[] = [
   },
   {
     slug: 'contact',
-    title: 'Contact EBI UNITED — Cairo and Dubai',
+    title: 'Contact EBI UNITED — Dubai',
     description:
       'Contact EBI UNITED: transportation and logistics for shipping, chartering and freight, smart investment for investment and group enquiries.',
     eyebrow: 'Contact',
-    h1: 'Two offices, one route in.',
+    h1: 'One office, one route in.',
     lede:
       'Tell us which company the enquiry belongs to, or send it to the group and it will be routed.',
     blocks: [      {
@@ -453,18 +453,13 @@ export const sectors: Page[] = [
       },
       {
         type: 'cards',
-        heading: 'Offices',
+        heading: 'Office',
         columns: 2,
         items: [
           {
             title: 'Dubai office',
             text: 'Investment, holding activity and group enquiries.\n+971 55 724 3353\ninfo@ebiunited.com',
             tag: 'United Arab Emirates',
-          },
-          {
-            title: 'Cairo office',
-            text: 'Freight, passengers, chartering and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo',
-            tag: 'Egypt',
           },
         ],
       },
@@ -518,7 +513,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'Controller',
         paragraphs: [
-          'The company responsible for the data depends on which office you dealt with: E B I Smart Investment L.L.C in Dubai, or E B I for Transportation and Logistics Services in Cairo. Registered details for both are being added to this page.',
+          'The company responsible for the data is E B I Smart Investment L.L.C in Dubai. Its registered details are being added to this page.',
         ],
       },
     ],

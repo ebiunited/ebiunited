@@ -25,7 +25,7 @@ export const sectors: Page[] = [
         items: [
           {
             title: 'Transportation and logistics',
-            text: 'Ship chartering and road transport, coordinated between port, warehouse and site, with the documents that let cargo move.',
+            text: 'Freight by sea, air and road, coordinated between port, warehouse and site, with the documents that let it move.',
             href: '/sectors/transportation',
           },
           {
@@ -50,11 +50,11 @@ export const sectors: Page[] = [
     slug: 'sectors/transportation',
     title: 'Transportation and logistics',
     description:
-      'Ship chartering, road transport and logistics coordination: moving goods and equipment between port, warehouse and site, with the documents handled.',
+      'Freight by sea, air and road, and logistics coordination: moving goods, equipment and people between port, warehouse and site, with the documents handled.',
     eyebrow: 'Sector',
     h1: 'Transportation and logistics',
     lede:
-      'A vessel chosen for the cargo, and the distance between the port and the site kept short. Chartering, road transport and the paperwork that lets both move.',
+      'A load moved by the mode that fits it, and the distance between port, warehouse and site kept short. Chartering, road and air freight, and the paperwork that lets them move.',
     blocks: [
       {
         type: 'media',
@@ -93,7 +93,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'The chartering and contract side',
         paragraphs: [
-          'The group’s transport and logistics work runs on two things. Ship chartering is customised for individual projects, so each task gets the vessel it actually needs rather than the nearest available one. Alongside it sit transportation and shipping contracts for the oil and gas industry, where the group’s stated priorities are efficiency and reliability, and where a missed sailing is a stopped operation.',
+          'The group’s transport and logistics work runs on two things. Each movement is built around the load: a vessel chartered for a single project when the cargo calls for it, and road or air freight on the same job when that is what the route needs. Alongside it sit transportation and shipping contracts for the oil and gas industry, where the group’s stated priorities are efficiency and reliability, and where a missed sailing is a stopped operation.',
         ],
       },
       {
@@ -394,7 +394,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'The structure in one paragraph',
         paragraphs: [
-          'EBI UNITED is the group brand. The operating work sits in the companies named on the group page: transportation and logistics covers shipping, transport and freight; smart investment covers holding and investment activity. Technology and communications are delivered as a shared capability across both rather than as a separate entity.',
+          'EBI UNITED is the group brand. The operating work sits in the companies named on the group page: transportation and logistics covers freight and passenger transport by land, sea and air; smart investment covers holding and investment activity. Technology and communications are delivered as a shared capability across both rather than as a separate entity.',
         ],
       },
       {
@@ -453,7 +453,7 @@ export const sectors: Page[] = [
           },
           {
             title: 'Cairo office',
-            text: 'Shipping, chartering, transport and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo\n+20 115 085 9031',
+            text: 'Freight, passengers, chartering and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo\n+20 115 085 9031',
             tag: 'Egypt',
           },
         ],
@@ -470,7 +470,7 @@ export const sectors: Page[] = [
         type: 'form',
         heading: 'Send an enquiry',
         intro:
-          'Pick the topic and the message is addressed to the field that handles it — transportation and logistics for shipping, transport and energy; smart investment for investment, technology and group enquiries.',
+          'Pick the topic and the message is addressed to the field that handles it — transportation and logistics for freight, passengers and energy; smart investment for investment, technology and group enquiries.',
         note:
           'This form composes the message in your own email app and sends it from your address. Nothing is stored on this site, which is why it works without a server or a third-party form service. A form that posts directly to the group can replace it later without changing this page.',
       },

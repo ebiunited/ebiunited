@@ -70,7 +70,7 @@ export const more: Page[] = [
         type: 'prose',
         heading: 'Sending an application anyway',
         paragraphs: [
-          'Speculative applications are read. Send a CV and two lines on what you have done that is relevant to the work — a route you ran, a plant you maintained, a system you shipped — to info@ebicompany.com, and put the role or discipline in the subject line.',
+          'Speculative applications are read. Send a CV and two lines on what you have done that is relevant to the work — a route you ran, a plant you maintained, a system you shipped — to info@ebiunited.com, and put the role or discipline in the subject line.',
           'Applications go to the field that would employ you: transportation and logistics for shipping, transport and freight, smart investment for holding and investment. Say which in your message.',
         ],
       },

@@ -55,7 +55,7 @@ export const home = {
       { name: 'Zinati Beauty', file: 'logos/zina-mask.png', ratio: '1096 / 260', note: '' },
       { name: 'Arabian Village Trading', file: 'logos/avt-logo.svg', ratio: '766 / 166', note: '' },
       { name: 'FAV STAR', file: 'logos/favstar-mask.png', ratio: '944 / 231', note: '' },
-      { name: 'Yumnat', file: '', ratio: '3 / 1', note: 'reserved' },
+      { name: 'Yumnat', file: 'logos/yumnat-mask.png', ratio: '1148 / 386', note: '' },
     ],
     clients: {
       label: 'Clients',
@@ -199,7 +199,7 @@ export const home = {
       text: 'Transportation and logistics for shipping, chartering and freight. Smart investment for holding and investment activity. Either route reaches the group.',
       cta: 'Contact the group',
       phone: '+971 55 724 3353',
-      email: 'info@ebicompany.com',
+      email: 'info@ebiunited.com',
     },
   },
   ar: {
@@ -255,7 +255,7 @@ export const home = {
       { name: 'Zinati Beauty', file: 'logos/zina-mask.png', ratio: '1096 / 260', note: '' },
       { name: 'Arabian Village Trading', file: 'logos/avt-logo.svg', ratio: '766 / 166', note: '' },
       { name: 'FAV STAR', file: 'logos/favstar-mask.png', ratio: '944 / 231', note: '' },
-      { name: 'يُمنات', file: '', ratio: '3 / 1', note: 'reserved' },
+      { name: 'Yumnat', file: 'logos/yumnat-mask.png', ratio: '1148 / 386', note: '' },
     ],
     clients: {
       label: 'العملاء',
@@ -399,7 +399,7 @@ export const home = {
       text: 'للشحن والنقل والخدمات اللوجستية مسار واحد، وللاستثمار والأنشطة القابضة مسار آخر، وكلاهما يصل إلى المجموعة.',
       cta: 'تواصل مع المجموعة',
       phone: '+971 55 724 3353',
-      email: 'info@ebicompany.com',
+      email: 'info@ebiunited.com',
     },
   },
 } as const;

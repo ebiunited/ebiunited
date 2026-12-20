@@ -19,12 +19,12 @@ export const core: Page[] = [
           {
             title: 'Shipping and chartering',
             text: 'Vessel chartering shaped around a single project, from the cargo to the route.',
-            href: '/sectors/shipping',
+            href: '/sectors/transportation',
           },
           {
             title: 'Transport and logistics',
             text: 'Moving goods and equipment by road, with the paperwork and the schedule handled.',
-            href: '/sectors/transport',
+            href: '/sectors/transportation',
           },
           {
             title: 'Energy',
@@ -259,7 +259,7 @@ export const core: Page[] = [
         heading: 'Shipping or moving something?',
         text: 'Send the cargo, the route and the date. The answer comes back with a vessel and a price, or with the reason it cannot be done.',
         primary: { label: 'Contact Transportation and Logistics', href: '/contact' },
-        secondary: { label: 'Shipping and chartering', href: '/sectors/shipping' },
+        secondary: { label: 'Shipping and chartering', href: '/sectors/transportation' },
       },
     ],
   },

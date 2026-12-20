@@ -359,7 +359,7 @@ export const sectors: Page[] = [
         items: [
           { label: 'Document', value: 'Company profile, 2026', note: 'Nine pages.' },
           { label: 'Sections', value: 'About, mission and vision, services, Rehladone, contact' },
-          { label: 'Contact route', value: '+971 55 724 3353', note: 'info@ebicompany.com' },
+          { label: 'Contact route', value: '+971 55 724 3353', note: 'info@ebiunited.com' },
           { label: 'Website', value: 'ebiunited.com' },
         ],
       },      {
@@ -448,7 +448,7 @@ export const sectors: Page[] = [
         items: [
           {
             title: 'Dubai office',
-            text: 'Investment, holding activity and group enquiries.\n+971 55 724 3353\ninfo@ebicompany.com',
+            text: 'Investment, holding activity and group enquiries.\n+971 55 724 3353\ninfo@ebiunited.com',
             tag: 'United Arab Emirates',
           },
           {
@@ -501,7 +501,7 @@ export const sectors: Page[] = [
         type: 'prose',
         heading: 'Your rights',
         paragraphs: [
-          'You can ask what personal data the group holds about you, ask for a copy, ask for a correction, or ask for it to be deleted. Write to info@ebicompany.com and say what you want; the request is answered by the office that holds the data.',
+          'You can ask what personal data the group holds about you, ask for a copy, ask for a correction, or ask for it to be deleted. Write to info@ebiunited.com and say what you want; the request is answered by the office that holds the data.',
         ],
       },
       {

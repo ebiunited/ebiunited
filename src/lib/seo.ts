@@ -28,7 +28,7 @@ export function organizationSchema(locale: Locale) {
       {
         '@type': 'ContactPoint',
         telephone: '+971557243353',
-        email: 'info@ebicompany.com',
+        email: 'info@ebiunited.com',
         contactType: 'business enquiries',
         areaServed: ['EG', 'AE'],
         availableLanguage: ['en', 'ar'],
@@ -156,7 +156,7 @@ export function companySchema(
       {
         '@type': 'ContactPoint',
         contactType: 'business enquiries',
-        email: 'info@ebicompany.com',
+        email: 'info@ebiunited.com',
         availableLanguage: ['en', 'ar'],
       },
     ],

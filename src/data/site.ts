@@ -45,7 +45,7 @@ export const contact = {
     label: { en: 'Dubai office', ar: 'مكتب دبي' },
     lines: { en: ['Dubai, United Arab Emirates'], ar: ['دبي، الإمارات العربية المتحدة'] },
     phone: '+971 55 724 3353',
-    email: 'info@ebicompany.com',
+    email: 'info@ebiunited.com',
     website: 'ebiunited.com',
     websiteUrl: 'https://ebiunited.com',
   },
@@ -56,7 +56,7 @@ export const contact = {
       ar: ['٤٩ شارع عباس العقاد', 'مدينة نصر، القاهرة، مصر'],
     },
     phone: '+20 115 085 9031',
-    email: 'info@ebicompany.com',
+    email: 'info@ebiunited.com',
     /** Recorded in the public register cited in the December 2026 review. */
     source: 'public-record',
   },

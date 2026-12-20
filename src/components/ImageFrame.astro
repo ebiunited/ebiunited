@@ -4,7 +4,6 @@ import { asset } from '../lib/url';
 
 interface Props {
   ratio: string;
-  note?: string;
   alt: string;
   cut?: 'start' | 'end' | 'both' | 'none';
   label?: string;
@@ -17,7 +16,7 @@ interface Props {
   /** Where the image came from, for the tracker. Written as a data attribute, never shown. */
   provenance?: string;
 }
-const { ratio, note, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%', fit = 'cover', provenance } = Astro.props;
+const { ratio, alt, cut = 'end', label = 'Reserved', src, focal = '50% 50%', fit = 'cover', provenance } = Astro.props;
 const [w, h] = ratio.split('/').map(Number);
 ---
 
@@ -33,7 +32,6 @@ const [w, h] = ratio.split('/').map(Number);
       </>
     )}
   </div>
-  {note && <figcaption class="frame-caption">{note}</figcaption>}
 </figure>
 
 <style>
@@ -113,12 +111,5 @@ const [w, h] = ratio.split('/').map(Number);
     object-fit: var(--fit, cover);
     object-position: var(--focal, 50% 50%);
     display: block;
-  }
-  .frame-caption {
-    margin-block-start: 0.75rem;
-    font-size: 0.8125rem;
-    line-height: 1.5;
-    color: var(--ink-muted);
-    max-inline-size: 52ch;
   }
 </style>

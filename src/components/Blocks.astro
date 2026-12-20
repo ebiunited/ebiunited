@@ -145,7 +145,6 @@ const entityOf = (hrefValue: string) =>
       <figure class="media" data-reveal>
         <ImageFrame
           ratio={block.ratio ?? '16/9'}
-          note={block.src ? undefined : block.placeholder}
           alt={block.alt}
           cut={block.side === 'start' ? 'start' : 'end'}
           label={t.placeholder}
@@ -154,7 +153,6 @@ const entityOf = (hrefValue: string) =>
           fit={block.fit}
           provenance={block.provenance}
         />
-        <figcaption>{block.caption}</figcaption>
       </figure>
     </div>
   </section>
@@ -387,7 +385,6 @@ const entityOf = (hrefValue: string) =>
   /* A page's own photograph runs the full measure: the frame's usual height cap
      would shrink it to a narrow band beside empty space. */
   .media :global(.frame-plate) { max-block-size: none; }
-  .media figcaption { margin-block-start: 0.85rem; font-size: 0.8125rem; color: var(--ink-muted); max-inline-size: 60ch; }
 
   /* Quote */
   blockquote { margin: 0; }

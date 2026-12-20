@@ -198,7 +198,10 @@ html[data-theme='dark'] .page-theme--rehladone {
 .page-theme--rehladone .media::before {
   content: '';
   position: absolute;
-  inset-inline: -45%;
+  /* The dashes run past the mockup but never past the page: 45% of the figure
+     on a wide screen, and on a phone no more than the gap between the figure
+     and the viewport edge. */
+  inset-inline: max(-45%, calc(50% - 50vw));
   inset-block-start: 63%;
   block-size: 2px;
   background: repeating-linear-gradient(to right, var(--ink) 0 22px, transparent 22px 46px);
@@ -209,7 +212,7 @@ html[data-theme='dark'] .page-theme--rehladone {
 html[data-theme='dark'] .page-theme--rehladone .media::after {
   content: '';
   position: absolute;
-  inset: 4% -12% 6%;
+  inset: 4% max(-12%, calc(50% - 50vw)) 6%;
   z-index: -1;
   background: radial-gradient(58% 46% at 50% 48%, rgba(255, 255, 255, 0.16), transparent 72%);
 }

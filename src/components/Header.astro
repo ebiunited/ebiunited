@@ -202,11 +202,12 @@ const isCurrent = (h: string) => h === here;
     gap: 0.75rem;
     text-decoration: none;
     color: var(--header-ink);
-    flex: none;
+    flex: 0 1 auto;
+    min-inline-size: 0;
     transition: color 260ms var(--ease);
   }
   :global(.brand-mark) { inline-size: clamp(84px, 9vw, 104px); block-size: auto; color: var(--header-ink); transition: color 260ms var(--ease); }
-  .brand-lockup { display: flex; flex-direction: column; gap: 0.15em; }
+  .brand-lockup { display: flex; flex-direction: column; gap: 0.15em; min-inline-size: 0; overflow: hidden; }
   .brand-tagline {
     font-size: 0.6875rem;
     line-height: 1.2;
@@ -223,6 +224,8 @@ const isCurrent = (h: string) => h === here;
     letter-spacing: 0.16em;
     text-transform: uppercase;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   html[lang='ar'] .brand-name {
     font-family: var(--font-arabic);
@@ -343,6 +346,13 @@ const isCurrent = (h: string) => h === here;
     :global(.brand-mark) { inline-size: 62px; }
     .header-inner { min-block-size: 64px; gap: 0.75rem; }
     .header-tools { gap: 0.5rem; }
+  }
+  /* Below 400 the controls need the whole bar: the mark carries the name, so
+     the lockup steps aside rather than pushing the switch and menu off-screen. */
+  @media (max-width: 400px) {
+    .brand-lockup { display: none; }
+    .lang { padding: 0.35rem 0.5rem; }
+    .menu-toggle { padding: 0.45rem 0.55rem; }
   }
   @media (min-width: 961px) {
     .mobile-menu { display: none !important; }

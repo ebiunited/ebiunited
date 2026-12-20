@@ -463,7 +463,7 @@ export const sectors: Page[] = [
           },
           {
             title: 'Cairo office',
-            text: 'Freight, passengers, chartering and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo\n+20 115 085 9031',
+            text: 'Freight, passengers, chartering and logistics.\n49 Abbas El Akkad Street, Nasr City, Cairo',
             tag: 'Egypt',
           },
         ],

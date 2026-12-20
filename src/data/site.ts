@@ -55,7 +55,6 @@ export const contact = {
       en: ['49 Abbas El Akkad Street', 'Nasr City, Cairo, Egypt'],
       ar: ['٤٩ شارع عباس العقاد', 'مدينة نصر، القاهرة، مصر'],
     },
-    phone: '+20 115 085 9031',
     email: 'info@ebiunited.com',
     /** Recorded in the public register cited in the December 2026 review. */
     source: 'public-record',

@@ -50,7 +50,7 @@ export interface ListBlock {
   type: 'list';
   heading?: string;
   intro?: string;
-  items: { title: string; text?: string; tbc?: string }[];
+  items: { title: string; text?: string; tbc?: string; href?: string; file?: string; download?: string }[];
 }
 
 export interface EntitiesBlock {

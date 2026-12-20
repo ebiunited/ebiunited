@@ -363,8 +363,9 @@ export const sectors: Page[] = [
           },
           {
             title: 'الملف التعريفي للشركة',
-            text: 'ملف 2026 بالعربية والإنجليزية. ونعيد بناء النسخة الحالية على الهوية الجديدة، وستكون قابلة للتنزيل من هنا.',
-            tbc: 'profile-pdf',
+            text: 'ملف 2026 بالعربية والإنجليزية، منشور على الهوية الحالية، وينزل كملف PDF.',
+            file: 'downloads/ebi-united-profile-ar.pdf',
+            download: 'EBI-UNITED-Company-Profile-2026-AR.pdf',
           },
         ],
       },
@@ -408,7 +409,7 @@ export const sectors: Page[] = [
         heading: 'للمستثمرين',
         columns: 2,
         items: [
-          { title: 'الملف التعريفي للمجموعة', text: 'الملف التعريفي بالعربية والإنجليزية، ونعيد بناءه على الهوية الحالية، وسيكون قابلًا للتنزيل هنا.', pending: true, tbc: 'profile-pdf' },
+          { title: 'الملف التعريفي للمجموعة', text: 'الملف التعريفي للشركة لعام 2026، بالعربية والإنجليزية، منشور على الهوية الحالية.', file: 'downloads/ebi-united-profile-ar.pdf', download: 'EBI-UNITED-Company-Profile-2026-AR.pdf' },
           { title: 'الحوكمة', text: 'تشكيل المجلس وصلاحيات القرار وخطوط التقارير، وننشرها عندما تؤكدها المجموعة.', pending: true, tbc: 'governance' },
         ],
       },

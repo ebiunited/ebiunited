@@ -121,6 +121,7 @@ export const ui = {
     breadcrumb: 'Breadcrumb',
     onThisPage: 'On this page',
     switchTo: 'Switch language',
+    download: 'Download the PDF',
   },
   ar: {
     langName: 'العربية',
@@ -139,5 +140,6 @@ export const ui = {
     breadcrumb: 'مسار التنقّل',
     onThisPage: 'في هذه الصفحة',
     switchTo: 'تغيير اللغة',
+    download: 'تنزيل الملف',
   },
 } as const;

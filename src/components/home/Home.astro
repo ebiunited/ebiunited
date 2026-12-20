@@ -13,6 +13,18 @@ const ar = locale === 'ar';
 // Neutral placeholder marks for the client band. Real client logos replace these
 // one at a time; the band, its timing and its reduced-motion behaviour stay.
 const MARKS = [0, 1, 2, 3, 4, 5];
+// The company profile, one file per language, served from this site.
+const PROFILE = ar
+  ? {
+      file: 'downloads/ebi-united-profile-ar.pdf',
+      name: 'EBI-UNITED-Company-Profile-2026-AR.pdf',
+      label: 'الملف التعريفي للشركة (PDF، 2.8 ميجابايت)',
+    }
+  : {
+      file: 'downloads/ebi-united-profile-en.pdf',
+      name: 'EBI-UNITED-Company-Profile-2026-EN.pdf',
+      label: 'Company profile (PDF, 3.0 MB)',
+    };
 ---
 
 <div class="home">
@@ -26,6 +38,10 @@ const MARKS = [0, 1, 2, 3, 4, 5];
       <div class="hero-actions">
         <a class="btn btn--solid" href={href('/contact', locale)}>{c.cta}</a>
         <a class="btn btn--line" href={href('/evidence', locale)}>{c.cta2}</a>
+        <a class="hero-download" href={asset(PROFILE.file)} download={PROFILE.name}>
+          {PROFILE.label}
+          <span aria-hidden="true">↓</span>
+        </a>
       </div>
     </div>
     <div class="wrap wrap--wide">
@@ -209,7 +225,20 @@ const MARKS = [0, 1, 2, 3, 4, 5];
   :global(html.home-ready) .hero h1 .l > span { transform: none; }
   .hero h1 .l:nth-child(2) > span { color: var(--accent); }
   .hero-lede { margin: clamp(1.5rem, 3vw, 2.25rem) 0 0; max-inline-size: 62ch; font-size: clamp(1rem, 1.5vw, 1.1875rem); line-height: 1.6; color: var(--ink-inverse-muted); }
-  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block-start: clamp(1.5rem, 3vw, 2.25rem); }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-block-start: clamp(1.5rem, 3vw, 2.25rem); }
+  .hero-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-inline-start: 0.35rem;
+    font-size: var(--step--1);
+    color: var(--ink-inverse-muted);
+    text-decoration: none;
+    border-block-end: 1px solid var(--line-inverse);
+    padding-block-end: 0.12rem;
+  }
+  .hero-download:hover { color: var(--ink-inverse); border-block-end-color: var(--ink-inverse); }
+  .hero-download span { color: var(--accent); }
 
   .facts { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: clamp(2.5rem, 6vw, 4.5rem) 0 0; border-block-start: 1px solid var(--line-inverse); padding-block-start: 1rem; }
   .facts > div { padding-inline-end: 1rem; }

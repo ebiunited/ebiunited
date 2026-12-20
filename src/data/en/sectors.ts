@@ -366,8 +366,9 @@ export const sectors: Page[] = [
           },
           {
             title: 'Company profile',
-            text: 'The 2026 profile in Arabic and English. The current edition is being rebuilt on the new identity and will be downloadable here.',
-            tbc: 'profile-pdf',
+            text: 'The 2026 profile, in Arabic and English, published on the current identity. It downloads as a PDF.',
+            file: 'downloads/ebi-united-profile-en.pdf',
+            download: 'EBI-UNITED-Company-Profile-2026-EN.pdf',
           },
         ],
       },
@@ -412,7 +413,7 @@ export const sectors: Page[] = [
         heading: 'For investors',
         columns: 2,
         items: [
-          { title: 'Group profile', text: 'The company profile document, in English and Arabic, is being rebuilt on the current identity and will be downloadable here.', pending: true, tbc: 'profile-pdf' },
+          { title: 'Group profile', text: 'The 2026 company profile, in Arabic and English, published on the current identity.', file: 'downloads/ebi-united-profile-en.pdf', download: 'EBI-UNITED-Company-Profile-2026-EN.pdf' },
           { title: 'Governance', text: 'Board composition, decision rights and reporting lines will be published once the group confirms them.', pending: true, tbc: 'governance' },
         ],
       },

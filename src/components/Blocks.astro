@@ -1,7 +1,7 @@
 ---
 import type { Block, Locale } from '../data/types';
 import { ui } from '../data/site';
-import { href } from '../lib/url';
+import { href, asset } from '../lib/url';
 import ContactForm from './ContactForm.astro';
 import ImageFrame from './ImageFrame.astro';
 
@@ -70,6 +70,7 @@ const entityOf = (hrefValue: string) =>
               {item.text.split('\n').map((line) => <p dir="auto">{line}</p>)}
               {item.pending && <p class="card-pending">{t.pending}</p>}
               {item.href && <a class="card-link" href={href(item.href, locale)}>{t.readMore}<span aria-hidden="true">→</span></a>}
+            {item.file && <a class="card-link" href={asset(item.file)} download={item.download}>{t.download}<span aria-hidden="true">↓</span></a>}
             </article>
           ))}
         </div>
@@ -90,6 +91,7 @@ const entityOf = (hrefValue: string) =>
             <div>
               <h3>{item.title}</h3>
               {item.text && <p>{item.text}</p>}
+              {item.file && <a class="item-download" href={asset(item.file)} download={item.download}>{t.download}<span aria-hidden="true">↓</span></a>}
             </div>
           </li>
         ))}
@@ -258,6 +260,20 @@ const entityOf = (hrefValue: string) =>
   }
   html[lang='ar'] .fact dd { font-family: var(--font-arabic); font-weight: 600; }
   .fact-note { margin-block-start: 0.5rem; font-size: 0.8125rem; color: var(--ink-muted); }
+
+  .item-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-block-start: 0.7rem;
+    font-size: var(--step--1);
+    color: var(--ink);
+    text-decoration: none;
+    border-block-end: 1px solid var(--line);
+    padding-block-end: 0.15rem;
+  }
+  .item-download:hover { border-block-end-color: var(--ink); }
+  .item-download span { color: var(--ink-muted); }
 
   /* Cards — cut panels, no repeated grid of boxes */
   .cards {

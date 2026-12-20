@@ -1,7 +1,7 @@
 ---
 import type { Locale } from '../data/types';
 import { contact, legalName, nav, site, ui } from '../data/site';
-import { href } from '../lib/url';
+import { href, asset } from '../lib/url';
 import Mark from './Mark.astro';
 
 interface Props { locale: Locale; slug: string; }
@@ -9,8 +9,12 @@ const { locale, slug } = Astro.props;
 const t = ui[locale];
 const n = nav(locale);
 const other: Locale = locale === 'ar' ? 'en' : 'ar';
+const ar = locale === 'ar';
 const year = new Date().getFullYear();
-const groups: { title: string; links: { label: string; href: string }[] }[] = [
+const profile = ar
+  ? { file: 'downloads/ebi-united-profile-ar.pdf', name: 'EBI-UNITED-Company-Profile-2026-AR.pdf', label: 'الملف التعريفي للشركة (PDF)' }
+  : { file: 'downloads/ebi-united-profile-en.pdf', name: 'EBI-UNITED-Company-Profile-2026-EN.pdf', label: 'Company profile (PDF)' };
+const groups: { title: string; links: { label: string; href: string; download?: string }[] }[] = [
   { title: locale === 'ar' ? 'المجموعة' : 'Group', links: n.group },
   { title: locale === 'ar' ? 'المعلومات' : 'Information', links: n.company },
   {
@@ -19,6 +23,10 @@ const groups: { title: string; links: { label: string; href: string }[] }[] = [
       { label: locale === 'ar' ? 'إي بي آي للنقل والخدمات اللوجستية' : 'EBI Transport & Logistics', href: href('/transport-logistics', locale) },
       { label: locale === 'ar' ? 'إي بي آي سمارت للاستثمار' : 'EBI Smart Investments', href: href('/smart-investments', locale) },
     ],
+  },
+  {
+    title: ar ? 'التحميلات' : 'Downloads',
+    links: [{ label: profile.label, href: asset(profile.file), download: profile.name }],
   },
 ];
 ---
@@ -38,7 +46,7 @@ const groups: { title: string; links: { label: string; href: string }[] }[] = [
       <div class="footer-col">
         <h2 class="footer-heading">{g.title}</h2>
         <ul>
-          {g.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+          {g.links.map((l) => <li><a href={l.href} download={l.download}>{l.label}</a></li>)}
         </ul>
       </div>
     ))}
@@ -66,7 +74,7 @@ const groups: { title: string; links: { label: string; href: string }[] }[] = [
   .site-footer { padding-block: clamp(3rem, 6vw, 5rem) 1.5rem; }
   .footer-grid {
     display: grid;
-    grid-template-columns: 1.6fr repeat(3, 1fr) 1.4fr;
+    grid-template-columns: 1.6fr repeat(4, 1fr) 1.4fr;
     gap: clamp(1.5rem, 3vw, 3rem);
   }
   :global(.footer-mark) { inline-size: 92px; color: var(--gold); }

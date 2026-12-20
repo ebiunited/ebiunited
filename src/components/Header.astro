@@ -6,7 +6,9 @@ import Mark from './Mark.astro';
 
 interface Props { locale: Locale; slug: string; themed?: boolean; }
 const { locale, slug, themed = false } = Astro.props;
-const themeLabel = locale === 'ar' ? 'تبديل الوضع' : 'Switch theme';
+// The button names the mode it switches to, so the icon and the label agree.
+const toLight = locale === 'ar' ? 'التبديل إلى الوضع الفاتح' : 'Switch to light mode';
+const toDark = locale === 'ar' ? 'التبديل إلى الوضع الداكن' : 'Switch to dark mode';
 const t = ui[locale];
 const links = primaryNav(locale);
 const other: Locale = locale === 'ar' ? 'en' : 'ar';
@@ -37,8 +39,21 @@ const isCurrent = (h: string) => h === here;
 
     <div class="header-tools">
       {themed && (
-        <button class="theme-toggle" type="button" aria-label={themeLabel} title={themeLabel} aria-pressed="false">
-          <span class="theme-icon" aria-hidden="true"></span>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label={toDark}
+          title={toDark}
+          data-to-light={toLight}
+          data-to-dark={toDark}
+        >
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20.4 14.7A8.6 8.6 0 0 1 9.3 3.6a8.8 8.8 0 1 0 11.1 11.1Z" />
+          </svg>
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.1" />
+            <path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" />
+          </svg>
         </button>
       )}
       <a class="lang" href={href(slug, other)} hreflang={other} lang={other} aria-label={t.switchTo}>
@@ -97,6 +112,35 @@ const isCurrent = (h: string) => h === here;
     // A theme change while scrolled must repaint the surface at once: the
     // surface colour is a theme token, so the class state is all that matters.
     addEventListener('pageshow', () => { measure(); apply(); });
+  }
+
+  // The light/dark switch belongs to the bar, so it is wired here: every page
+  // carries the header, and the home page's own script used to be the only
+  // place that listened for it.
+  const themeButton = document.querySelector<HTMLButtonElement>('.theme-toggle');
+  if (themeButton) {
+    const root = document.documentElement;
+    const sync = () => {
+      const label = root.getAttribute('data-theme') === 'light' ? themeButton.dataset.toDark : themeButton.dataset.toLight;
+      if (label) {
+        themeButton.setAttribute('aria-label', label);
+        themeButton.setAttribute('title', label);
+      }
+    };
+    sync();
+    themeButton.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('ebi-theme', next); } catch (e) {}
+      sync();
+    });
+    // Back/forward cache and a second tab both restore a mode the page did not set.
+    addEventListener('pageshow', sync);
+    addEventListener('storage', (event) => {
+      if (event.key !== 'ebi-theme') return;
+      root.setAttribute('data-theme', event.newValue === 'dark' ? 'dark' : 'light');
+      sync();
+    });
   }
 </script>
 
@@ -246,8 +290,20 @@ const isCurrent = (h: string) => h === here;
 
   .theme-toggle { inline-size: 2rem; block-size: 2rem; display: grid; place-items: center; background: none; border: 1px solid var(--header-line); color: var(--header-ink); cursor: pointer; }
   .theme-toggle:hover { border-color: var(--header-ink); }
-  .theme-icon { inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; border: 1px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
-  :global(html[data-theme='dark']) .theme-icon { background: currentColor; }
+  .theme-icon {
+    inline-size: 1.05rem;
+    block-size: 1.05rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: none;
+  }
+  /* The icon is the mode you get by pressing it: a moon in light, a sun in dark. */
+  :global(html[data-theme='light']) .theme-icon--moon,
+  :global(html:not([data-theme])) .theme-icon--moon { display: block; }
+  :global(html[data-theme='dark']) .theme-icon--sun { display: block; }
 
   .mobile-menu {
     position: absolute;
@@ -276,11 +332,6 @@ const isCurrent = (h: string) => h === here;
   }
   .mobile-groups .mobile-heading { padding-inline: 0; }
   .mobile-groups ul { padding-inline: 0; }
-  .mobile-legal {
-    padding: 0 var(--gutter) 1.25rem;
-    font-size: 0.8125rem;
-    color: var(--slate);
-  }
 
   @media (max-width: 960px) {
     .primary { display: none; }

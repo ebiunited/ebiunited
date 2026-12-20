@@ -3,12 +3,13 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "Official bilingual site for EBI UNITED — transport, energy and investment group.",
+  "description": "Official bilingual site for EBI UNITED \u2014 transport, energy and investment group.",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "og": "node scripts/og.mjs"
   },
   "dependencies": {
     "astro": "^5.18.2",

@@ -52,12 +52,6 @@ export const contact = {
 };
 
 /** Registry facts used on the entity pages. */
-export const registries = {
-  egyptEntity: { en: 'E B I for Transportation and Logistics Services', ar: 'إي بي آي للنقل والخدمات اللوجستية' },
-  uaeEntity: { en: 'E B I Smart Investment L.L.C', ar: 'إي بي آي سمارت للاستثمار ش.ذ.م.م' },
-  uaeLicence: '944507',
-};
-
 export const nav = (locale: Locale): Nav => {
   // Every internal link goes through the base-aware helper so the site works
   // under /ebiunited/ today and at the root on the day the domain lands.

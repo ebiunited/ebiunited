@@ -403,5 +403,3 @@ export const home = {
     },
   },
 } as const;
-
-export type HomeContent = (typeof home)[Locale];

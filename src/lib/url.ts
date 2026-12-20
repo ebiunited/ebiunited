@@ -1,6 +1,6 @@
 import type { Locale } from '../data/types';
 
-const base = import.meta.env.BASE_URL; // e.g. '/ebi-united/'
+const base = import.meta.env.BASE_URL; // e.g. '/ebiunited/'
 
 const clean = (p: string) => p.replace(/^\/+|\/+$/g, '');
 

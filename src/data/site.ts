@@ -60,7 +60,7 @@ export const registries = {
 
 export const nav = (locale: Locale): Nav => {
   // Every internal link goes through the base-aware helper so the site works
-  // under /ebi-united/ today and at the root on the day the domain lands.
+  // under /ebiunited/ today and at the root on the day the domain lands.
   const p = (path: string) => href(path, locale);
   const t = locale === 'ar';
   return {

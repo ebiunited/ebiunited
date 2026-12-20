@@ -4,13 +4,13 @@ Bilingual (English / Arabic) static site for the EBI UNITED group, built with
 [Astro](https://astro.build) and deployed to GitHub Pages.
 
 - English: `/` — Arabic: `/ar/`
-- Live: https://tariq-assistant.github.io/ebi-united/
+- Live: https://ebiunited.github.io/ebiunited/
 
 ## Commands
 
 ```bash
 npm install
-npm run dev      # local preview at /ebi-united/
+npm run dev      # local preview at /ebiunited/
 npm run build    # static output in dist/
 npm run og       # regenerate social preview images into public/og/
 ```
@@ -81,8 +81,8 @@ The origin lives in exactly one place: the environment read by
 
 | Variable | Default | Meaning |
 | --- | --- | --- |
-| `SITE_URL` | `https://tariq-assistant.github.io` | Scheme and host, no trailing slash, no path |
-| `BASE_PATH` | `/ebi-united` | Path the site is served from; `/` for a domain root |
+| `SITE_URL` | `https://ebiunited.github.io` | Scheme and host, no trailing slash, no path |
+| `BASE_PATH` | `/ebiunited` | Path the site is served from; `/` for a domain root |
 
 Everything absolute — canonical, `hreflang`, Open Graph, Twitter, JSON-LD,
 `sitemap.xml`, `robots.txt` — is derived from those two at build time by

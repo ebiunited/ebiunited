@@ -5,7 +5,7 @@ export const core: Page[] = [
     slug: '',
     title: 'EBI UNITED — transport, energy and investment in Egypt and the UAE',
     description:
-      'EBI UNITED coordinates shipping, logistics, transport, energy, technology and investment as one group, under one standard of delivery.',
+      'EBI UNITED moves freight and people by land, sea and air, and works across transport, energy, technology and investment as one group, under one standard of delivery.',
     eyebrow: 'United for Growth',
     h1: 'One group. Four sectors. United for Growth.',
     lede:
@@ -14,16 +14,16 @@ export const core: Page[] = [
       {
         type: 'sectors',
         heading: 'What the group does',
-        intro: 'Six areas of work, two countries, one set of commitments.',
+        intro: 'Six areas of work, one set of commitments.',
         items: [
           {
-            title: 'Shipping and chartering',
-            text: 'Vessel chartering shaped around a single project, from the cargo to the route.',
+            title: 'Sea and air freight',
+            text: 'Vessels chartered for a single project when the cargo calls for it, and air freight on the same movement.',
             href: '/sectors/transportation',
           },
           {
             title: 'Transport and logistics',
-            text: 'Moving goods and equipment by road, with the paperwork and the schedule handled.',
+            text: 'Goods and people moved by road between port, warehouse and site, with the paperwork and the schedule handled.',
             href: '/sectors/transportation',
           },
           {
@@ -58,7 +58,7 @@ export const core: Page[] = [
             name: 'EBI Transport & Logistics',
             legalName: 'E B I for Transportation and Logistics Services',
             location: 'Cairo, Egypt',
-            text: 'Transport, shipping and logistics services, including chartering for oil and gas contracts.',
+            text: 'Freight and passenger transport, logistics and vessel chartering, including contracts for oil and gas cargo.',
             href: '/transport-logistics',
             meta: 'Egypt',
           },
@@ -97,7 +97,7 @@ export const core: Page[] = [
       {
         type: 'cta',
         heading: 'Start with the company that fits the work.',
-        text: 'Transportation and logistics for shipping, chartering and freight. Smart investment for holding and investment activity. Either route reaches the group.',
+        text: 'Transportation and logistics for freight, passengers and vessel chartering. Smart investment for holding and investment activity. Either route reaches the group.',
         primary: { label: 'Contact the group', href: '/contact' },
         secondary: { label: 'See the evidence', href: '/evidence' },
       },
@@ -195,11 +195,11 @@ export const core: Page[] = [
     theme: 'egypt',
     title: 'EBI Transport & Logistics — Egypt',
     description:
-      'EBI Transport & Logistics, Cairo: ship chartering for individual projects, transport and shipping contracts for oil and gas, and logistics services across Egypt.',
+      'EBI Transport & Logistics, Cairo: freight and passenger transport by land, sea and air, vessel chartering for individual projects, shipping contracts for oil and gas, and logistics across Egypt.',
     eyebrow: 'Egypt · Operating company',
     h1: 'EBI Transport & Logistics',
     lede:
-      'Transport and logistics from Cairo, with ship chartering built around individual projects and long experience in shipping contracts for the oil and gas industry.',
+      'Transport and logistics from Cairo: goods and people moved by road, sea and air, vessel chartering built around individual projects, and long experience in shipping contracts for the oil and gas industry.',
     blocks: [      {
         type: 'media',
         caption: 'A container ship alongside, cranes ranged along the quay.',
@@ -214,7 +214,7 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'What the company does',
         paragraphs: [
-          'The company moves goods and equipment, and arranges the vessels that carry them. Chartering is handled project by project: the cargo, the route, the port and the timing decide the vessel, rather than a fixed schedule deciding what can be carried.',
+          'The company moves goods and equipment by road, sea and air, and arranges the vessels that carry them. Chartering is handled project by project: the cargo, the route, the port and the timing decide the vessel, rather than a fixed schedule deciding what can be carried.',
           'Most of that work sits in the oil and gas supply chain, where a missed sailing is a stopped operation. The company’s record there is the reason clients keep coming back to it for the next contract.',
         ],
       },      {
@@ -223,8 +223,8 @@ export const core: Page[] = [
         columns: 3,
         items: [
           {
-            title: 'Ship chartering',
-            text: 'Vessel selection and charter for a single project or a repeat route, including the terms and the documents that go with it.',
+            title: 'Vessel chartering',
+            text: 'Vessel selection and charter for a single project or a repeat route, alongside road and air freight on the same movement, with the terms and documents that go with it.',
           },
           {
             title: 'Transport and shipping contracts',

@@ -79,7 +79,7 @@ export const nav = (locale: Locale): Nav => {
       { label: t ? 'المجموعة' : 'The group', href: p('/group') },
       { label: t ? 'القطاعات' : 'Sectors', href: p('/sectors') },
       { label: t ? 'التقنية' : 'Technology', href: p('/technology') },
-      { label: t ? 'رحلادون' : 'Rehladone', href: p('/rehladone') },
+      { label: t ? 'رحلة دن' : 'Rehladone', href: p('/rehladone') },
     ],
     companies: [
       { label: t ? 'النقل والخدمات اللوجستية' : 'Transport & Logistics', href: p('/transport-logistics') },

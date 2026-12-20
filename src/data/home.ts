@@ -6,7 +6,7 @@ export const home = {
     eyebrow: 'United for Growth',
     h1: ['One group.', 'Four sectors.', 'United for Growth.'],
     lede:
-      'EBI UNITED charters vessels and moves cargo, builds and maintains power plants and energy infrastructure, runs its own digital platforms, and funds construction, infrastructure and technology ventures.',
+      'EBI UNITED moves freight and people by land, sea and air, builds and maintains power plants and energy infrastructure, runs its own digital platforms, and funds construction, infrastructure and technology ventures.',
     cta: 'Start a conversation',
     cta2: 'See the evidence',
     facts: [
@@ -78,7 +78,7 @@ export const home = {
       {
         n: '01',
         name: 'Transportation and logistics',
-        line: 'Ship chartering and road transport, coordinated between port, warehouse and site — the cargo, the route and the receiving window decide how it moves.',
+        line: 'Freight by road, sea and air, and passengers on scheduled routes, coordinated between port, warehouse and site — the load, the route and the receiving window decide how it moves.',
         href: '/sectors/transportation',
         variant: 'media-start',
         frame: {
@@ -141,7 +141,7 @@ export const home = {
       {
         name: 'EBI Transport & Logistics',
         legal: 'E B I for Transportation and Logistics Services',
-        scope: 'Shipping, transport and logistics, including ship chartering and oil and gas shipping contracts.',
+        scope: 'Freight and passenger transport by land, sea and air, including chartered vessels and oil and gas shipping contracts.',
         href: '/transport-logistics',
         entity: 'egypt',
       },
@@ -206,12 +206,12 @@ export const home = {
     eyebrow: 'إي بي آي يونايتد',
     h1: ['مجموعة واحدة.', 'أربعة قطاعات.', 'متحدون من أجل النمو.'],
     lede:
-      'المجموعة تستأجر سفنًا وتنقل بضائع، وتبني محطات الطاقة والبنية التحتية وتتولّى صيانتها، وتدير منصات رقمية خاصة بها، وتُموّل مشروعات في التشييد والبنية التحتية والتقنية.',
+      'تنقل المجموعة البضائع والأفراد برًّا وبحرًا وجوًّا، وتبني محطات الطاقة والبنية التحتية وتتولّى صيانتها، وتدير منصات رقمية خاصة بها، وتُموّل مشروعات في التشييد والبنية التحتية والتقنية.',
     cta: 'ابدأ محادثة',
     cta2: 'اطّلع على الأدلة',
     facts: [
       { k: 'التأسيس', v: '2020' },
-      { k: 'المنصة', v: 'رحلادون' },
+      { k: 'المنصة', v: 'رحلة دن' },
       { k: 'العلامة الجامعة', v: 'إي بي آي يونايتد' },
     ],
     heroFrame: {
@@ -226,7 +226,7 @@ export const home = {
       label: 'المجموعة',
       h2: 'سفن ومحطات ومنصات ومشروعات، بمعيار واحد.',
       p1:
-        'تنقل المجموعة البضائع: سفن تُستأجر لكل مشروع على حدة، ويُختار كل منها بحسب المهمة، إلى جانب عقود الشحن التي تنقل شحنات النفط والغاز.',
+        'تنقل المجموعة البضائع والأفراد: شاحنات وسفن وطائرات، وسفن تُستأجر لكل مشروع على حدة بحسب المهمة، إلى جانب عقود الشحن التي تنقل شحنات النفط والغاز.',
       p2:
         'وتبني المجموعة محطات الطاقة والبنية التحتية وتتولّى صيانتها، وتورّد أنظمة الرفع الاصطناعي وأدوات إكمال الآبار وكيماويات الحقول، وتُعِدّ دراسات المكامن ومشروعات الاستخلاص المعزّز. وحين يحتاج العمل إلى منصة رقمية، تبنيها المجموعة، وتُموّل ما حولها من مشروعات التشييد والبنية التحتية والتقنية.',
       frame: {
@@ -278,7 +278,7 @@ export const home = {
       {
         n: '01',
         name: 'النقل والخدمات اللوجستية',
-        line: 'استئجار سفن ونقل بري، منسَّق بين الميناء والمستودع والموقع — الحمولة وخط السير وموعد التسليم هي ما يحدد كيفية التحرك.',
+        line: 'نقل بضائع وأفراد برًّا وبحرًا وجوًّا، منسَّق بين الميناء والمستودع والموقع — الحمولة وخط السير وموعد التسليم هي ما يحدد كيفية التحرك.',
         href: '/sectors/transportation',
         variant: 'media-start',
         frame: {
@@ -341,7 +341,7 @@ export const home = {
       {
         name: 'إي بي آي للنقل والخدمات اللوجستية',
         legal: 'E B I for Transportation and Logistics Services',
-        scope: 'الشحن والنقل والخدمات اللوجستية، ومنها استئجار السفن وعقود شحن النفط والغاز.',
+        scope: 'نقل البضائع والأفراد برًّا وبحرًا وجوًّا، ومنه استئجار السفن وعقود شحن النفط والغاز.',
         href: '/transport-logistics',
         entity: 'egypt',
       },
@@ -355,15 +355,15 @@ export const home = {
     ],
     platform: {
       label: 'المنصة',
-      h2: 'رحلادون',
+      h2: 'رحلة دن',
       text:
         'منصة نقل مشترك مبنية على رحلات مجدولة: تُشارك المقاعد، ويُعرف السعر قبل أن يستقل أحد السيارة، فتكلّف الرحلة الراكب أقل وتظل مجدية للسائق.',
       href: '/rehladone',
       cta: 'تعرّف على المنصة',
       frame: {
         ratio: '9/16',
-        note: 'تطبيق رحلادون على هاتفين: شاشة تسجيل دخول بالعربية وقائمة رحلات بحث عنها المستخدم.',
-        alt: 'تطبيق رحلادون على هاتفين، يعرض شاشة تسجيل دخول بالعربية وقائمة رحلات.',
+        note: 'تطبيق رحلة دن على هاتفين: شاشة تسجيل دخول بالعربية وقائمة رحلات بحث عنها المستخدم.',
+        alt: 'تطبيق رحلة دن على هاتفين، يعرض شاشة تسجيل دخول بالعربية وقائمة رحلات.',
         src: 'img/rehladone-mockup.webp',
         provenance: 'Product mockup supplied by Rehladone, not a photograph.',
         focal: '50% 50%',
@@ -396,7 +396,7 @@ export const home = {
     },
     close: {
       h2: ['ابدأ من الشركة', 'التي تناسب العمل.'],
-      text: 'للشحن والنقل والخدمات اللوجستية مسار واحد، وللاستثمار والأنشطة القابضة مسار آخر، وكلاهما يصل إلى المجموعة.',
+      text: 'لنقل البضائع والأفراد مسار واحد، وللاستثمار والأنشطة القابضة مسار آخر، وكلاهما يصل إلى المجموعة.',
       cta: 'تواصل مع المجموعة',
       phone: '+971 55 724 3353',
       email: 'info@ebiunited.com',

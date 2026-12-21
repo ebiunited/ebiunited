@@ -240,6 +240,7 @@ export const core: Page[] = [
         heading: 'الشركة',
         items: [
           { label: 'الاسم القانوني', value: 'E B I for Transportation and Logistics Services' },
+          { label: 'العنوان المسجّل', value: 'القاهرة، مصر' },
           { label: 'النشاط', value: 'الشحن والنقل والخدمات اللوجستية' },
           { label: 'المجموعة', value: 'إي بي آي يونايتد' },
         ],
@@ -312,6 +313,7 @@ export const core: Page[] = [
         items: [
           { label: 'الاسم القانوني', value: 'E B I Smart Investment L.L.C' },
           { label: 'الرخصة', value: '944507', note: 'من سجل التراخيص.' },
+          { label: 'العنوان المسجّل', value: 'دبي، الإمارات العربية المتحدة' },
           { label: 'النشاط', value: 'أنشطة قابضة واستثمارية' },
         ],
       },      {

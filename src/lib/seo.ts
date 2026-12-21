@@ -30,7 +30,6 @@ export function organizationSchema(locale: Locale) {
         telephone: '+971557243353',
         email: 'info@ebiunited.com',
         contactType: 'business enquiries',
-        areaServed: ['EG', 'AE'],
         availableLanguage: ['en', 'ar'],
       },
     ],
@@ -127,7 +126,7 @@ export function webPageSchema(page: Page, locale: Locale, image: string) {
 export function companySchema(
   page: Page,
   locale: Locale,
-  facts: { legalName?: string; identifier?: string },
+  facts: { legalName?: string; identifier?: string; city: string; countryCode: string },
 ) {
   const url = absolute(page.slug, locale);
   return {
@@ -147,6 +146,13 @@ export function companySchema(
           },
         }
       : {}),
+    // The registered address, as a legal identifier. Not a coverage claim: no
+    // areaServed is published, because the services are offered anywhere.
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: facts.city,
+      addressCountry: facts.countryCode,
+    },
     contactPoint: [
       {
         '@type': 'ContactPoint',

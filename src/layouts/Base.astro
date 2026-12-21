@@ -40,9 +40,9 @@ const dir = locale === 'ar' ? 'rtl' : 'ltr';
 
 const companyFacts =
   page.slug === 'transport-logistics'
-    ? { legalName: 'E B I for Transportation and Logistics Services' }
+    ? { legalName: 'E B I for Transportation and Logistics Services', city: 'Cairo', countryCode: 'EG' }
     : page.slug === 'smart-investments'
-      ? { identifier: '944507' }
+      ? { identifier: '944507', city: 'Dubai', countryCode: 'AE' }
       : null;
 
 const jsonLd = [websiteSchema(locale), organizationSchema(locale), webPageSchema(page, locale, ogImage)];

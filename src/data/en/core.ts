@@ -241,6 +241,7 @@ export const core: Page[] = [
         heading: 'The company',
         items: [
           { label: 'Legal name', value: 'E B I for Transportation and Logistics Services' },
+          { label: 'Registered address', value: 'Cairo, Egypt' },
           { label: 'Focus', value: 'Shipping, transport and logistics' },
           { label: 'Group', value: 'EBI UNITED' },
         ],
@@ -314,6 +315,7 @@ export const core: Page[] = [
         items: [
           { label: 'Legal name', value: 'E B I Smart Investment L.L.C' },
           { label: 'Licence', value: '944507', note: 'From the licensing register.' },
+          { label: 'Registered address', value: 'Dubai, United Arab Emirates' },
           { label: 'Activity', value: 'Holding and investment' },
         ],
       },      {

@@ -40,9 +40,9 @@ const dir = locale === 'ar' ? 'rtl' : 'ltr';
 
 const companyFacts =
   page.slug === 'transport-logistics'
-    ? { legalName: 'E B I for Transportation and Logistics Services', city: 'Cairo', country: 'Egypt', countryCode: 'EG' }
+    ? { legalName: 'E B I for Transportation and Logistics Services' }
     : page.slug === 'smart-investments'
-      ? { city: 'Dubai', country: 'United Arab Emirates', countryCode: 'AE', identifier: '944507' }
+      ? { identifier: '944507' }
       : null;
 
 const jsonLd = [websiteSchema(locale), organizationSchema(locale), webPageSchema(page, locale, ogImage)];
@@ -95,8 +95,26 @@ if (companyFacts) jsonLd.push(companySchema(page, locale, companyFacts));
     <meta name="theme-color" content="#101c30" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <link rel="icon" href={asset('favicon.ico')} sizes="any" />
-    <link rel="icon" href={asset('brand/ebi-mark-navy.svg')} type="image/svg+xml" />
+    {/* The tab icon: an E cut from the group mark. The SVG carries its own
+        prefers-color-scheme rule, so a browser that honours it follows the
+        system; once a visitor picks a mode on the site, the script below points
+        both links at the file for that mode before the first paint. */}
+    <link
+      rel="icon"
+      href={asset('favicon.ico')}
+      sizes="any"
+      data-icon-fallback
+      data-light={asset('brand/favicon-light.ico')}
+      data-dark={asset('brand/favicon-dark.ico')}
+    />
+    <link
+      rel="icon"
+      href={asset('brand/favicon.svg')}
+      type="image/svg+xml"
+      data-icon-svg
+      data-light={asset('brand/favicon-light.svg')}
+      data-dark={asset('brand/favicon-dark.svg')}
+    />
     <link rel="apple-touch-icon" sizes="180x180" href={asset('brand/apple-touch-icon.png')} />
     <link rel="manifest" href={asset('site.webmanifest')} />
 
@@ -111,6 +129,14 @@ if (companyFacts) jsonLd.push(companySchema(page, locale, companyFacts));
             var stored = localStorage.getItem('ebi-theme');
             var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
             document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+            // A saved choice owns the tab icon too: point it at that mode's file
+            // here, in the head, so the wrong icon never paints first.
+            if (stored) {
+              var svg = document.querySelector('link[data-icon-svg]');
+              var ico = document.querySelector('link[data-icon-fallback]');
+              if (svg) svg.href = dark ? svg.getAttribute('data-dark') : svg.getAttribute('data-light');
+              if (ico) ico.href = dark ? ico.getAttribute('data-dark') : ico.getAttribute('data-light');
+            }
           } catch (e) {
             document.documentElement.setAttribute('data-theme', 'dark');
           }

@@ -120,13 +120,14 @@ export function webPageSchema(page: Page, locale: Locale, image: string) {
 }
 
 /**
- * The operating company behind a company page, as a node of the graph.
- * Facts come from the page's own record — nothing is added here.
+ * The company behind a company page, as a node of the graph. Facts come from
+ * the page's own record and nothing is added here. The address and the country
+ * are deliberately absent: the pages do not publish where the companies are.
  */
 export function companySchema(
   page: Page,
   locale: Locale,
-  facts: { legalName?: string; city: string; country: string; countryCode: string; identifier?: string },
+  facts: { legalName?: string; identifier?: string },
 ) {
   const url = absolute(page.slug, locale);
   return {
@@ -146,12 +147,6 @@ export function companySchema(
           },
         }
       : {}),
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: facts.city,
-      addressCountry: facts.countryCode,
-    },
-    areaServed: [{ '@type': 'Country', name: facts.country }],
     contactPoint: [
       {
         '@type': 'ContactPoint',

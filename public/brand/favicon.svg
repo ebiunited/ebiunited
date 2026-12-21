@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 127" width="32" height="32" role="img">
+<title>EBI mark - favicon</title>
+<style>@media (prefers-color-scheme: dark) { path { fill: #D5B575 } }</style>
+<path fill="#101C30" fill-rule="evenodd" d="M 115.8 0 L 37 0 A 37 37 0 0 0 1.076 28.141 A 1.5 1.5 0 0 0 2.533 30 L 87.098 30 A 1 1 0 0 0 87.825 29.686 L 115.8 0 Z M 0 48.5 L 113.9 48.5 L 86.888 77.165 A 4.25 4.25 0 0 1 83.795 78.5 L 30 78.5 L 30 97 L 113.9 97 L 113.9 127 L 0 127 L 0 48.5 Z"/>
+</svg>

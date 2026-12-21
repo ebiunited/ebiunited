@@ -120,12 +120,25 @@ const isCurrent = (h: string) => h === here;
   const themeButton = document.querySelector<HTMLButtonElement>('.theme-toggle');
   if (themeButton) {
     const root = document.documentElement;
+    const iconSvg = document.querySelector<HTMLLinkElement>('link[data-icon-svg]');
+    const iconIco = document.querySelector<HTMLLinkElement>('link[data-icon-fallback]');
+    // The tab icon is part of the mode: swap it in the same breath as the class.
+    const paintIcons = (theme: string) => {
+      const pick = (el: HTMLLinkElement | null, attr: 'light' | 'dark') => {
+        const href = el?.getAttribute(attr === 'dark' ? 'data-dark' : 'data-light');
+        if (el && href && el.getAttribute('href') !== href) el.setAttribute('href', href);
+      };
+      pick(iconSvg, theme === 'dark' ? 'dark' : 'light');
+      pick(iconIco, theme === 'dark' ? 'dark' : 'light');
+    };
     const sync = () => {
-      const label = root.getAttribute('data-theme') === 'light' ? themeButton.dataset.toDark : themeButton.dataset.toLight;
+      const theme = root.getAttribute('data-theme') ?? 'light';
+      const label = theme === 'light' ? themeButton.dataset.toDark : themeButton.dataset.toLight;
       if (label) {
         themeButton.setAttribute('aria-label', label);
         themeButton.setAttribute('title', label);
       }
+      paintIcons(theme);
     };
     sync();
     themeButton.addEventListener('click', () => {

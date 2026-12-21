@@ -194,13 +194,13 @@ export const core: Page[] = [
   {
     slug: 'transport-logistics',
     theme: 'egypt',
-    title: 'EBI Transport & Logistics — Egypt',
+    title: 'EBI Transport & Logistics',
     description:
-      'EBI Transport & Logistics, Cairo: freight and passenger transport by land, sea and air, vessel chartering for individual projects, shipping contracts for oil and gas, and logistics across Egypt.',
+      'EBI Transport & Logistics: freight and passengers by land, sea and air, vessels chartered project by project, and shipping contracts for oil and gas.',
     heroMark: true,
     h1: 'EBI Transport & Logistics',
     lede:
-      'Transport and logistics from Cairo: goods and people moved by road, sea and air, vessel chartering built around individual projects, and long experience in shipping contracts for the oil and gas industry.',
+      'The company moves goods and people by road, sea and air, charters the vessels each project needs, and has a long record in oil and gas shipping contracts.',
     blocks: [      {
         type: 'media',
         caption: 'A container ship alongside, cranes ranged along the quay.',
@@ -215,8 +215,8 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'What the company does',
         paragraphs: [
-          'The company moves goods and equipment by road, sea and air, and arranges the vessels that carry them. Chartering is handled project by project: the cargo, the route, the port and the timing decide the vessel, rather than a fixed schedule deciding what can be carried.',
-          'Most of that work sits in the oil and gas supply chain, where a missed sailing is a stopped operation. The company’s record there is the reason clients keep coming back to it for the next contract.',
+          'Chartering works project by project. The cargo, the route, the port and the date decide the vessel; a fixed schedule does not decide what can be carried.',
+          'Most of it sits in the oil and gas supply chain, where a missed sailing stops an operation. That record is why clients come back for the next contract.',
         ],
       },      {
         type: 'cards',
@@ -225,7 +225,7 @@ export const core: Page[] = [
         items: [
           {
             title: 'Vessel chartering',
-            text: 'Vessel selection and charter for a single project or a repeat route, alongside road and air freight on the same movement, with the terms and documents that go with it.',
+            text: 'Vessel selection and charter for one project or a repeat route, with road and air freight on the same movement and the paperwork the movement needs.',
           },
           {
             title: 'Transport and shipping contracts',
@@ -241,20 +241,19 @@ export const core: Page[] = [
         heading: 'The company',
         items: [
           { label: 'Legal name', value: 'E B I for Transportation and Logistics Services' },
-          { label: 'Base', value: 'Cairo, Egypt' },
           { label: 'Focus', value: 'Shipping, transport and logistics' },
           { label: 'Group', value: 'EBI UNITED' },
         ],
       },      {
         type: 'notice',
         tone: 'pending',
-        text: 'Fleet details, vessel classes, annual tonnage and the Egyptian commercial registration number are not published here yet. They are the first items to add once the company confirms the figures — a number with no source behind it is worse than no number.',
+        text: 'Fleet details, vessel classes, annual tonnage and the commercial registration number are not published here yet. They go up as soon as the company confirms the figures: a number with no source behind it is worse than no number.',
         tbc: 'transport-fleet',
       },      {
         type: 'prose',
-        heading: 'The division’s own description',
+        heading: 'In the company’s own words',
         paragraphs: [
-          'Transportation and logistics is presented as moving goods and resources reliably: ship chartering customised for individual projects, with the right vessel for each task, and transportation and shipping contracts for the oil and gas industry. The stated priorities are efficiency and reliability — a supply chain that runs on time.',
+          'The company describes its work as moving goods and resources reliably: chartering the right vessel for each project, and running transport and shipping contracts for oil and gas. It names efficiency and punctuality as its priorities.',
         ],
       },      {
         type: 'cta',
@@ -268,13 +267,13 @@ export const core: Page[] = [
   {
     slug: 'smart-investments',
     theme: 'uae',
-    title: 'EBI Smart Investments — Dubai',
+    title: 'EBI Smart Investments',
     description:
-      'EBI Smart Investments, Dubai: holding and investment activity across construction, infrastructure and technology. Licence 944507.',
+      'EBI Smart Investments: holding and investment activity in construction, infrastructure and technology. Licence 944507.',
     heroMark: true,
     h1: 'EBI Smart Investments',
     lede:
-      'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',
+      'Holding and investment in construction, infrastructure and technology, alongside the group’s other companies.',
     blocks: [      {
         type: 'media',
         caption: 'Glass towers and a construction crane over a financial district.',
@@ -289,8 +288,8 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'What the company does',
         paragraphs: [
-          'The Dubai company holds and invests. Its licence covers holding and subsidiary management in trade, transport, contracting and finance, which is the structure the group uses to take a position in a project rather than only bid for the work.',
-          'In practice that means partnering with operators who have the project and the local knowledge, and bringing capital, structure and the group’s own capability to it.',
+          'The company holds and invests. Its licence covers holding and subsidiary management in trade, transport, contracting and finance: the structure the group uses to take a position in a project rather than only bid for the work.',
+          'In practice it partners with operators who hold the project and know its ground, and brings capital, structure and the group’s own capability.',
         ],
       },      {
         type: 'list',
@@ -302,7 +301,7 @@ export const core: Page[] = [
           },
           {
             title: 'It stays inside the sectors the group knows',
-            text: 'Construction, infrastructure and technology — fields where the group can read the risk and add something beyond money.',
+            text: 'Construction, infrastructure and technology: fields where the group can read the risk and add something beyond money.',
           },
           {
             title: 'It keeps the group’s name on the outcome',
@@ -314,8 +313,7 @@ export const core: Page[] = [
         heading: 'The company',
         items: [
           { label: 'Legal name', value: 'E B I Smart Investment L.L.C' },
-          { label: 'Licence', value: '944507', note: 'Dubai licence register.' },
-          { label: 'Base', value: 'Dubai, United Arab Emirates' },
+          { label: 'Licence', value: '944507', note: 'From the licensing register.' },
           { label: 'Activity', value: 'Holding and investment' },
         ],
       },      {
@@ -327,7 +325,7 @@ export const core: Page[] = [
         type: 'prose',
         heading: 'Investment activity',
         paragraphs: [
-          'The group invests in strategic projects across construction, infrastructure and technology, partnering with clients to fund and develop scalable ventures. The measure it sets itself is sustainable growth and long-term impact.',
+          'The group invests in strategic projects across construction, infrastructure and technology, and partners with clients to fund and develop ventures that can scale. It measures the result in sustainable growth and long-term impact.',
         ],
       },      {
         type: 'cta',

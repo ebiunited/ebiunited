@@ -197,7 +197,7 @@ export const core: Page[] = [
     title: 'EBI Transport & Logistics — Egypt',
     description:
       'EBI Transport & Logistics, Cairo: freight and passenger transport by land, sea and air, vessel chartering for individual projects, shipping contracts for oil and gas, and logistics across Egypt.',
-    eyebrow: 'Egypt · Operating company',
+    heroMark: true,
     h1: 'EBI Transport & Logistics',
     lede:
       'Transport and logistics from Cairo: goods and people moved by road, sea and air, vessel chartering built around individual projects, and long experience in shipping contracts for the oil and gas industry.',
@@ -271,7 +271,7 @@ export const core: Page[] = [
     title: 'EBI Smart Investments — Dubai',
     description:
       'EBI Smart Investments, Dubai: holding and investment activity across construction, infrastructure and technology. Licence 944507.',
-    eyebrow: 'United Arab Emirates · Operating company',
+    heroMark: true,
     h1: 'EBI Smart Investments',
     lede:
       'Holding and investment from Dubai, in construction, infrastructure and technology, alongside the group’s operating companies.',

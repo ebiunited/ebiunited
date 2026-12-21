@@ -149,6 +149,8 @@ export interface Page {
   lede?: string;
   /** A product page shows its own mark at the top of the hero. */
   heroLogo?: { src: string; alt: string };
+  /** The group mark in the page's own accent, set as a lockup above the headline. */
+  heroMark?: boolean;
   /** A photograph set beside the hero's words, cropped to a portrait column. */
   heroImage?: { src: string; alt: string; focal?: string };
   blocks: Block[];

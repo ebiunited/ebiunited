@@ -24,6 +24,11 @@ const { locale, page } = Astro.props;
           data-reveal
         />
       )}
+      {page.heroMark && (
+        <div class="phero-mark" data-reveal aria-hidden="true" style={`--mark:url('${asset('brand/ebi-mark-gold.svg')}')`}>
+          <span class="phero-mark-glyph"></span>
+        </div>
+      )}
       {page.eyebrow && <p class="eyebrow" data-reveal>{page.eyebrow}</p>}
       <h1 data-reveal style="--delay:80ms">{page.h1}</h1>
       {page.lede && <p class="phero-lede" data-reveal style="--delay:150ms">{page.lede}</p>}
@@ -94,6 +99,38 @@ const { locale, page } = Astro.props;
     inset-inline: 0;
     block-size: 3px;
     background: linear-gradient(to right, var(--accent), transparent 42%);
+  }
+
+  /* A company page carries the group's mark in that company's accent: the
+     glyph is masked out of the master art and filled with the page's accent,
+     with the dashed rule running on to the end of the column. */
+  .phero-mark {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.1rem, 2.4vw, 2rem);
+    margin-block: 0 clamp(1.5rem, 2.8vw, 2.15rem);
+  }
+  .phero-mark-glyph {
+    flex: none;
+    inline-size: clamp(5.5rem, 8.4vw, 7.75rem);
+    aspect-ratio: 279 / 127;
+    background: var(--accent);
+    -webkit-mask: var(--mark) no-repeat center / contain;
+    mask: var(--mark) no-repeat center / contain;
+    filter: drop-shadow(0 0 26px color-mix(in srgb, var(--accent) 34%, transparent));
+  }
+  /* The rule leaves the mark and dissolves into the hero's own geometry. */
+  .phero-mark::after {
+    content: '';
+    flex: 1;
+    block-size: 0;
+    border-block-start: 1px dashed color-mix(in srgb, var(--accent) 46%, transparent);
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 42%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 42%, transparent 100%);
+  }
+  [dir='rtl'] .phero-mark::after {
+    -webkit-mask-image: linear-gradient(to left, #000 0%, #000 42%, transparent 100%);
+    mask-image: linear-gradient(to left, #000 0%, #000 42%, transparent 100%);
   }
 
   /* A product page leads with its own mark, then the words. */
